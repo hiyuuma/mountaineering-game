@@ -1,0 +1,147 @@
+[
+  {
+    "path": "game/assets/fonts/LICENSE-Noto.txt",
+    "bytes": 14712,
+    "sha256": "849f4ea9c214fa4ac3593b770c699f387534b11ce671264c1b10d85bdcb5997b"
+  },
+  {
+    "path": "game/assets/fonts/NotoSansJP-Prototype.ttf",
+    "bytes": 187588,
+    "sha256": "4e0f0a9e924a2bef0e52d40ffbbc10507455f7a199357cb5196f736dd48cfad4"
+  },
+  {
+    "path": "game/assets/fonts/NotoSansJP-Prototype.ttf.import",
+    "bytes": 798,
+    "sha256": "554ebb71e72fae7127af91e64d5026481a24d4367005de07e1825f5ebea73ae6"
+  },
+  {
+    "path": "game/data/equipment.json",
+    "bytes": 2486,
+    "sha256": "5967e14f0cc21cffb4ce4148c1c740bdd82c28308c91e4550764d32efdc8d564"
+  },
+  {
+    "path": "game/data/mountains/catalog.json",
+    "bytes": 369,
+    "sha256": "000f1b6065c29faf00fcfe118a8e28633eceb39824ddf45c47880c10a37a9b3a"
+  },
+  {
+    "path": "game/data/mountains/fuji.json",
+    "bytes": 1167,
+    "sha256": "7ea87f167c90904bc2d4200c75d00b0206b4152c5bdbd3329a13c7380887ca54"
+  },
+  {
+    "path": "game/data/rules.json",
+    "bytes": 3977,
+    "sha256": "a753589ecadfa06c19e198872c306d42e16c292ad88c8ef6db5e7c682ab9e742"
+  },
+  {
+    "path": "game/data/strings.ja.json",
+    "bytes": 10354,
+    "sha256": "878870a8ca3021a59598c5879550084729fa98942e98f6c5c0f072e789342d29"
+  },
+  {
+    "path": "game/export_presets.cfg",
+    "bytes": 1496,
+    "sha256": "c04392de2861b8af926f7d746000adfac106c2fdda8b5e461be54cc43d9a4023"
+  },
+  {
+    "path": "game/project.godot",
+    "bytes": 865,
+    "sha256": "7155128c1d02643fc621e4e34bfea7abed24427315c2209de130cd8a2dcf0a2a"
+  },
+  {
+    "path": "game/scenes/main.tscn",
+    "bytes": 269,
+    "sha256": "6853f0d6fb89d22ba94286312322b3828c0fb233d689b1c07f2ce1ce82a355ad"
+  },
+  {
+    "path": "game/scripts/data_store.gd",
+    "bytes": 4994,
+    "sha256": "cd3aa8d1bf33f006d8b89f81cbe1f6486bd160a144b74c4b20c6c914e6092e89"
+  },
+  {
+    "path": "game/scripts/data_store.gd.uid",
+    "bytes": 19,
+    "sha256": "9d54606b7b3a2d2f7250d525e9e4b74240fa3fbed23586e55b8a2833959a3b2d"
+  },
+  {
+    "path": "game/scripts/expedition.gd",
+    "bytes": 29772,
+    "sha256": "78827fbcc76fc01d854b30db2180916af6df6e300e6ffb09cef0e11133bf800f"
+  },
+  {
+    "path": "game/scripts/expedition.gd.uid",
+    "bytes": 20,
+    "sha256": "fd2f02d5f64f0a47ecb6de87507b3952384ffcc38f8f2ac19a98150e840934ce"
+  },
+  {
+    "path": "game/scripts/main.gd",
+    "bytes": 22808,
+    "sha256": "80038c603d6110c662566c89ef854f0f51c4b95ead00902003f464c0fbaa64a0"
+  },
+  {
+    "path": "game/scripts/main.gd.uid",
+    "bytes": 20,
+    "sha256": "986cb3a386deb40323b175ec7c792db7e7130992fcff24749f81745194e3d241"
+  },
+  {
+    "path": "game/scripts/route_map.gd",
+    "bytes": 5567,
+    "sha256": "eaf2067ef670860487d322861488f78ed20a1b1fd0d1bbec23aba34a03759fdf"
+  },
+  {
+    "path": "game/scripts/route_map.gd.uid",
+    "bytes": 20,
+    "sha256": "d57375416a44f62234239bc5b3387140dc945edb99811ba45a2a7e50e900d48d"
+  },
+  {
+    "path": "game/scripts/storage.gd",
+    "bytes": 2794,
+    "sha256": "b5fc43edbbd2cc53711f4982422cbe00607e8bc5221475f9d9a8f4423c66a3ea"
+  },
+  {
+    "path": "game/scripts/storage.gd.uid",
+    "bytes": 20,
+    "sha256": "0eca13187af9c4e92041ae3807b7ff36450e2676908cc3883be9fe384bdbc170"
+  },
+  {
+    "path": "game/tests/autoplayer.gd",
+    "bytes": 2074,
+    "sha256": "d2cbd4c9fa10d0bffb8774187229ae657a684aec45c72a451537e60dcd96f146"
+  },
+  {
+    "path": "game/tests/autoplayer.gd.uid",
+    "bytes": 20,
+    "sha256": "c23c906865670f3c176c5d5d6b0f33940e6af04f0bf5a76cf973995a6b6ccfa9"
+  },
+  {
+    "path": "game/tests/capture.gd",
+    "bytes": 4489,
+    "sha256": "85742d39d10574ebb2d99c7e9a70aba3fca37b4f1ea5a1564ce19f57bb73b739"
+  },
+  {
+    "path": "game/tests/capture.gd.uid",
+    "bytes": 20,
+    "sha256": "1425e543dfbdf31c4cfe9b3509ac8d0a8fa18698819c5682aa28b35c21aab541"
+  },
+  {
+    "path": "game/tests/licenses.gd",
+    "bytes": 554,
+    "sha256": "67f75ce0a588f50247432f4282c4f9cbc97cdb1c0a5978941186e8be647ea626"
+  },
+  {
+    "path": "game/tests/licenses.gd.uid",
+    "bytes": 20,
+    "sha256": "ad45b9fd6423672bba646d5147984eb0114ed4a22b3f8452e50025873ed2f575"
+  },
+  {
+    "path": "game/tests/run.gd",
+    "bytes": 19242,
+    "sha256": "365c1ab89952b97ce5d53115ed75d7edb5adcb82a720a21b1bdc7fa65e257eed"
+  },
+  {
+    "path": "game/tests/run.gd.uid",
+    "bytes": 20,
+    "sha256": "6b2131ae70b9c496ab3baea67016761dbd9424a6eb38333a9bec51605bc9dbef"
+  }
+]

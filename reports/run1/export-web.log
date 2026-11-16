@@ -1,0 +1,45 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Started Project initialization (5 steps)[39m[0m
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Scanning file structure...[39m[0m
+[  16% ] [90m[1mfirst_scan_filesystem[22m | Loading global class names...[39m[0m
+[  33% ] [90m[1mfirst_scan_filesystem[22m | Verifying GDExtensions...[39m[0m
+[  50% ] [90m[1mfirst_scan_filesystem[22m | Creating autoload scripts...[39m[0m
+[  66% ] [90m[1mfirst_scan_filesystem[22m | Initializing plugins...[39m[0m
+[  83% ] [90m[1mfirst_scan_filesystem[22m | Starting file scan...[39m[0m
+[92m[ DONE ][39m [1mfirst_scan_filesystem[22m
+[0m
+[   0% ] [90m[1msavepack[22m | Started Packing (102 steps)[39m[0m
+[   1% ] [90m[1msavepack[22m | Storing File: res://.godot/imported/NotoSansJP-Prototype.ttf-29015219545efe6ef0357f466438a860.fontdata[39m[0m
+[   1% ] [90m[1msavepack[22m | Storing File: res://assets/fonts/NotoSansJP-Prototype.ttf.import[39m[0m
+[   8% ] [90m[1msavepack[22m | Storing File: res://data/mountains/catalog.json[39m[0m
+[  16% ] [90m[1msavepack[22m | Storing File: res://data/mountains/fuji.json[39m[0m
+[  24% ] [90m[1msavepack[22m | Storing File: res://data/equipment.json[39m[0m
+[  31% ] [90m[1msavepack[22m | Storing File: res://data/rules.json[39m[0m
+[  38% ] [90m[1msavepack[22m | Storing File: res://data/strings.ja.json[39m[0m
+[  46% ] [90m[1msavepack[22m | Storing File: res://.godot/exported/133200997/export-3ad5c15c4f3250da0cc7c1af1770d85f-main.scn[39m[0m
+[  53% ] [90m[1msavepack[22m | Storing File: res://scripts/data_store.gdc[39m[0m
+[  61% ] [90m[1msavepack[22m | Storing File: res://scripts/expedition.gdc[39m[0m
+[  68% ] [90m[1msavepack[22m | Storing File: res://scripts/main.gdc[39m[0m
+[  75% ] [90m[1msavepack[22m | Storing File: res://scripts/route_map.gdc[39m[0m
+[  83% ] [90m[1msavepack[22m | Storing File: res://scripts/storage.gdc[39m[0m
+[  91% ] [90m[1msavepack[22m | Storing File: res://assets/fonts/LICENSE-Noto.txt[39m[0m
+[  91% ] [90m[1msavepack[22m | Storing File: res://scenes/main.tscn.remap[39m[0m
+[  91% ] [90m[1msavepack[22m | Storing File: res://scripts/data_store.gd.remap[39m[0m
+[  91% ] [90m[1msavepack[22m | Storing File: res://scripts/expedition.gd.remap[39m[0m
+[  91% ] [90m[1msavepack[22m | Storing File: res://scripts/main.gd.remap[39m[0m
+[  91% ] [90m[1msavepack[22m | Storing File: res://scripts/route_map.gd.remap[39m[0m
+[  91% ] [90m[1msavepack[22m | Storing File: res://scripts/storage.gd.remap[39m[0m
+[  91% ] [90m[1msavepack[22m | Storing File: res://.godot/global_script_class_cache.cfg[39m[0m
+[  91% ] [90m[1msavepack[22m | Storing File: res://.godot/uid_cache.bin[39m[0m
+[  91% ] [90m[1msavepack[22m | Storing File: res://project.binary[39m[0m
+[92m[ DONE ][39m [1msavepack[22m
+[0m
+ERROR: Condition "_sock == -1" is true. Returning: FAILED
+   at: _inet_open (drivers/unix/net_socket_unix.cpp:288)
+ERROR: Condition "err != OK" is true. Returning: ERR_CANT_CREATE
+   at: listen (core/io/tcp_server.cpp:56)
+ERROR: Condition "_sock == -1" is true. Returning: FAILED
+   at: _inet_open (drivers/unix/net_socket_unix.cpp:288)
+ERROR: Condition "err != OK" is true. Returning: ERR_CANT_CREATE
+   at: listen (core/io/tcp_server.cpp:56)

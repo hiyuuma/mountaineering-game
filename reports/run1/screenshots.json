@@ -1,0 +1,2355 @@
+{
+	"captures": {
+		"01-title": {
+			"buttons": {
+				"continue": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 524.0,
+					"x": 732.0,
+					"y": 377.0
+				},
+				"new": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 524.0,
+					"x": 732.0,
+					"y": 421.0
+				},
+				"settings": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 524.0,
+					"x": 732.0,
+					"y": 465.0
+				}
+			},
+			"display_driver": "headless",
+			"height": 720,
+			"png_error": 2,
+			"screen": "title",
+			"text_controls": [
+				{
+					"height": 27.0,
+					"inside_viewport": true,
+					"text": "登山シミュレーション",
+					"type": "Label",
+					"width": 180.0,
+					"x": 24.0,
+					"y": 18.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "富士山 / プロトタイプ",
+					"type": "Label",
+					"width": 119.0,
+					"x": 1137.0,
+					"y": 22.0
+				},
+				{
+					"height": 44.0,
+					"inside_viewport": true,
+					"text": "登山シミュレーション",
+					"type": "Label",
+					"width": 524.0,
+					"x": 732.0,
+					"y": 190.0
+				},
+				{
+					"height": 22.0,
+					"inside_viewport": true,
+					"text": "富士山 / プロトタイプ",
+					"type": "Label",
+					"width": 524.0,
+					"x": 732.0,
+					"y": 242.0
+				},
+				{
+					"height": 51.0,
+					"inside_viewport": true,
+					"text": "装備と天候を確かめ、登るか休むかを決めます。登頂したあとは、登山口まで下山してください。",
+					"type": "Label",
+					"width": 524.0,
+					"x": 732.0,
+					"y": 292.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "出発時、毎日4時、登頂時にオートセーブします。",
+					"type": "Label",
+					"width": 524.0,
+					"x": 732.0,
+					"y": 529.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "富士山の登頂帰還記録あり",
+					"type": "Label",
+					"width": 524.0,
+					"x": 732.0,
+					"y": 557.0
+				}
+			],
+			"width": 1280
+		},
+		"02-mountains": {
+			"buttons": {
+				"back": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 506.0,
+					"x": 750.0,
+					"y": 18.0
+				},
+				"mountain_fuji": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 579.0,
+					"x": 677.0,
+					"y": 254.0
+				},
+				"mountain_hotaka": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 579.0,
+					"x": 677.0,
+					"y": 393.0
+				},
+				"mountain_k2": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 579.0,
+					"x": 677.0,
+					"y": 532.0
+				}
+			},
+			"display_driver": "headless",
+			"height": 720,
+			"png_error": 2,
+			"screen": "mountains",
+			"text_controls": [
+				{
+					"height": 27.0,
+					"inside_viewport": true,
+					"text": "山を選ぶ",
+					"type": "Label",
+					"width": 72.0,
+					"x": 24.0,
+					"y": 22.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "富士山 / プロトタイプ",
+					"type": "Label",
+					"width": 119.0,
+					"x": 621.0,
+					"y": 27.0
+				},
+				{
+					"height": 35.0,
+					"inside_viewport": true,
+					"text": "富士山",
+					"type": "Label",
+					"width": 579.0,
+					"x": 677.0,
+					"y": 183.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "入門 / 3776m / 制限2日 / 約30分",
+					"type": "Label",
+					"width": 579.0,
+					"x": 677.0,
+					"y": 226.0
+				},
+				{
+					"height": 35.0,
+					"inside_viewport": true,
+					"text": "穂高岳",
+					"type": "Label",
+					"width": 579.0,
+					"x": 677.0,
+					"y": 322.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "中級 / 3190m / 制限3日 / 約40分",
+					"type": "Label",
+					"width": 579.0,
+					"x": 677.0,
+					"y": 365.0
+				},
+				{
+					"height": 35.0,
+					"inside_viewport": true,
+					"text": "K2",
+					"type": "Label",
+					"width": 579.0,
+					"x": 677.0,
+					"y": 461.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "上級 / 8611m / 制限7日 / 約60分",
+					"type": "Label",
+					"width": 579.0,
+					"x": 677.0,
+					"y": 504.0
+				}
+			],
+			"width": 1280
+		},
+		"03-preparation": {
+			"buttons": {
+				"back": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 479.0,
+					"x": 777.0,
+					"y": 18.0
+				},
+				"depart": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 489.0,
+					"x": 767.0,
+					"y": 666.0
+				},
+				"minus_crampons": {
+					"height": 49.0,
+					"inside_viewport": false,
+					"width": 32.0,
+					"x": 563.0,
+					"y": 863.0
+				},
+				"minus_first_aid": {
+					"height": 49.0,
+					"inside_viewport": false,
+					"width": 32.0,
+					"x": 563.0,
+					"y": 1070.0
+				},
+				"minus_food": {
+					"height": 49.0,
+					"inside_viewport": true,
+					"width": 32.0,
+					"x": 563.0,
+					"y": 587.0
+				},
+				"minus_headlamp": {
+					"height": 49.0,
+					"inside_viewport": true,
+					"width": 32.0,
+					"x": 563.0,
+					"y": 449.0
+				},
+				"minus_ice_axe": {
+					"height": 49.0,
+					"inside_viewport": false,
+					"width": 32.0,
+					"x": 563.0,
+					"y": 932.0
+				},
+				"minus_jacket": {
+					"height": 49.0,
+					"inside_viewport": true,
+					"width": 32.0,
+					"x": 563.0,
+					"y": 311.0
+				},
+				"minus_mat": {
+					"height": 49.0,
+					"inside_viewport": true,
+					"width": 32.0,
+					"x": 563.0,
+					"y": 242.0
+				},
+				"minus_oxygen": {
+					"height": 49.0,
+					"inside_viewport": false,
+					"width": 32.0,
+					"x": 563.0,
+					"y": 794.0
+				},
+				"minus_radio": {
+					"height": 49.0,
+					"inside_viewport": false,
+					"width": 32.0,
+					"x": 563.0,
+					"y": 1139.0
+				},
+				"minus_rainwear": {
+					"height": 49.0,
+					"inside_viewport": true,
+					"width": 32.0,
+					"x": 563.0,
+					"y": 380.0
+				},
+				"minus_rope": {
+					"height": 49.0,
+					"inside_viewport": false,
+					"width": 32.0,
+					"x": 563.0,
+					"y": 1001.0
+				},
+				"minus_sleeping_bag": {
+					"height": 49.0,
+					"inside_viewport": true,
+					"width": 32.0,
+					"x": 563.0,
+					"y": 173.0
+				},
+				"minus_snack": {
+					"height": 49.0,
+					"inside_viewport": true,
+					"width": 32.0,
+					"x": 563.0,
+					"y": 656.0
+				},
+				"minus_stove": {
+					"height": 49.0,
+					"inside_viewport": true,
+					"width": 32.0,
+					"x": 563.0,
+					"y": 518.0
+				},
+				"minus_tent": {
+					"height": 49.0,
+					"inside_viewport": true,
+					"width": 32.0,
+					"x": 563.0,
+					"y": 104.0
+				},
+				"minus_water": {
+					"height": 49.0,
+					"inside_viewport": false,
+					"width": 32.0,
+					"x": 563.0,
+					"y": 725.0
+				},
+				"plus_crampons": {
+					"height": 49.0,
+					"inside_viewport": false,
+					"width": 32.0,
+					"x": 657.0,
+					"y": 863.0
+				},
+				"plus_first_aid": {
+					"height": 49.0,
+					"inside_viewport": false,
+					"width": 32.0,
+					"x": 657.0,
+					"y": 1070.0
+				},
+				"plus_food": {
+					"height": 49.0,
+					"inside_viewport": true,
+					"width": 32.0,
+					"x": 657.0,
+					"y": 587.0
+				},
+				"plus_headlamp": {
+					"height": 49.0,
+					"inside_viewport": true,
+					"width": 32.0,
+					"x": 657.0,
+					"y": 449.0
+				},
+				"plus_ice_axe": {
+					"height": 49.0,
+					"inside_viewport": false,
+					"width": 32.0,
+					"x": 657.0,
+					"y": 932.0
+				},
+				"plus_jacket": {
+					"height": 49.0,
+					"inside_viewport": true,
+					"width": 32.0,
+					"x": 657.0,
+					"y": 311.0
+				},
+				"plus_mat": {
+					"height": 49.0,
+					"inside_viewport": true,
+					"width": 32.0,
+					"x": 657.0,
+					"y": 242.0
+				},
+				"plus_oxygen": {
+					"height": 49.0,
+					"inside_viewport": false,
+					"width": 32.0,
+					"x": 657.0,
+					"y": 794.0
+				},
+				"plus_radio": {
+					"height": 49.0,
+					"inside_viewport": false,
+					"width": 32.0,
+					"x": 657.0,
+					"y": 1139.0
+				},
+				"plus_rainwear": {
+					"height": 49.0,
+					"inside_viewport": true,
+					"width": 32.0,
+					"x": 657.0,
+					"y": 380.0
+				},
+				"plus_rope": {
+					"height": 49.0,
+					"inside_viewport": false,
+					"width": 32.0,
+					"x": 657.0,
+					"y": 1001.0
+				},
+				"plus_sleeping_bag": {
+					"height": 49.0,
+					"inside_viewport": true,
+					"width": 32.0,
+					"x": 657.0,
+					"y": 173.0
+				},
+				"plus_snack": {
+					"height": 49.0,
+					"inside_viewport": true,
+					"width": 32.0,
+					"x": 657.0,
+					"y": 656.0
+				},
+				"plus_stove": {
+					"height": 49.0,
+					"inside_viewport": true,
+					"width": 32.0,
+					"x": 657.0,
+					"y": 518.0
+				},
+				"plus_tent": {
+					"height": 49.0,
+					"inside_viewport": true,
+					"width": 32.0,
+					"x": 657.0,
+					"y": 104.0
+				},
+				"plus_water": {
+					"height": 49.0,
+					"inside_viewport": false,
+					"width": 32.0,
+					"x": 657.0,
+					"y": 725.0
+				},
+				"reset_loadout": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 489.0,
+					"x": 767.0,
+					"y": 622.0
+				}
+			},
+			"display_driver": "headless",
+			"height": 720,
+			"png_error": 2,
+			"screen": "preparation",
+			"text_controls": [
+				{
+					"height": 27.0,
+					"inside_viewport": true,
+					"text": "装備を準備する",
+					"type": "Label",
+					"width": 126.0,
+					"x": 24.0,
+					"y": 22.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "富士山 / プロトタイプ",
+					"type": "Label",
+					"width": 119.0,
+					"x": 648.0,
+					"y": 27.0
+				},
+				{
+					"height": 22.0,
+					"inside_viewport": true,
+					"text": "品目を選び、食料や水の量を調整してください。",
+					"type": "Label",
+					"width": 725.0,
+					"x": 24.0,
+					"y": 74.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": true,
+					"text": "テント / 推奨",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 104.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "キャンプで宿泊し、テント内で休憩できます。",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 135.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": true,
+					"text": "1",
+					"type": "Label",
+					"width": 42.0,
+					"x": 605.0,
+					"y": 117.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "2.5kg",
+					"type": "Label",
+					"width": 50.0,
+					"x": 699.0,
+					"y": 119.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": true,
+					"text": "寝袋 / 推奨",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 173.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "宿泊時の体力回復が10増えます。ない場合、回復は半分です。",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 204.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": true,
+					"text": "1",
+					"type": "Label",
+					"width": 42.0,
+					"x": 605.0,
+					"y": 186.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "1.2kg",
+					"type": "Label",
+					"width": 50.0,
+					"x": 699.0,
+					"y": 188.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": true,
+					"text": "マット",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 242.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "宿泊時の体温低下を防ぎます。",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 273.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": true,
+					"text": "1",
+					"type": "Label",
+					"width": 42.0,
+					"x": 605.0,
+					"y": 255.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "0.4kg",
+					"type": "Label",
+					"width": 50.0,
+					"x": 699.0,
+					"y": 257.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": true,
+					"text": "防寒着 / 推奨",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 311.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "1時間ごとの体温低下を2緩めます。",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 342.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": true,
+					"text": "1",
+					"type": "Label",
+					"width": 42.0,
+					"x": 605.0,
+					"y": 324.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "1.0kg",
+					"type": "Label",
+					"width": 50.0,
+					"x": 699.0,
+					"y": 326.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": true,
+					"text": "雨具 / 推奨",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 380.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "雪と雷雨による体温低下を2緩めます。",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 411.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": true,
+					"text": "1",
+					"type": "Label",
+					"width": 42.0,
+					"x": 605.0,
+					"y": 393.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "0.5kg",
+					"type": "Label",
+					"width": 50.0,
+					"x": 699.0,
+					"y": 395.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": true,
+					"text": "ヘッドランプ / 推奨",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 449.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "夜間の移動に加わるリスクを防ぎます。",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 480.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": true,
+					"text": "1",
+					"type": "Label",
+					"width": 42.0,
+					"x": 605.0,
+					"y": 462.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "0.1kg",
+					"type": "Label",
+					"width": 50.0,
+					"x": 699.0,
+					"y": 464.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": true,
+					"text": "ストーブと燃料",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 518.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "食事による満腹の回復が10増えます。",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 549.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": true,
+					"text": "1",
+					"type": "Label",
+					"width": 42.0,
+					"x": 605.0,
+					"y": 531.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "0.8kg",
+					"type": "Label",
+					"width": 50.0,
+					"x": 699.0,
+					"y": 533.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": true,
+					"text": "食料 / 推奨",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 587.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "食事と宿泊で1食ずつ使います。",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 618.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": true,
+					"text": "6食",
+					"type": "Label",
+					"width": 42.0,
+					"x": 605.0,
+					"y": 600.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "0.4kg",
+					"type": "Label",
+					"width": 50.0,
+					"x": 699.0,
+					"y": 602.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": true,
+					"text": "行動食",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 656.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "時間を使わず、満腹が10回復します。",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 687.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": true,
+					"text": "2個",
+					"type": "Label",
+					"width": 42.0,
+					"x": 605.0,
+					"y": 669.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "0.2kg",
+					"type": "Label",
+					"width": 50.0,
+					"x": 699.0,
+					"y": 671.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": false,
+					"text": "飲料水 / 推奨",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 725.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": false,
+					"text": "24時間で1L使います。不足中は満腹の減少が2倍です。",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 756.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": false,
+					"text": "2L",
+					"type": "Label",
+					"width": 42.0,
+					"x": 605.0,
+					"y": 738.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": false,
+					"text": "1.0kg",
+					"type": "Label",
+					"width": 50.0,
+					"x": 699.0,
+					"y": 740.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": false,
+					"text": "酸素ボンベ",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 794.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": false,
+					"text": "1本で8時間使えます。使用中は移動の体力消費が半分になります。",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 825.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": false,
+					"text": "0本",
+					"type": "Label",
+					"width": 42.0,
+					"x": 605.0,
+					"y": 807.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": false,
+					"text": "3.5kg",
+					"type": "Label",
+					"width": 50.0,
+					"x": 699.0,
+					"y": 809.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": false,
+					"text": "アイゼン",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 863.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": false,
+					"text": "雪と吹雪の移動リスクが2下がります。",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 894.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": false,
+					"text": "0",
+					"type": "Label",
+					"width": 42.0,
+					"x": 605.0,
+					"y": 876.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": false,
+					"text": "0.8kg",
+					"type": "Label",
+					"width": 50.0,
+					"x": 699.0,
+					"y": 878.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": false,
+					"text": "ピッケル",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 932.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": false,
+					"text": "滑落時の体力低下と、区間を戻る距離が半分になります。",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 963.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": false,
+					"text": "0",
+					"type": "Label",
+					"width": 42.0,
+					"x": 605.0,
+					"y": 945.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": false,
+					"text": "0.6kg",
+					"type": "Label",
+					"width": 50.0,
+					"x": 699.0,
+					"y": 947.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": false,
+					"text": "ハーネスとロープ",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 1001.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": false,
+					"text": "難易度が最高の区間では、移動リスクが3下がります。",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 1032.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": false,
+					"text": "0",
+					"type": "Label",
+					"width": 42.0,
+					"x": 605.0,
+					"y": 1014.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": false,
+					"text": "1.5kg",
+					"type": "Label",
+					"width": 50.0,
+					"x": 699.0,
+					"y": 1016.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": false,
+					"text": "救急用品",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 1070.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": false,
+					"text": "時間を使わず、軽傷を1回治せます。",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 1101.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": false,
+					"text": "1回",
+					"type": "Label",
+					"width": 42.0,
+					"x": 605.0,
+					"y": 1083.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": false,
+					"text": "0.5kg",
+					"type": "Label",
+					"width": 50.0,
+					"x": 699.0,
+					"y": 1085.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": false,
+					"text": "無線機",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 1139.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": false,
+					"text": "キャンプ以外の場所でも救助を要請できます。",
+					"type": "Label",
+					"width": 529.0,
+					"x": 24.0,
+					"y": 1170.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": false,
+					"text": "1",
+					"type": "Label",
+					"width": 42.0,
+					"x": 605.0,
+					"y": 1152.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": false,
+					"text": "0.3kg",
+					"type": "Label",
+					"width": 50.0,
+					"x": 699.0,
+					"y": 1154.0
+				},
+				{
+					"height": 40.0,
+					"inside_viewport": true,
+					"text": "合計 12.10kg",
+					"type": "Label",
+					"width": 489.0,
+					"x": 767.0,
+					"y": 466.0
+				},
+				{
+					"height": 22.0,
+					"inside_viewport": true,
+					"text": "目安 15kg / 上限 22kg",
+					"type": "Label",
+					"width": 489.0,
+					"x": 767.0,
+					"y": 514.0
+				},
+				{
+					"height": 22.0,
+					"inside_viewport": true,
+					"text": "重量は目安の範囲内です。",
+					"type": "Label",
+					"width": 489.0,
+					"x": 767.0,
+					"y": 562.0
+				},
+				{
+					"height": 22.0,
+					"inside_viewport": true,
+					"text": "ライト",
+					"type": "Label",
+					"width": 489.0,
+					"x": 767.0,
+					"y": 592.0
+				}
+			],
+			"width": 1280
+		},
+		"04-ascent": {
+			"buttons": {
+				"back": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 426.0,
+					"x": 830.0,
+					"y": 18.0
+				},
+				"first_aid": {
+					"height": 32.0,
+					"inside_viewport": true,
+					"width": 182.0,
+					"x": 727.0,
+					"y": 499.0
+				},
+				"meal": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 233.0,
+					"x": 535.0,
+					"y": 433.0
+				},
+				"move": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 233.0,
+					"x": 535.0,
+					"y": 389.0
+				},
+				"oxygen": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 232.0,
+					"x": 780.0,
+					"y": 433.0
+				},
+				"rescue": {
+					"height": 32.0,
+					"inside_viewport": true,
+					"width": 182.0,
+					"x": 919.0,
+					"y": 499.0
+				},
+				"rest": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 232.0,
+					"x": 780.0,
+					"y": 389.0
+				},
+				"retreat": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 232.0,
+					"x": 1024.0,
+					"y": 433.0
+				},
+				"sleep": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 232.0,
+					"x": 1024.0,
+					"y": 389.0
+				},
+				"snack": {
+					"height": 32.0,
+					"inside_viewport": true,
+					"width": 182.0,
+					"x": 535.0,
+					"y": 499.0
+				}
+			},
+			"display_driver": "headless",
+			"height": 720,
+			"png_error": 2,
+			"screen": "expedition",
+			"text_controls": [
+				{
+					"height": 27.0,
+					"inside_viewport": true,
+					"text": "登山シミュレーション / 登山",
+					"type": "Label",
+					"width": 231.0,
+					"x": 24.0,
+					"y": 22.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "富士山 / プロトタイプ",
+					"type": "Label",
+					"width": 119.0,
+					"x": 701.0,
+					"y": 27.0
+				},
+				{
+					"height": 32.0,
+					"inside_viewport": true,
+					"text": "1日目 08:00",
+					"type": "Label",
+					"width": 111.0,
+					"x": 535.0,
+					"y": 74.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "ライト",
+					"type": "Label",
+					"width": 36.0,
+					"x": 1220.0,
+					"y": 81.0
+				},
+				{
+					"height": 22.0,
+					"inside_viewport": true,
+					"text": "八合目 / 3100m",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 111.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "体力",
+					"type": "Label",
+					"width": 26.0,
+					"x": 535.0,
+					"y": 138.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "64 / 100",
+					"type": "Label",
+					"width": 47.0,
+					"x": 721.0,
+					"y": 138.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "満腹",
+					"type": "Label",
+					"width": 26.0,
+					"x": 780.0,
+					"y": 138.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "76 / 100",
+					"type": "Label",
+					"width": 47.0,
+					"x": 965.0,
+					"y": 138.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "体温",
+					"type": "Label",
+					"width": 26.0,
+					"x": 1024.0,
+					"y": 138.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "100 / 100",
+					"type": "Label",
+					"width": 55.0,
+					"x": 1201.0,
+					"y": 138.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "血中酸素",
+					"type": "Label",
+					"width": 52.0,
+					"x": 535.0,
+					"y": 188.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "90%",
+					"type": "Label",
+					"width": 27.0,
+					"x": 741.0,
+					"y": 188.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "高山病",
+					"type": "Label",
+					"width": 39.0,
+					"x": 780.0,
+					"y": 188.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "0 / 100",
+					"type": "Label",
+					"width": 40.0,
+					"x": 972.0,
+					"y": 188.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "順応度",
+					"type": "Label",
+					"width": 39.0,
+					"x": 1024.0,
+					"y": 188.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "0 / 100",
+					"type": "Label",
+					"width": 40.0,
+					"x": 1216.0,
+					"y": 188.0
+				},
+				{
+					"height": 24.0,
+					"inside_viewport": true,
+					"text": "現在 晴れ",
+					"type": "Label",
+					"width": 68.0,
+					"x": 535.0,
+					"y": 235.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "04時発表 / 的中率 80%",
+					"type": "Label",
+					"width": 123.0,
+					"x": 1133.0,
+					"y": 238.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "04–10時 晴れ / 10–16時 晴れ",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 264.0
+				},
+				{
+					"height": 24.0,
+					"inside_viewport": true,
+					"text": "次の区間: 中 / 事故 3.0%・1時間",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 289.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "区間 +3.0 / 疲労 +0.0 / 天候 +0.0 / 重量 +0.0 / 下山 +0.0 / 高山病 +0.0",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 318.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "区間の危険: 強風 / 標高帯 B1",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 341.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "食料 6食 / 水 1.83L / 酸素 0時間 / 11.93kg",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 364.0
+				},
+				{
+					"height": 17.0,
+					"inside_viewport": true,
+					"text": "酸素が残っていません。",
+					"type": "Label",
+					"width": 232.0,
+					"x": 780.0,
+					"y": 477.0
+				},
+				{
+					"height": 32.0,
+					"inside_viewport": true,
+					"text": "酸素の連続使用",
+					"type": "CheckButton",
+					"width": 144.0,
+					"x": 1111.0,
+					"y": 499.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "行動ログ / 直近10時間",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 536.0
+				},
+				{
+					"height": 121.0,
+					"inside_viewport": true,
+					"text": "",
+					"type": "RichTextLabel",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 559.0
+				},
+				{
+					"height": 17.0,
+					"inside_viewport": true,
+					"text": "オートセーブしました。",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 685.0
+				}
+			],
+			"width": 1280
+		},
+		"05-descent": {
+			"buttons": {
+				"back": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 426.0,
+					"x": 830.0,
+					"y": 18.0
+				},
+				"first_aid": {
+					"height": 32.0,
+					"inside_viewport": true,
+					"width": 182.0,
+					"x": 727.0,
+					"y": 524.0
+				},
+				"meal": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 233.0,
+					"x": 535.0,
+					"y": 458.0
+				},
+				"move": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 233.0,
+					"x": 535.0,
+					"y": 389.0
+				},
+				"oxygen": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 232.0,
+					"x": 780.0,
+					"y": 458.0
+				},
+				"rescue": {
+					"height": 32.0,
+					"inside_viewport": true,
+					"width": 182.0,
+					"x": 919.0,
+					"y": 524.0
+				},
+				"rest": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 232.0,
+					"x": 780.0,
+					"y": 389.0
+				},
+				"retreat": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 232.0,
+					"x": 1024.0,
+					"y": 458.0
+				},
+				"sleep": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 232.0,
+					"x": 1024.0,
+					"y": 389.0
+				},
+				"snack": {
+					"height": 32.0,
+					"inside_viewport": true,
+					"width": 182.0,
+					"x": 535.0,
+					"y": 524.0
+				}
+			},
+			"display_driver": "headless",
+			"height": 720,
+			"png_error": 2,
+			"screen": "expedition",
+			"text_controls": [
+				{
+					"height": 27.0,
+					"inside_viewport": true,
+					"text": "登山シミュレーション / 下山",
+					"type": "Label",
+					"width": 231.0,
+					"x": 24.0,
+					"y": 22.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "富士山 / プロトタイプ",
+					"type": "Label",
+					"width": 119.0,
+					"x": 701.0,
+					"y": 27.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "下山用の体力と食料を確かめてください。帰還するまで登山は続きます。",
+					"type": "Label",
+					"width": 501.0,
+					"x": 24.0,
+					"y": 684.0
+				},
+				{
+					"height": 32.0,
+					"inside_viewport": true,
+					"text": "1日目 20:00",
+					"type": "Label",
+					"width": 111.0,
+					"x": 535.0,
+					"y": 74.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "ライト",
+					"type": "Label",
+					"width": 36.0,
+					"x": 1220.0,
+					"y": 81.0
+				},
+				{
+					"height": 22.0,
+					"inside_viewport": true,
+					"text": "富士山山頂 / 3776m",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 111.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "体力",
+					"type": "Label",
+					"width": 26.0,
+					"x": 535.0,
+					"y": 138.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "76 / 100",
+					"type": "Label",
+					"width": 47.0,
+					"x": 721.0,
+					"y": 138.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "満腹",
+					"type": "Label",
+					"width": 26.0,
+					"x": 780.0,
+					"y": 138.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "88 / 100",
+					"type": "Label",
+					"width": 47.0,
+					"x": 965.0,
+					"y": 138.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "体温",
+					"type": "Label",
+					"width": 26.0,
+					"x": 1024.0,
+					"y": 138.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "100 / 100",
+					"type": "Label",
+					"width": 55.0,
+					"x": 1201.0,
+					"y": 138.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "血中酸素",
+					"type": "Label",
+					"width": 52.0,
+					"x": 535.0,
+					"y": 188.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "92%",
+					"type": "Label",
+					"width": 27.0,
+					"x": 741.0,
+					"y": 188.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "高山病",
+					"type": "Label",
+					"width": 39.0,
+					"x": 780.0,
+					"y": 188.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "0 / 100",
+					"type": "Label",
+					"width": 40.0,
+					"x": 972.0,
+					"y": 188.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "順応度",
+					"type": "Label",
+					"width": 39.0,
+					"x": 1024.0,
+					"y": 188.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "15 / 100",
+					"type": "Label",
+					"width": 47.0,
+					"x": 1209.0,
+					"y": 188.0
+				},
+				{
+					"height": 24.0,
+					"inside_viewport": true,
+					"text": "現在 晴れ",
+					"type": "Label",
+					"width": 68.0,
+					"x": 535.0,
+					"y": 235.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "04時発表 / 的中率 80%",
+					"type": "Label",
+					"width": 123.0,
+					"x": 1133.0,
+					"y": 238.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "04–10時 晴れ / 10–16時 晴れ",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 264.0
+				},
+				{
+					"height": 24.0,
+					"inside_viewport": true,
+					"text": "次の区間: 中 / 事故 5.0%・1時間",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 289.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "区間 +3.0 / 疲労 +0.0 / 天候 +0.0 / 重量 +0.0 / 下山 +2.0 / 高山病 +0.0",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 318.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "区間の危険: 強風と低温 / 標高帯 B1",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 341.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "食料 5食 / 水 1.33L / 酸素 0時間 / 11.03kg",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 364.0
+				},
+				{
+					"height": 17.0,
+					"inside_viewport": true,
+					"text": "この場所ではテントを張れません。",
+					"type": "Label",
+					"width": 232.0,
+					"x": 1024.0,
+					"y": 433.0
+				},
+				{
+					"height": 17.0,
+					"inside_viewport": true,
+					"text": "酸素が残っていません。",
+					"type": "Label",
+					"width": 232.0,
+					"x": 780.0,
+					"y": 502.0
+				},
+				{
+					"height": 17.0,
+					"inside_viewport": true,
+					"text": "下山中です。上方向には戻れません。",
+					"type": "Label",
+					"width": 232.0,
+					"x": 1024.0,
+					"y": 502.0
+				},
+				{
+					"height": 32.0,
+					"inside_viewport": true,
+					"text": "酸素の連続使用",
+					"type": "CheckButton",
+					"width": 144.0,
+					"x": 1111.0,
+					"y": 524.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "行動ログ / 直近10時間",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 561.0
+				},
+				{
+					"height": 96.0,
+					"inside_viewport": true,
+					"text": "",
+					"type": "RichTextLabel",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 584.0
+				},
+				{
+					"height": 17.0,
+					"inside_viewport": true,
+					"text": "オートセーブしました。",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 685.0
+				}
+			],
+			"width": 1280
+		},
+		"06-weather-warning-fixture": {
+			"buttons": {
+				"back": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 426.0,
+					"x": 830.0,
+					"y": 18.0
+				},
+				"first_aid": {
+					"height": 32.0,
+					"inside_viewport": true,
+					"width": 182.0,
+					"x": 727.0,
+					"y": 524.0
+				},
+				"meal": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 233.0,
+					"x": 535.0,
+					"y": 458.0
+				},
+				"move": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 233.0,
+					"x": 535.0,
+					"y": 389.0
+				},
+				"oxygen": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 232.0,
+					"x": 780.0,
+					"y": 458.0
+				},
+				"rescue": {
+					"height": 32.0,
+					"inside_viewport": true,
+					"width": 182.0,
+					"x": 919.0,
+					"y": 524.0
+				},
+				"rest": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 232.0,
+					"x": 780.0,
+					"y": 389.0
+				},
+				"retreat": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 232.0,
+					"x": 1024.0,
+					"y": 458.0
+				},
+				"sleep": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 232.0,
+					"x": 1024.0,
+					"y": 389.0
+				},
+				"snack": {
+					"height": 32.0,
+					"inside_viewport": true,
+					"width": 182.0,
+					"x": 535.0,
+					"y": 524.0
+				}
+			},
+			"display_driver": "headless",
+			"height": 720,
+			"png_error": 2,
+			"screen": "expedition",
+			"text_controls": [
+				{
+					"height": 27.0,
+					"inside_viewport": true,
+					"text": "登山シミュレーション / 下山",
+					"type": "Label",
+					"width": 231.0,
+					"x": 24.0,
+					"y": 22.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "富士山 / プロトタイプ",
+					"type": "Label",
+					"width": 119.0,
+					"x": 701.0,
+					"y": 27.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "軽傷あり",
+					"type": "Label",
+					"width": 501.0,
+					"x": 24.0,
+					"y": 580.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "強風に注意。次の区間のリスクを確認してください。",
+					"type": "Label",
+					"width": 501.0,
+					"x": 24.0,
+					"y": 606.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "下山用の体力と食料を確かめてください。帰還するまで登山は続きます。",
+					"type": "Label",
+					"width": 501.0,
+					"x": 24.0,
+					"y": 632.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "区間の途中です。登りを中断した場合は出発側へ戻り、下山中は下のノードへ進みます。",
+					"type": "Label",
+					"width": 501.0,
+					"x": 24.0,
+					"y": 658.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "飲料水が不足しています。満腹が通常の2倍減ります。",
+					"type": "Label",
+					"width": 501.0,
+					"x": 24.0,
+					"y": 684.0
+				},
+				{
+					"height": 32.0,
+					"inside_viewport": true,
+					"text": "1日目 20:00",
+					"type": "Label",
+					"width": 111.0,
+					"x": 535.0,
+					"y": 74.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "ライト",
+					"type": "Label",
+					"width": 36.0,
+					"x": 1220.0,
+					"y": 81.0
+				},
+				{
+					"height": 22.0,
+					"inside_viewport": true,
+					"text": "八合五勺と富士山山頂の途中 / 3588m",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 111.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "体力",
+					"type": "Label",
+					"width": 26.0,
+					"x": 535.0,
+					"y": 138.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "14 / 100",
+					"type": "Label",
+					"width": 47.0,
+					"x": 721.0,
+					"y": 138.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "満腹",
+					"type": "Label",
+					"width": 26.0,
+					"x": 780.0,
+					"y": 138.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "0 / 100",
+					"type": "Label",
+					"width": 40.0,
+					"x": 972.0,
+					"y": 138.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "体温",
+					"type": "Label",
+					"width": 26.0,
+					"x": 1024.0,
+					"y": 138.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "25 / 100",
+					"type": "Label",
+					"width": 47.0,
+					"x": 1209.0,
+					"y": 138.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "血中酸素",
+					"type": "Label",
+					"width": 52.0,
+					"x": 535.0,
+					"y": 188.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "92%",
+					"type": "Label",
+					"width": 27.0,
+					"x": 741.0,
+					"y": 188.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "高山病",
+					"type": "Label",
+					"width": 39.0,
+					"x": 780.0,
+					"y": 188.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "60 / 100",
+					"type": "Label",
+					"width": 47.0,
+					"x": 965.0,
+					"y": 188.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "順応度",
+					"type": "Label",
+					"width": 39.0,
+					"x": 1024.0,
+					"y": 188.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "15 / 100",
+					"type": "Label",
+					"width": 47.0,
+					"x": 1209.0,
+					"y": 188.0
+				},
+				{
+					"height": 24.0,
+					"inside_viewport": true,
+					"text": "現在 吹雪",
+					"type": "Label",
+					"width": 68.0,
+					"x": 535.0,
+					"y": 235.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "04時発表 / 的中率 80%",
+					"type": "Label",
+					"width": 123.0,
+					"x": 1133.0,
+					"y": 238.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "04–10時 晴れ / 10–16時 晴れ",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 264.0
+				},
+				{
+					"height": 24.0,
+					"inside_viewport": true,
+					"text": "次の区間: 危険 / 事故 23.0%・1時間",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 289.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "区間 +3.0 / 疲労 +7.0 / 天候 +8.0 / 重量 +0.0 / 下山 +2.0 / 高山病 +3.0",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 318.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "区間の危険: 強風と低温 / 標高帯 B1",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 341.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "食料 5食 / 水 0.00L / 酸素 0時間 / 9.70kg",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 364.0
+				},
+				{
+					"height": 17.0,
+					"inside_viewport": true,
+					"text": "区間の途中では選べません。",
+					"type": "Label",
+					"width": 232.0,
+					"x": 1024.0,
+					"y": 433.0
+				},
+				{
+					"height": 17.0,
+					"inside_viewport": true,
+					"text": "区間の途中では選べません。",
+					"type": "Label",
+					"width": 232.0,
+					"x": 780.0,
+					"y": 502.0
+				},
+				{
+					"height": 17.0,
+					"inside_viewport": true,
+					"text": "下山中です。上方向には戻れません。",
+					"type": "Label",
+					"width": 232.0,
+					"x": 1024.0,
+					"y": 502.0
+				},
+				{
+					"height": 32.0,
+					"inside_viewport": true,
+					"text": "酸素の連続使用",
+					"type": "CheckButton",
+					"width": 144.0,
+					"x": 1111.0,
+					"y": 524.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "行動ログ / 直近10時間",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 561.0
+				},
+				{
+					"height": 96.0,
+					"inside_viewport": true,
+					"text": "",
+					"type": "RichTextLabel",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 584.0
+				},
+				{
+					"height": 17.0,
+					"inside_viewport": true,
+					"text": "オートセーブしました。",
+					"type": "Label",
+					"width": 721.0,
+					"x": 535.0,
+					"y": 685.0
+				}
+			],
+			"width": 1280
+		},
+		"07-result": {
+			"buttons": {
+				"to_mountains": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 266.0,
+					"x": 24.0,
+					"y": 666.0
+				},
+				"to_title": {
+					"height": 36.0,
+					"inside_viewport": true,
+					"width": 267.0,
+					"x": 300.0,
+					"y": 666.0
+				}
+			},
+			"display_driver": "headless",
+			"height": 720,
+			"png_error": 2,
+			"screen": "result",
+			"text_controls": [
+				{
+					"height": 27.0,
+					"inside_viewport": true,
+					"text": "結果",
+					"type": "Label",
+					"width": 36.0,
+					"x": 24.0,
+					"y": 18.0
+				},
+				{
+					"height": 18.0,
+					"inside_viewport": true,
+					"text": "富士山 / プロトタイプ",
+					"type": "Label",
+					"width": 119.0,
+					"x": 1137.0,
+					"y": 22.0
+				},
+				{
+					"height": 42.0,
+					"inside_viewport": true,
+					"text": "登頂して帰還",
+					"type": "Label",
+					"width": 543.0,
+					"x": 24.0,
+					"y": 65.0
+				},
+				{
+					"height": 23.0,
+					"inside_viewport": true,
+					"text": "登山口まで下山しました。",
+					"type": "Label",
+					"width": 543.0,
+					"x": 24.0,
+					"y": 115.0
+				},
+				{
+					"height": 22.0,
+					"inside_viewport": true,
+					"text": "登頂と下山を終えました。登頂記録を保存します。",
+					"type": "Label",
+					"width": 543.0,
+					"x": 24.0,
+					"y": 146.0
+				},
+				{
+					"height": 22.0,
+					"inside_viewport": true,
+					"text": "最高標高 3776m / 所要 0.8日（20時間）",
+					"type": "Label",
+					"width": 543.0,
+					"x": 24.0,
+					"y": 176.0
+				},
+				{
+					"height": 22.0,
+					"inside_viewport": true,
+					"text": "登頂日時: 1日目 20:00",
+					"type": "Label",
+					"width": 543.0,
+					"x": 24.0,
+					"y": 206.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "天候判断: 予報と実際の天候の違いを0回記録しました。",
+					"type": "Label",
+					"width": 543.0,
+					"x": 24.0,
+					"y": 582.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "体力管理: 状態が危険域に入った回数は0回でした。",
+					"type": "Label",
+					"width": 543.0,
+					"x": 24.0,
+					"y": 610.0
+				},
+				{
+					"height": 20.0,
+					"inside_viewport": true,
+					"text": "順応: 標高3000m以上で1回宿泊しました。",
+					"type": "Label",
+					"width": 543.0,
+					"x": 24.0,
+					"y": 638.0
+				},
+				{
+					"height": 27.0,
+					"inside_viewport": true,
+					"text": "登山ログ",
+					"type": "Label",
+					"width": 679.0,
+					"x": 577.0,
+					"y": 65.0
+				},
+				{
+					"height": 602.0,
+					"inside_viewport": true,
+					"text": "",
+					"type": "RichTextLabel",
+					"width": 679.0,
+					"x": 577.0,
+					"y": 100.0
+				}
+			],
+			"width": 1280
+		}
+	},
+	"layout_failures": 0
+}

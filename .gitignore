@@ -1,0 +1,5 @@
+.runtime/
+game/.godot/
+**/__pycache__/
+build/
+run1*.log

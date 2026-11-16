@@ -1,0 +1,187 @@
+{
+  "exports": [
+    {
+      "preset": "Windows Desktop",
+      "command": [
+        "/home/hatch/.local/opt/godot-4.7.2/Godot_v4.7.2-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "game",
+        "--export-release",
+        "Windows Desktop",
+        "/home/hatch/workspace/mountaineering-game/build/windows/MountaineeringPrototype.exe"
+      ],
+      "exit_code": 0,
+      "artifact_exists": true,
+      "success": true,
+      "environment_errors": [
+        "ERROR: Condition \"_sock == -1\" is true. Returning: FAILED",
+        "ERROR: Condition \"err != OK\" is true. Returning: ERR_CANT_CREATE",
+        "ERROR: Condition \"_sock == -1\" is true. Returning: FAILED",
+        "ERROR: Condition \"err != OK\" is true. Returning: ERR_CANT_CREATE"
+      ],
+      "other_errors": [],
+      "log": "reports/run1/export-windows.log"
+    },
+    {
+      "preset": "Web",
+      "command": [
+        "/home/hatch/.local/opt/godot-4.7.2/Godot_v4.7.2-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "game",
+        "--export-release",
+        "Web",
+        "/home/hatch/workspace/mountaineering-game/build/web/index.html"
+      ],
+      "exit_code": 0,
+      "artifact_exists": true,
+      "success": true,
+      "environment_errors": [
+        "ERROR: Condition \"_sock == -1\" is true. Returning: FAILED",
+        "ERROR: Condition \"err != OK\" is true. Returning: ERR_CANT_CREATE",
+        "ERROR: Condition \"_sock == -1\" is true. Returning: FAILED",
+        "ERROR: Condition \"err != OK\" is true. Returning: ERR_CANT_CREATE"
+      ],
+      "other_errors": [],
+      "log": "reports/run1/export-web.log"
+    }
+  ],
+  "files": [
+    {
+      "path": "build/mountaineering-prototype-web.zip",
+      "bytes": 10482276,
+      "sha256": "6000f13f827d6ebb59a78fce8ef84f4afa94638def831af14ea93bd1a2cfb801"
+    },
+    {
+      "path": "build/mountaineering-prototype-windows.zip",
+      "bytes": 38342634,
+      "sha256": "fdb97f71cce3938a83b866595e7a3988d3bd1c320483cc3ff18ca63502b28904"
+    },
+    {
+      "path": "build/web/README.txt",
+      "bytes": 461,
+      "sha256": "4907b377847a32d83e47e279d4a8515c76661ece6734543310218096e4a0ed57"
+    },
+    {
+      "path": "build/web/data/equipment.json",
+      "bytes": 2486,
+      "sha256": "5967e14f0cc21cffb4ce4148c1c740bdd82c28308c91e4550764d32efdc8d564"
+    },
+    {
+      "path": "build/web/data/mountains/catalog.json",
+      "bytes": 369,
+      "sha256": "000f1b6065c29faf00fcfe118a8e28633eceb39824ddf45c47880c10a37a9b3a"
+    },
+    {
+      "path": "build/web/data/mountains/fuji.json",
+      "bytes": 1167,
+      "sha256": "7ea87f167c90904bc2d4200c75d00b0206b4152c5bdbd3329a13c7380887ca54"
+    },
+    {
+      "path": "build/web/data/rules.json",
+      "bytes": 3977,
+      "sha256": "a753589ecadfa06c19e198872c306d42e16c292ad88c8ef6db5e7c682ab9e742"
+    },
+    {
+      "path": "build/web/data/strings.ja.json",
+      "bytes": 10354,
+      "sha256": "878870a8ca3021a59598c5879550084729fa98942e98f6c5c0f072e789342d29"
+    },
+    {
+      "path": "build/web/index.audio.position.worklet.js",
+      "bytes": 2973,
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+    },
+    {
+      "path": "build/web/index.audio.worklet.js",
+      "bytes": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    {
+      "path": "build/web/index.html",
+      "bytes": 5339,
+      "sha256": "fed4bf44836b0117025daf107a638048adc742f068cf669fb76b6078b6d45f20"
+    },
+    {
+      "path": "build/web/index.js",
+      "bytes": 279815,
+      "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
+    },
+    {
+      "path": "build/web/index.pck",
+      "bytes": 257588,
+      "sha256": "a9095f4ba2d318bd3e46a52e43aacb7c210dd27c9fdfabf188286485121d5f32"
+    },
+    {
+      "path": "build/web/index.png",
+      "bytes": 21443,
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e"
+    },
+    {
+      "path": "build/web/index.wasm",
+      "bytes": 39514754,
+      "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
+    },
+    {
+      "path": "build/web/licenses/Godot-ThirdParty.txt",
+      "bytes": 105807,
+      "sha256": "f2e7882bb1d6aa3a18ed2346539d93014e5e3ef29b01db7245bbf0e2da65d876"
+    },
+    {
+      "path": "build/web/licenses/Noto.txt",
+      "bytes": 14712,
+      "sha256": "849f4ea9c214fa4ac3593b770c699f387534b11ce671264c1b10d85bdcb5997b"
+    },
+    {
+      "path": "build/windows/MountaineeringPrototype.exe",
+      "bytes": 109268480,
+      "sha256": "d34d36f3be1a6c49c56525ae86469b92e4f417ddf0b43cf00dd80c385c4b0562"
+    },
+    {
+      "path": "build/windows/MountaineeringPrototype.pck",
+      "bytes": 257588,
+      "sha256": "a9095f4ba2d318bd3e46a52e43aacb7c210dd27c9fdfabf188286485121d5f32"
+    },
+    {
+      "path": "build/windows/README.txt",
+      "bytes": 377,
+      "sha256": "5c22d3ae05e597b64038308923fd19a038c2363f429e2f60cb12efe232589886"
+    },
+    {
+      "path": "build/windows/data/equipment.json",
+      "bytes": 2486,
+      "sha256": "5967e14f0cc21cffb4ce4148c1c740bdd82c28308c91e4550764d32efdc8d564"
+    },
+    {
+      "path": "build/windows/data/mountains/catalog.json",
+      "bytes": 369,
+      "sha256": "000f1b6065c29faf00fcfe118a8e28633eceb39824ddf45c47880c10a37a9b3a"
+    },
+    {
+      "path": "build/windows/data/mountains/fuji.json",
+      "bytes": 1167,
+      "sha256": "7ea87f167c90904bc2d4200c75d00b0206b4152c5bdbd3329a13c7380887ca54"
+    },
+    {
+      "path": "build/windows/data/rules.json",
+      "bytes": 3977,
+      "sha256": "a753589ecadfa06c19e198872c306d42e16c292ad88c8ef6db5e7c682ab9e742"
+    },
+    {
+      "path": "build/windows/data/strings.ja.json",
+      "bytes": 10354,
+      "sha256": "878870a8ca3021a59598c5879550084729fa98942e98f6c5c0f072e789342d29"
+    },
+    {
+      "path": "build/windows/licenses/Godot-ThirdParty.txt",
+      "bytes": 105807,
+      "sha256": "f2e7882bb1d6aa3a18ed2346539d93014e5e3ef29b01db7245bbf0e2da65d876"
+    },
+    {
+      "path": "build/windows/licenses/Noto.txt",
+      "bytes": 14712,
+      "sha256": "849f4ea9c214fa4ac3593b770c699f387534b11ce671264c1b10d85bdcb5997b"
+    }
+  ]
+}

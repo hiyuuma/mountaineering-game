@@ -1,0 +1,1787 @@
+[
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 0,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 1,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 2,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 3,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 4,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 5,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"rest",
+			"move",
+			"first_aid",
+			"rest",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"rest",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 6,
+		"time": 40
+	},
+	{
+		"actions": [
+			"move",
+			"retreat",
+			"move"
+		],
+		"highest": 2305.0,
+		"mode": "real",
+		"result": "retreated",
+		"seed": 7,
+		"time": 6
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"rest",
+			"move",
+			"first_aid",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 8,
+		"time": 34
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 9,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"rest",
+			"move",
+			"first_aid",
+			"sleep",
+			"move",
+			"rest",
+			"rest",
+			"rest",
+			"rest",
+			"rest"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "rescue",
+		"seed": 10,
+		"time": 36
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 11,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 12,
+		"time": 36
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 13,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"rest",
+			"rest",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 14,
+		"time": 36
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 15,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 16,
+		"time": 35
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 17,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"rest",
+			"rest",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 18,
+		"time": 39
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"rest",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 19,
+		"time": 35
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"retreat",
+			"rest",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3100.0,
+		"mode": "real",
+		"result": "retreated",
+		"seed": 20,
+		"time": 24
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 21,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"retreat",
+			"move"
+		],
+		"highest": 2502.5,
+		"mode": "real",
+		"result": "retreated",
+		"seed": 22,
+		"time": 7
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 23,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"rest",
+			"move",
+			"first_aid",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 24,
+		"time": 34
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 25,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 26,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 27,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"rest",
+			"rest",
+			"rest",
+			"rest",
+			"rest",
+			"move",
+			"first_aid",
+			"sleep",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 28,
+		"time": 40
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "real",
+		"result": "returned",
+		"seed": 29,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 0,
+		"time": 24
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 1,
+		"time": 24
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 2,
+		"time": 24
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 3,
+		"time": 24
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 4,
+		"time": 24
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"move",
+			"rest",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 5,
+		"time": 25
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"rest",
+			"move",
+			"first_aid",
+			"rest",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 6,
+		"time": 39
+	},
+	{
+		"actions": [
+			"move",
+			"retreat",
+			"move"
+		],
+		"highest": 2305.0,
+		"mode": "light",
+		"result": "retreated",
+		"seed": 7,
+		"time": 6
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"first_aid",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 8,
+		"time": 33
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 9,
+		"time": 24
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"first_aid",
+			"sleep",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 10,
+		"time": 42
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 11,
+		"time": 24
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 12,
+		"time": 35
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 13,
+		"time": 24
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 14,
+		"time": 34
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 15,
+		"time": 24
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"move",
+			"rest",
+			"rest",
+			"move",
+			"rest",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 16,
+		"time": 30
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 17,
+		"time": 24
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"rest",
+			"rest",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 18,
+		"time": 38
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 19,
+		"time": 34
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"retreat",
+			"rest",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3100.0,
+		"mode": "light",
+		"result": "retreated",
+		"seed": 20,
+		"time": 24
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 21,
+		"time": 24
+	},
+	{
+		"actions": [
+			"move",
+			"retreat",
+			"move"
+		],
+		"highest": 2502.5,
+		"mode": "light",
+		"result": "retreated",
+		"seed": 22,
+		"time": 7
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 23,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"first_aid",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 24,
+		"time": 33
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 25,
+		"time": 24
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 26,
+		"time": 24
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 27,
+		"time": 24
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"rest",
+			"rest",
+			"rest",
+			"rest",
+			"move",
+			"first_aid",
+			"sleep",
+			"move",
+			"move",
+			"rest",
+			"rest",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 28,
+		"time": 42
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "light",
+		"result": "returned",
+		"seed": 29,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 0,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 1,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 2,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 3,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 4,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 5,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"rest",
+			"move",
+			"first_aid",
+			"rest",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"rest",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 6,
+		"time": 40
+	},
+	{
+		"actions": [
+			"move",
+			"retreat",
+			"move"
+		],
+		"highest": 2305.0,
+		"mode": "off",
+		"result": "retreated",
+		"seed": 7,
+		"time": 6
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"rest",
+			"move",
+			"first_aid",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 8,
+		"time": 34
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 9,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"rest",
+			"move",
+			"first_aid",
+			"sleep",
+			"move",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 10,
+		"time": 44
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 11,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 12,
+		"time": 36
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 13,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"rest",
+			"rest",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 14,
+		"time": 36
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 15,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 16,
+		"time": 35
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 17,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"rest",
+			"rest",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 18,
+		"time": 39
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"rest",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 19,
+		"time": 35
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"retreat",
+			"rest",
+			"rest",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3100.0,
+		"mode": "off",
+		"result": "retreated",
+		"seed": 20,
+		"time": 24
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 21,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"retreat",
+			"move"
+		],
+		"highest": 2502.5,
+		"mode": "off",
+		"result": "retreated",
+		"seed": 22,
+		"time": 7
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 23,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"rest",
+			"move",
+			"first_aid",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 24,
+		"time": 34
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 25,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 26,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 27,
+		"time": 32
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"rest",
+			"rest",
+			"rest",
+			"rest",
+			"rest",
+			"move",
+			"first_aid",
+			"sleep",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 28,
+		"time": 40
+	},
+	{
+		"actions": [
+			"move",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"sleep",
+			"move",
+			"move",
+			"move"
+		],
+		"highest": 3776.0,
+		"mode": "off",
+		"result": "returned",
+		"seed": 29,
+		"time": 32
+	}
+]

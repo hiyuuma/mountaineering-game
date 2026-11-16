@@ -1,0 +1,1382 @@
+{
+	"autoplay_count": 90,
+	"checks": [
+		{
+			"detail": "",
+			"name": "data_load",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "fuji_route_matches_spec",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "other_mountains_are_locked",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "default_loadout_weight",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "data_bundle_replaces_rules_without_code_changes",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "incomplete_data_bundle_rejected_atomically",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "initial_status",
+			"passed": true
+		},
+		{
+			"detail": {
+				"acclimatization": 0.0,
+				"cause": "",
+				"critical_turns": 0,
+				"danger_entries": 0,
+				"edge": {},
+				"forecast": {
+					"accuracy": 80,
+					"issued_at": 4,
+					"slots": [
+						{
+							"end": 10,
+							"start": 4,
+							"weather": "clear"
+						},
+						{
+							"end": 16,
+							"start": 10,
+							"weather": "clear"
+						}
+					]
+				},
+				"forecast_misses": [],
+				"high_sleeps": 0,
+				"inventory": {
+					"crampons": 0.0,
+					"first_aid": 1.0,
+					"food": 6.0,
+					"headlamp": 1.0,
+					"ice_axe": 0.0,
+					"jacket": 1.0,
+					"mat": 1.0,
+					"oxygen": 0.0,
+					"radio": 1.0,
+					"rainwear": 1.0,
+					"rope": 0.0,
+					"sleeping_bag": 1.0,
+					"snack": 2.0,
+					"stove": 1.0,
+					"tent": 1.0,
+					"water": 1.95833333333333
+				},
+				"logs": [
+					{
+						"text": "富士山へ出発しました。モードはリアルです。",
+						"time": 4
+					},
+					{
+						"text": "1時間休憩しました。",
+						"time": 5
+					}
+				],
+				"major_injury": false,
+				"maximum_altitude": 2305.0,
+				"minor_injury": false,
+				"mode": "real",
+				"mountain_id": "fuji",
+				"node": 0,
+				"oxygen_left": 0.0,
+				"oxygen_on": false,
+				"pending_action": {},
+				"phase": "ascent",
+				"result": "",
+				"retreat_weather": "",
+				"rng_seed": "42",
+				"rng_state": "-9017833064171716627",
+				"satiety": 78.0,
+				"scenery_day": -1,
+				"severe_hours": 0,
+				"sickness": 0.0,
+				"spo2": 96.0,
+				"stamina": 58.0,
+				"summit_time": -1,
+				"temperature": 100.0,
+				"time": 5,
+				"timeline": [
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear"
+				],
+				"version": 1.0,
+				"was_danger": false,
+				"water_hours": 47.0
+			},
+			"name": "mode_real_hourly_delta",
+			"passed": true
+		},
+		{
+			"detail": {
+				"acclimatization": 0.0,
+				"cause": "",
+				"critical_turns": 0,
+				"danger_entries": 0,
+				"edge": {},
+				"forecast": {
+					"accuracy": 80,
+					"issued_at": 4,
+					"slots": [
+						{
+							"end": 10,
+							"start": 4,
+							"weather": "clear"
+						},
+						{
+							"end": 16,
+							"start": 10,
+							"weather": "clear"
+						}
+					]
+				},
+				"forecast_misses": [],
+				"high_sleeps": 0,
+				"inventory": {
+					"crampons": 0.0,
+					"first_aid": 1.0,
+					"food": 6.0,
+					"headlamp": 1.0,
+					"ice_axe": 0.0,
+					"jacket": 1.0,
+					"mat": 1.0,
+					"oxygen": 0.0,
+					"radio": 1.0,
+					"rainwear": 1.0,
+					"rope": 0.0,
+					"sleeping_bag": 1.0,
+					"snack": 2.0,
+					"stove": 1.0,
+					"tent": 1.0,
+					"water": 1.95833333333333
+				},
+				"logs": [
+					{
+						"text": "富士山へ出発しました。モードはライトです。",
+						"time": 4
+					},
+					{
+						"text": "1時間休憩しました。",
+						"time": 5
+					}
+				],
+				"major_injury": false,
+				"maximum_altitude": 2305.0,
+				"minor_injury": false,
+				"mode": "light",
+				"mountain_id": "fuji",
+				"node": 0,
+				"oxygen_left": 0.0,
+				"oxygen_on": false,
+				"pending_action": {},
+				"phase": "ascent",
+				"result": "",
+				"retreat_weather": "",
+				"rng_seed": "42",
+				"rng_state": "-9017833064171716627",
+				"satiety": 79.0,
+				"scenery_day": -1,
+				"severe_hours": 0,
+				"sickness": 0.0,
+				"spo2": 96.0,
+				"stamina": 59.6,
+				"summit_time": -1,
+				"temperature": 100.0,
+				"time": 5,
+				"timeline": [
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear"
+				],
+				"version": 1.0,
+				"was_danger": false,
+				"water_hours": 47.0
+			},
+			"name": "mode_light_hourly_delta",
+			"passed": true
+		},
+		{
+			"detail": {
+				"acclimatization": 0.0,
+				"cause": "",
+				"critical_turns": 0,
+				"danger_entries": 0,
+				"edge": {},
+				"forecast": {
+					"accuracy": 80,
+					"issued_at": 4,
+					"slots": [
+						{
+							"end": 10,
+							"start": 4,
+							"weather": "clear"
+						},
+						{
+							"end": 16,
+							"start": 10,
+							"weather": "clear"
+						}
+					]
+				},
+				"forecast_misses": [],
+				"high_sleeps": 0,
+				"inventory": {
+					"crampons": 0.0,
+					"first_aid": 1.0,
+					"food": 6.0,
+					"headlamp": 1.0,
+					"ice_axe": 0.0,
+					"jacket": 1.0,
+					"mat": 1.0,
+					"oxygen": 0.0,
+					"radio": 1.0,
+					"rainwear": 1.0,
+					"rope": 0.0,
+					"sleeping_bag": 1.0,
+					"snack": 2.0,
+					"stove": 1.0,
+					"tent": 1.0,
+					"water": 1.95833333333333
+				},
+				"logs": [
+					{
+						"text": "富士山へ出発しました。モードはゲージオフです。",
+						"time": 4
+					},
+					{
+						"text": "1時間休憩しました。",
+						"time": 5
+					}
+				],
+				"major_injury": false,
+				"maximum_altitude": 2305.0,
+				"minor_injury": false,
+				"mode": "off",
+				"mountain_id": "fuji",
+				"node": 0,
+				"oxygen_left": 0.0,
+				"oxygen_on": false,
+				"pending_action": {},
+				"phase": "ascent",
+				"result": "",
+				"retreat_weather": "",
+				"rng_seed": "42",
+				"rng_state": "-9017833064171716627",
+				"satiety": 80.0,
+				"scenery_day": -1,
+				"severe_hours": 0,
+				"sickness": 0.0,
+				"spo2": 96.0,
+				"stamina": 58.0,
+				"summit_time": -1,
+				"temperature": 100.0,
+				"time": 5,
+				"timeline": [
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear"
+				],
+				"version": 1.0,
+				"was_danger": false,
+				"water_hours": 47.0
+			},
+			"name": "mode_off_hourly_delta",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "sleep_exactly_eight_hours_and_one_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"acclimatization": 15.0,
+				"cause": "",
+				"critical_turns": 0,
+				"danger_entries": 1,
+				"edge": {},
+				"forecast": {
+					"accuracy": 80,
+					"issued_at": 4,
+					"slots": [
+						{
+							"end": 10,
+							"start": 4,
+							"weather": "clear"
+						},
+						{
+							"end": 16,
+							"start": 10,
+							"weather": "clear"
+						}
+					]
+				},
+				"forecast_misses": [],
+				"high_sleeps": 1,
+				"inventory": {
+					"crampons": 0.0,
+					"first_aid": 1.0,
+					"food": 5.0,
+					"headlamp": 1.0,
+					"ice_axe": 0.0,
+					"jacket": 1.0,
+					"mat": 1.0,
+					"oxygen": 0.0,
+					"radio": 1.0,
+					"rainwear": 1.0,
+					"rope": 0.0,
+					"sleeping_bag": 1.0,
+					"snack": 2.0,
+					"stove": 1.0,
+					"tent": 1.0,
+					"water": 1.66666666666667
+				},
+				"logs": [
+					{
+						"text": "富士山へ出発しました。モードはリアルです。",
+						"time": 4
+					},
+					{
+						"text": "テント内で1時間過ごしました。",
+						"time": 5
+					},
+					{
+						"text": "テント内で1時間過ごしました。",
+						"time": 6
+					},
+					{
+						"text": "テント内で1時間過ごしました。",
+						"time": 7
+					},
+					{
+						"text": "テント内で1時間過ごしました。",
+						"time": 8
+					},
+					{
+						"text": "テント内で1時間過ごしました。",
+						"time": 9
+					},
+					{
+						"text": "テント内で1時間過ごしました。",
+						"time": 10
+					},
+					{
+						"text": "テント内で1時間過ごしました。",
+						"time": 11
+					},
+					{
+						"text": "テント内で1時間過ごしました。",
+						"time": 12
+					},
+					{
+						"text": "8時間の宿泊を終えました。体力が回復し、軽傷が治りました。",
+						"time": 12
+					}
+				],
+				"major_injury": false,
+				"maximum_altitude": 3100.0,
+				"minor_injury": false,
+				"mode": "real",
+				"mountain_id": "fuji",
+				"node": 2,
+				"oxygen_left": 0.0,
+				"oxygen_on": false,
+				"pending_action": {},
+				"phase": "ascent",
+				"result": "",
+				"retreat_weather": "",
+				"rng_seed": "42",
+				"rng_state": "-9017833064171716627",
+				"satiety": 84.0,
+				"scenery_day": -1,
+				"severe_hours": 0,
+				"sickness": 0.0,
+				"spo2": 91.5,
+				"stamina": 70.0,
+				"summit_time": -1,
+				"temperature": 100.0,
+				"time": 12,
+				"timeline": [
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear"
+				],
+				"version": 1.0,
+				"was_danger": false,
+				"water_hours": 40.0
+			},
+			"name": "sleep_recovery_and_acclimatization",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "sleep_altitude_oxygen",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "sleep_not_allowed_at_seventh",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "fatigue_blocks_high_ascent",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "fatigue_allows_descent",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "severe_sickness_blocks_ascent",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "severe_sickness_allows_descent",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "cold_doubles_descent_time",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "major_injury_doubles_descent_time",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "oxygen_toggle_is_free",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "oxygen_halves_move_cost",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "oxygen_action_consumes_one_hour",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "oxygen_off_does_not_consume",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "meal_recovers_with_stove_and_time",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "snack_is_free",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "no_water_doubles_hunger",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "partial_day_water_shortage_doubles_hunger",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "first_aid_cures_without_time",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "over_limit_prevents_departure",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "over_guide_weight_penalty",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "risk_low_base_medium_terrain",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "risk_medium_high_terrain",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "risk_high_from_fatigue",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "risk_danger_descent_fatigue",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "risk_weather_and_sickness",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "risk_crampons_reduction",
+			"passed": true
+		},
+		{
+			"detail": {
+				"factors": [
+					{
+						"key": "risk_terrain",
+						"value": 3.0
+					},
+					{
+						"key": "risk_fatigue",
+						"value": 7.0
+					},
+					{
+						"key": "risk_weather",
+						"value": 8.0
+					},
+					{
+						"key": "risk_weight",
+						"value": 2.9
+					},
+					{
+						"key": "risk_descent",
+						"value": 2.0
+					},
+					{
+						"key": "risk_sickness",
+						"value": 3.0
+					},
+					{
+						"key": "risk_crampons",
+						"value": -2.0
+					}
+				],
+				"hazard": "強風",
+				"level": "danger",
+				"percent": 23.9
+			},
+			"name": "risk_fractional_weight",
+			"passed": true
+		},
+		{
+			"detail": {
+				"factors": [
+					{
+						"key": "risk_terrain",
+						"value": 3.0
+					},
+					{
+						"key": "risk_fatigue",
+						"value": 7.0
+					},
+					{
+						"key": "risk_weather",
+						"value": 8.0
+					},
+					{
+						"key": "risk_weight",
+						"value": 2.8
+					},
+					{
+						"key": "risk_descent",
+						"value": 2.0
+					},
+					{
+						"key": "risk_sickness",
+						"value": 3.0
+					},
+					{
+						"key": "risk_night",
+						"value": 3.0
+					},
+					{
+						"key": "risk_crampons",
+						"value": -2.0
+					}
+				],
+				"hazard": "強風",
+				"level": "danger",
+				"percent": 26.8
+			},
+			"name": "risk_night_without_headlamp",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "forecast_accuracy_all_bands_day1",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "forecast_accuracy_late_day",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "forecast_errors_only_one_severity_step",
+			"passed": true
+		},
+		{
+			"detail": {
+				"matches": 3199,
+				"rate": 0.79975,
+				"samples": 4000
+			},
+			"name": "forecast_empirical_80_percent",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "forecast_never_rewrites_actual_schedule",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "fuji_blizzard_only_near_summit",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "seed_reproduces_hidden_weather",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "save_to_local_json",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "load_local_json",
+			"passed": true
+		},
+		{
+			"detail": {},
+			"name": "save_preserves_complete_state",
+			"passed": true
+		},
+		{
+			"detail": {},
+			"name": "save_preserves_rng_and_future_outcome",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "unsupported_save_rejected",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "malformed_status_rejected",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "incomplete_save_rejected",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "save_failure_is_reported",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "daily_checkpoint_during_sleep_at_04",
+			"passed": true
+		},
+		{
+			"detail": {
+				"difference": {},
+				"loaded": true
+			},
+			"name": "sleep_resumes_after_mid_action_autosave",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "daily_checkpoint_during_move_at_04",
+			"passed": true
+		},
+		{
+			"detail": {
+				"difference": {},
+				"loaded": true
+			},
+			"name": "move_resumes_after_mid_action_autosave",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "retreat_at_trailhead_finishes_normally",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "zero_stamina_causes_rescue",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "zero_temperature_causes_rescue",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "deadline_causes_lost",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "persistent_severe_sickness_causes_lost",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "voluntary_rescue_finishes",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_real_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_real_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_real_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_real_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_real_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": {
+				"rescue": 1,
+				"retreated": 3,
+				"returned": 26
+			},
+			"name": "autoplay_real_summit_and_return_reachable",
+			"passed": true
+		},
+		{
+			"detail": {
+				"rescue": 1,
+				"retreated": 3,
+				"returned": 26
+			},
+			"name": "autoplay_real_normal_return_reachable",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_light_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_light_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_light_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_light_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": {
+				"retreated": 3,
+				"returned": 27
+			},
+			"name": "autoplay_light_summit_and_return_reachable",
+			"passed": true
+		},
+		{
+			"detail": {
+				"retreated": 3,
+				"returned": 27
+			},
+			"name": "autoplay_light_normal_return_reachable",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_off_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_off_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_off_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_off_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": {
+				"retreated": 3,
+				"returned": 27
+			},
+			"name": "autoplay_off_summit_and_return_reachable",
+			"passed": true
+		},
+		{
+			"detail": {
+				"retreated": 3,
+				"returned": 27
+			},
+			"name": "autoplay_off_normal_return_reachable",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_title",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_mode_setting_persists",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_off_mode_setting",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_light_mode_setting",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_mountains_locked",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_preparation",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_equipment_decrement",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_overweight_requires_confirmation",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_weight_limit_disables_departure",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_main_has_six_actions_and_save",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_unavailable_oxygen_explains_reason",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_actions_advance_time",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_title_continue_loads_checkpoint",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_retreat_requires_confirmation",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_result_connected",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_result_returns_to_title_and_clears_save",
+			"passed": true
+		}
+	],
+	"failed": 0,
+	"godot_version": "4.7.2-stable (official)",
+	"passed": 176
+}
