@@ -1,0 +1,212 @@
+{
+  "exports": [
+    {
+      "preset": "Windows Desktop",
+      "command": [
+        "/home/hatch/.local/opt/godot-4.7.2/Godot_v4.7.2-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "game",
+        "--export-release",
+        "Windows Desktop",
+        "/home/hatch/workspace/mountaineering-game/build/windows/SUMMIT-LOG.exe"
+      ],
+      "exit_code": 0,
+      "artifact_exists": true,
+      "success": true,
+      "environment_errors": [
+        "ERROR: Condition \"_sock == -1\" is true. Returning: FAILED",
+        "ERROR: Condition \"err != OK\" is true. Returning: ERR_CANT_CREATE",
+        "ERROR: Condition \"_sock == -1\" is true. Returning: FAILED",
+        "ERROR: Condition \"err != OK\" is true. Returning: ERR_CANT_CREATE"
+      ],
+      "other_errors": [],
+      "log": "reports/run3/export-windows.log"
+    },
+    {
+      "preset": "Web",
+      "command": [
+        "/home/hatch/.local/opt/godot-4.7.2/Godot_v4.7.2-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "game",
+        "--export-release",
+        "Web",
+        "/home/hatch/workspace/mountaineering-game/build/web/index.html"
+      ],
+      "exit_code": 0,
+      "artifact_exists": true,
+      "success": true,
+      "environment_errors": [
+        "ERROR: Condition \"_sock == -1\" is true. Returning: FAILED",
+        "ERROR: Condition \"err != OK\" is true. Returning: ERR_CANT_CREATE",
+        "ERROR: Condition \"_sock == -1\" is true. Returning: FAILED",
+        "ERROR: Condition \"err != OK\" is true. Returning: ERR_CANT_CREATE"
+      ],
+      "other_errors": [],
+      "log": "reports/run3/export-web.log"
+    }
+  ],
+  "files": [
+    {
+      "path": "build/SUMMIT-LOG-source.zip",
+      "bytes": 1543269,
+      "sha256": "6afa1ecc5b5f712851ee9647b01efa9baf2d598f465ea103af31e6aa49815cfa"
+    },
+    {
+      "path": "build/SUMMIT-LOG-web.zip",
+      "bytes": 14606162,
+      "sha256": "71c4a96fa4f580f3bd757cc9e4f463b6a7154847bb171d2b5b9548e6f8557e5a"
+    },
+    {
+      "path": "build/SUMMIT-LOG-windows.zip",
+      "bytes": 42466585,
+      "sha256": "a0fd3b78d51d14e16c456eeaaefd86027db636d52c4e336beb21052c771c54d3"
+    },
+    {
+      "path": "build/web/README.txt",
+      "bytes": 420,
+      "sha256": "25ebd559127dc271e0b3dcf4d4a18160d5d5430e4a74b9d0214c4b823340fa6b"
+    },
+    {
+      "path": "build/web/data/equipment.json",
+      "bytes": 3182,
+      "sha256": "c81a774213fff7b27232b2db66e6eb826927f6da801c2112c43ee0ed0d8f57c1"
+    },
+    {
+      "path": "build/web/data/mountains/catalog.json",
+      "bytes": 407,
+      "sha256": "2e098bc39444fc7eaacc670da719f0ed8cbc4e3fbeba00364f86ff8715fdec77"
+    },
+    {
+      "path": "build/web/data/mountains/fuji.json",
+      "bytes": 1218,
+      "sha256": "430005398e6348d5d5d413d1637270c87d7d22a5deaf12c0340418a2c1fdc9de"
+    },
+    {
+      "path": "build/web/data/mountains/hotaka.json",
+      "bytes": 1306,
+      "sha256": "3115af443288613dc9536b5a043d6c81531466f5beb4d9188b03ca3ef227b108"
+    },
+    {
+      "path": "build/web/data/mountains/k2.json",
+      "bytes": 1768,
+      "sha256": "83046fe9b98bbd8041d3dba0ff1fc6799d368af6bff95a32a5260688f59f5fe8"
+    },
+    {
+      "path": "build/web/data/rules.json",
+      "bytes": 4538,
+      "sha256": "aec591046a699d12cf86bc4fb83db34fe1b468c9b66530a167f29ea12485b6fa"
+    },
+    {
+      "path": "build/web/data/strings.ja.json",
+      "bytes": 12212,
+      "sha256": "c0d58c55d5489d4471ce9d1e9573a50e82994a1c7273864f17e86209f53a7dc5"
+    },
+    {
+      "path": "build/web/index.audio.position.worklet.js",
+      "bytes": 2973,
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+    },
+    {
+      "path": "build/web/index.audio.worklet.js",
+      "bytes": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    {
+      "path": "build/web/index.html",
+      "bytes": 5296,
+      "sha256": "bf93427c1f5e588b432d6ba2fe759dcd55d2dade92bb739fedba71b901e34947"
+    },
+    {
+      "path": "build/web/index.js",
+      "bytes": 279815,
+      "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
+    },
+    {
+      "path": "build/web/index.pck",
+      "bytes": 4603612,
+      "sha256": "159dc190b43fbad95b783b171aa43133ec96d6380db0ba485477f148f479182c"
+    },
+    {
+      "path": "build/web/index.png",
+      "bytes": 21443,
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e"
+    },
+    {
+      "path": "build/web/index.wasm",
+      "bytes": 39514754,
+      "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
+    },
+    {
+      "path": "build/web/licenses/Godot-ThirdParty.txt",
+      "bytes": 105807,
+      "sha256": "f2e7882bb1d6aa3a18ed2346539d93014e5e3ef29b01db7245bbf0e2da65d876"
+    },
+    {
+      "path": "build/web/licenses/Noto.txt",
+      "bytes": 14712,
+      "sha256": "849f4ea9c214fa4ac3593b770c699f387534b11ce671264c1b10d85bdcb5997b"
+    },
+    {
+      "path": "build/windows/README.txt",
+      "bytes": 385,
+      "sha256": "4bd48716e6c71e243157feeacf97e621b1abe538c2169e3f0283a9f67f56ab4e"
+    },
+    {
+      "path": "build/windows/SUMMIT-LOG.exe",
+      "bytes": 109268480,
+      "sha256": "d34d36f3be1a6c49c56525ae86469b92e4f417ddf0b43cf00dd80c385c4b0562"
+    },
+    {
+      "path": "build/windows/SUMMIT-LOG.pck",
+      "bytes": 4603612,
+      "sha256": "159dc190b43fbad95b783b171aa43133ec96d6380db0ba485477f148f479182c"
+    },
+    {
+      "path": "build/windows/data/equipment.json",
+      "bytes": 3182,
+      "sha256": "c81a774213fff7b27232b2db66e6eb826927f6da801c2112c43ee0ed0d8f57c1"
+    },
+    {
+      "path": "build/windows/data/mountains/catalog.json",
+      "bytes": 407,
+      "sha256": "2e098bc39444fc7eaacc670da719f0ed8cbc4e3fbeba00364f86ff8715fdec77"
+    },
+    {
+      "path": "build/windows/data/mountains/fuji.json",
+      "bytes": 1218,
+      "sha256": "430005398e6348d5d5d413d1637270c87d7d22a5deaf12c0340418a2c1fdc9de"
+    },
+    {
+      "path": "build/windows/data/mountains/hotaka.json",
+      "bytes": 1306,
+      "sha256": "3115af443288613dc9536b5a043d6c81531466f5beb4d9188b03ca3ef227b108"
+    },
+    {
+      "path": "build/windows/data/mountains/k2.json",
+      "bytes": 1768,
+      "sha256": "83046fe9b98bbd8041d3dba0ff1fc6799d368af6bff95a32a5260688f59f5fe8"
+    },
+    {
+      "path": "build/windows/data/rules.json",
+      "bytes": 4538,
+      "sha256": "aec591046a699d12cf86bc4fb83db34fe1b468c9b66530a167f29ea12485b6fa"
+    },
+    {
+      "path": "build/windows/data/strings.ja.json",
+      "bytes": 12212,
+      "sha256": "c0d58c55d5489d4471ce9d1e9573a50e82994a1c7273864f17e86209f53a7dc5"
+    },
+    {
+      "path": "build/windows/licenses/Godot-ThirdParty.txt",
+      "bytes": 105807,
+      "sha256": "f2e7882bb1d6aa3a18ed2346539d93014e5e3ef29b01db7245bbf0e2da65d876"
+    },
+    {
+      "path": "build/windows/licenses/Noto.txt",
+      "bytes": 14712,
+      "sha256": "849f4ea9c214fa4ac3593b770c699f387534b11ce671264c1b10d85bdcb5997b"
+    }
+  ]
+}

@@ -112,17 +112,20 @@ func text(key: String, args: Array = []) -> String:
 	var value := str(strings.get(key, "[" + key + "]"))
 	return value % args if not args.is_empty() else value
 
-func default_inventory() -> Dictionary:
+func default_inventory(mountain_id: String = "fuji") -> Dictionary:
 	var result := {}
 	for item in equipment:
 		result[item.id] = item.default
+	result.merge(mountain(mountain_id).get("loadout", {}), true)
 	return result
 
 func weight(inventory: Dictionary) -> float:
 	var total := 0.0
 	for item in equipment:
 		total += float(item.weight) * float(inventory.get(item.id, 0))
-	return total
+	# Decimal equipment weights can sum to 22.000000000000004 in binary.
+	# Keep sub-gram water precision while comparing the actual 22 kg limit.
+	return roundf(total * 1000000000.0) / 1000000000.0
 
 func valid_inventory(inventory: Dictionary) -> bool:
 	for item in equipment:

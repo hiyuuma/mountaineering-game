@@ -141,7 +141,7 @@ func _screen(name_id: String, heading: String, back_callback: Callable = Callabl
 	var header := _hbox(content)
 	_label(header, heading, 18)
 	_space(header, true)
-	_label(header, t("prototype"), 12, MUTED)
+	_label(header, t("subtitle"), 12, MUTED)
 	if back_callback.is_valid():
 		_button(header, "back", t("back"), back_callback)
 	var line := HSeparator.new()
@@ -192,14 +192,15 @@ func show_title() -> void:
 	right.size_flags_stretch_ratio = 0.75
 	_space(right, true)
 	_label(right, t("title"), 30)
-	_label(right, t("prototype"), 14, ACCENT)
+	_label(right, t("subtitle"), 14, ACCENT)
 	_space(right, false, 12)
 	_label(right, t("title_intro"), 16, FG, true)
 	_space(right, false, 18)
 	var candidate := Expedition.new(db)
 	var exists := FileAccess.file_exists(storage.save_path)
 	var valid: bool = storage.load_expedition(candidate) if exists else false
-	_button(right, "continue", t("continue"), _continue_game, true).disabled = not valid
+	if valid:
+		_button(right, "continue", t("continue"), _continue_game, true)
 	_button(right, "new", t("new_game"), show_mountains)
 	_button(right, "settings", t("settings"), show_settings)
 	_space(right, false, 12)
@@ -208,17 +209,21 @@ func show_title() -> void:
 		note = storage.error
 	_label(right, t(note), 13, DANGER if not storage.error.is_empty() else MUTED, true)
 	var records: Dictionary = storage.read_json(storage.records_path)
-	_label(right, t("record_title" if records.has("fuji") else "record_none"), 13, MUTED, true)
+	var completed := PackedStringArray()
+	for item in db.catalog:
+		if records.has(item.id):
+			completed.append(item.name)
+	_label(right, t("record_none") if completed.is_empty() else t("record_title", [" / ".join(completed)]), 13, MUTED, true)
 	_space(right, true)
 
 func show_settings() -> void:
 	var dialog := AcceptDialog.new()
 	dialog.title = t("settings")
 	dialog.ok_button_text = t("close")
-	dialog.min_size = Vector2i(620, 420)
+	dialog.min_size = Vector2i(620, 290)
 	add_child(dialog)
 	var box := _vbox(dialog)
-	box.custom_minimum_size = Vector2(580, 330)
+	box.custom_minimum_size = Vector2(580, 210)
 	_label(box, t("settings_mode"), 18)
 	var options := OptionButton.new()
 	var modes := ["real", "light", "off"]
@@ -231,18 +236,6 @@ func show_settings() -> void:
 		storage.write_json(storage.settings_path, preferences))
 	_label(box, t("mode_help"), 14, FG, true)
 	_label(box, t("mode_locked"), 13, MUTED, true)
-	_label(box, t("settings_volume"), 16)
-	var volume := HSlider.new()
-	volume.min_value = 0
-	volume.max_value = 1
-	volume.step = 0.01
-	volume.value = preferences.volume
-	box.add_child(volume)
-	volume.value_changed.connect(func(value: float):
-		preferences.volume = value
-		AudioServer.set_bus_volume_db(0, linear_to_db(maxf(value, 0.0001)))
-		storage.write_json(storage.settings_path, preferences))
-	_label(box, t("audio_pending"), 13, MUTED)
 	dialog.confirmed.connect(func():
 		dialog.queue_free()
 		show_title())
@@ -260,14 +253,14 @@ func show_mountains() -> void:
 		var mountain_id := str(item.id)
 		_label(choices, item.name, 24, FG if item.available else MUTED)
 		_label(choices, t("mountain_info", [item.difficulty, int(item.summit), int(item.days), int(item.minutes)]), 13, MUTED)
-		var button := _button(choices, "mountain_" + item.id, t("select") if item.available else t("coming_soon"), func(): _choose_mountain(mountain_id), item.available)
+		var button := _button(choices, "mountain_" + item.id, t("select"), func(): _choose_mountain(mountain_id), item.available)
 		button.disabled = not item.available
 		_space(choices, false, 16)
 	_space(choices, true)
 
 func _choose_mountain(id: String) -> void:
 	selected_mountain = id
-	inventory = db.default_inventory()
+	inventory = db.default_inventory(id)
 	show_preparation()
 
 func show_preparation() -> void:
@@ -316,7 +309,7 @@ func show_preparation() -> void:
 	_label(summary, note, 14, DANGER if weight > db.rules.weight.recommended else MUTED, true)
 	_label(summary, t("mode_" + str(preferences.mode)), 14, ACCENT)
 	_button(summary, "reset_loadout", t("loadout_reset"), func():
-		inventory = db.default_inventory()
+		inventory = db.default_inventory(selected_mountain)
 		show_preparation())
 	_button(summary, "depart", t("depart"), _request_departure, true).disabled = weight > db.rules.weight.maximum
 
@@ -353,6 +346,7 @@ func _depart() -> void:
 func _continue_game() -> void:
 	_make_expedition()
 	if storage.load_expedition(expedition):
+		selected_mountain = str(expedition.state.mountain_id)
 		save_note = "save_title_ok"
 		if expedition.has_method("resume_pending"):
 			expedition.resume_pending()
@@ -417,6 +411,10 @@ func show_expedition() -> void:
 		injury.append(t("injury_minor"))
 	if s.major_injury:
 		injury.append(t("injury_major"))
+	if s.knee_pain:
+		injury.append(t("condition_knee"))
+	if s.tent_damaged:
+		injury.append(t("condition_tent"))
 	if not injury.is_empty():
 		_label(map_column, " / ".join(injury), 12, DANGER)
 	var weather_row := _hbox(info)
@@ -441,6 +439,10 @@ func show_expedition() -> void:
 		_label(map_column, t("route_partial"), 12, MUTED, true)
 	if s.inventory.water <= 0:
 		_label(map_column, t("water_warning"), 12, DANGER, true)
+	if not s.event_history.is_empty():
+		var recent: Dictionary = s.event_history[-1]
+		_label(map_column, t("event_recent") + " / " + expedition.clock_text(int(recent.time)), 12, ACCENT)
+		_label(map_column, str(recent.text), 13, FG, true)
 	var actions := GridContainer.new()
 	actions.columns = 3
 	info.add_child(actions)

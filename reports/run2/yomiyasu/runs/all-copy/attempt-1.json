@@ -1,0 +1,269 @@
+{
+ "format": "yomiyasu-check-record",
+ "format_version": 1,
+ "run_id": "all-copy",
+ "attempt": 1,
+ "fix_count": 0,
+ "previous": null,
+ "created_at": "2026-11-16T09:43:48Z",
+ "mode": "rewrite",
+ "cwd": "/home/hatch/workspace/mountaineering-game",
+ "host": {
+  "session": null,
+  "codex_thread_id": "01a1e3a8-4b6d-7a22-bc00-84b9dae15471",
+  "armed_by": null
+ },
+ "skill": {
+  "found": true,
+  "dir": "/home/hatch/.agents/skills/yomiyasu",
+  "skill_md_sha256": "1f8d5f61eb0ceeba15f8daf8ea842df4e2b75dd3c4c363d63a782d6528fa2179",
+  "version": "3.0.0"
+ },
+ "tools": {
+  "yomiyasu_check.py": {
+   "version": "3.0.0",
+   "sha256": "44474436783d5081549392fcff1f29d82f2fec64d83f357b7ca7ee88cf8f4418"
+  },
+  "yomiyasu_lint.py": {
+   "version": "3.0.0",
+   "sha256": "732266aa20fb5f9e25500a02c2711bb5dc26b94c428476833bef66d9de6a2d11"
+  },
+  "yomiyasu_diff.py": {
+   "version": "3.0.0",
+   "sha256": "c783249b77e5ac48cd8039788050b10083dbf3dadd567a34c6bcb67773946285"
+  },
+  "markdown_visibility.py": {
+   "version": "3.0.0",
+   "sha256": "369500dace06c1b9da057bcb9617a8668a2350503e4328639f73f7c358c8eafa"
+  },
+  "references/lists/nominalization.txt": {
+   "version": null,
+   "sha256": "cfe31060efc6d165c30b1619ab574ec405312a80bfb00387efc6557911614be0"
+  },
+  "references/lists/intensifiers.txt": {
+   "version": null,
+   "sha256": "65d9189ebebaf8f9cb2aad2c04be3d0ccf53c4d6782affe16bcd8078054d3c83"
+  },
+  "references/lists/feelings.txt": {
+   "version": null,
+   "sha256": "37b6779b3ef8cf91260379b21d6b721bda362542a5702affd99d550879539e82"
+  },
+  "references/lists/hedges.txt": {
+   "version": null,
+   "sha256": "ed666036f63f4705d2c129d3fd30e971018d50732bbef2c18081412a61ccd771"
+  },
+  "references/lists/katakana-terms.txt": {
+   "version": null,
+   "sha256": "47c686e6a7a94590a97fa9e052b3dee9171dfc8a5f25da727111428cda978e2d"
+  },
+  "references/lists/thin-evaluation.txt": {
+   "version": null,
+   "sha256": "b2cf6a8e1fc424d1bcac15e2aa2045a98ec77a002e2830692922a8f97ee406e4"
+  },
+  "references/lists/renyo-nouns.txt": {
+   "version": null,
+   "sha256": "0642b6ba40e4707af4715463d7433c0215087a8e068b00e7894b73e89365997a"
+  },
+  "references/lists/fact-gaps.txt": {
+   "version": null,
+   "sha256": "c78da500dcddc76978fecd1a7a9f3318d9feabf0db78387a41662a4545e6964f"
+  }
+ },
+ "python": {
+  "version": "3.12.3",
+  "implementation": "CPython",
+  "unicode_version": "15.0.0"
+ },
+ "inputs": {
+  "source": {
+   "role": "source",
+   "index": 0,
+   "path": "/home/hatch/workspace/mountaineering-game/reports/run1/game-copy-reviewed.txt",
+   "via": "file",
+   "bytes": 17443,
+   "sha256": "fa67692f2b0480ef962b8605ed7f2d7420dbadb23803a4d2aaad7063068bd367",
+   "text_sha256": "fa67692f2b0480ef962b8605ed7f2d7420dbadb23803a4d2aaad7063068bd367",
+   "bom": false,
+   "eol": "lf",
+   "snapshot": "inputs/fa67692f2b0480ef962b8605ed7f2d7420dbadb23803a4d2aaad7063068bd367.bin"
+  },
+  "materials": [
+   {
+    "role": "material",
+    "index": 1,
+    "path": "/home/hatch/workspace/mountaineering-game/docs/SPEC.md",
+    "via": "file",
+    "bytes": 33093,
+    "sha256": "d7970d15611bbe9fb25dd89cc87e796095189cf25908fe0e8c36641c65fc389c",
+    "text_sha256": "d7970d15611bbe9fb25dd89cc87e796095189cf25908fe0e8c36641c65fc389c",
+    "bom": false,
+    "eol": "lf",
+    "snapshot": "inputs/d7970d15611bbe9fb25dd89cc87e796095189cf25908fe0e8c36641c65fc389c.bin",
+    "label": null,
+    "treated_as_source": false,
+    "similarity": null,
+    "treated_by": null
+   },
+   {
+    "role": "material",
+    "index": 2,
+    "path": "/home/hatch/workspace/mountaineering-game/CODEX_RUN2_PROMPT.md",
+    "via": "file",
+    "bytes": 5114,
+    "sha256": "0c37afac61f824bcba94f08ea0c83c83b79494f03c5e4e04fcbe6433131c99c0",
+    "text_sha256": "0c37afac61f824bcba94f08ea0c83c83b79494f03c5e4e04fcbe6433131c99c0",
+    "bom": false,
+    "eol": "lf",
+    "snapshot": "inputs/0c37afac61f824bcba94f08ea0c83c83b79494f03c5e4e04fcbe6433131c99c0.bin",
+    "label": null,
+    "treated_as_source": false,
+    "similarity": null,
+    "treated_by": null
+   }
+  ],
+  "final": {
+   "role": "final",
+   "index": 0,
+   "path": "/home/hatch/workspace/mountaineering-game/reports/run2/game-copy-reviewed.txt",
+   "via": "file",
+   "bytes": 20245,
+   "sha256": "6d31f9972fe4b9aeee6202ec1bb0b33d35382572a3c701b208dbd2c4b6f756c6",
+   "text_sha256": "6d31f9972fe4b9aeee6202ec1bb0b33d35382572a3c701b208dbd2c4b6f756c6",
+   "bom": false,
+   "eol": "lf",
+   "snapshot": "inputs/6d31f9972fe4b9aeee6202ec1bb0b33d35382572a3c701b208dbd2c4b6f756c6.bin"
+  }
+ },
+ "options": {
+  "stance": "\u8aac\u660e",
+  "fail_on": [],
+  "timeout": 90,
+  "doc_type": null,
+  "reader": null,
+  "fact_gaps": true
+ },
+ "required_checks": [
+  "lint",
+  "diff",
+  "materials"
+ ],
+ "checks": [
+  {
+   "name": "lint",
+   "status": "ran",
+   "exit_code": 0,
+   "duration_ms": 858,
+   "target": {
+    "final": "6d31f9972fe4b9aeee6202ec1bb0b33d35382572a3c701b208dbd2c4b6f756c6"
+   },
+   "report": "runs/all-copy/attempt-1.lint.json",
+   "report_sha256": "bfc6949747894d6b292755ef7906d50174eb47201dc4e194cfc3cd8da8b6c003",
+   "text": "runs/all-copy/attempt-1.lint.txt",
+   "text_sha256": "1b64f12ac1d973daf94b866c1f3e3520f09841330475322e7b4fcdf1a688490b",
+   "summary": {
+    "candidate_count": 7,
+    "counts": {
+     "error": 0,
+     "warn": 7,
+     "info": 0
+    },
+    "kept_marks": []
+   },
+   "stderr": "",
+   "error": null
+  },
+  {
+   "name": "diff",
+   "status": "ran",
+   "exit_code": 0,
+   "duration_ms": 2363,
+   "target": {
+    "source": "fa67692f2b0480ef962b8605ed7f2d7420dbadb23803a4d2aaad7063068bd367",
+    "final": "6d31f9972fe4b9aeee6202ec1bb0b33d35382572a3c701b208dbd2c4b6f756c6"
+   },
+   "report": "runs/all-copy/attempt-1.diff.json",
+   "report_sha256": "49e720c4ada20926a1f7d004fea77d4ec64979fb13d3a075e38487fd450a37ed",
+   "text": "runs/all-copy/attempt-1.diff.txt",
+   "text_sha256": "794e62063324da04cfa6b74b19a40d9276942d751282311df47ea284360af479",
+   "summary": {
+    "status": "has_candidates",
+    "candidate_count": 44,
+    "meaning_risk_count": 23,
+    "fail_on_meaning_risk_count": 23,
+    "hunk_count": 6,
+    "stiffness_candidate_count": 0,
+    "stiffness_level": "review",
+    "stiffness_review_count": 0,
+    "tone_candidate_count": 0,
+    "tone_level": "review",
+    "tone_review_count": 0,
+    "hedges_candidate_count": 0,
+    "hedges_level": "review",
+    "hedges_review_count": 0,
+    "immutable_candidate_count": 0,
+    "immutable_level": "review",
+    "immutable_review_count": 0,
+    "politeness_candidate_count": 0,
+    "politeness_level": "review",
+    "politeness_review_count": 0,
+    "register_candidate_count": 0,
+    "register_level": "review",
+    "register_review_count": 0
+   },
+   "stderr": "",
+   "error": null
+  },
+  {
+   "name": "materials",
+   "status": "ran",
+   "exit_code": null,
+   "duration_ms": 168,
+   "target": {
+    "source": "fa67692f2b0480ef962b8605ed7f2d7420dbadb23803a4d2aaad7063068bd367",
+    "materials": [
+     "d7970d15611bbe9fb25dd89cc87e796095189cf25908fe0e8c36641c65fc389c",
+     "0c37afac61f824bcba94f08ea0c83c83b79494f03c5e4e04fcbe6433131c99c0"
+    ],
+    "final": "6d31f9972fe4b9aeee6202ec1bb0b33d35382572a3c701b208dbd2c4b6f756c6"
+   },
+   "report": "runs/all-copy/attempt-1.materials.json",
+   "report_sha256": "7ccd6b9d37a97f3dbf7f2f00021717d97e4638fc6d40fe821b4a0f25de56f5ec",
+   "text": "runs/all-copy/attempt-1.materials.txt",
+   "text_sha256": "94460d24ede3c23f4b365290d9c7622bd5fbdbd5a0740caca874e91ea383b1b6",
+   "summary": {
+    "candidate_count": 22,
+    "meaning_risk_count": 20,
+    "from_materials": 23,
+    "not_in_sources": 22,
+    "dropped_certainty": 3
+   },
+   "stderr": "",
+   "error": null
+  }
+ ],
+ "materials_summary": {
+  "from_materials": 23,
+  "not_in_sources": 22,
+  "dropped_certainty": 3
+ },
+ "fact_gaps": {
+  "count": 0,
+  "skipped": null,
+  "by_kind": {},
+  "items": []
+ },
+ "result": {
+  "status": "executed",
+  "token": "yomiyasu-check: executed via=run run=all-copy attempt=1 final=sha256:6d31f9972fe4 mode=rewrite checks=lint,diff,materials meaning_risk=43",
+  "next": "review",
+  "fail_on_hit": false,
+  "meaning_risk_count": 43,
+  "fail_on_meaning_risk_count": 23,
+  "final_unchanged_during_run": true,
+  "not_judged": [
+   "meaning_preservation",
+   "reader_comprehension"
+  ]
+ },
+ "record_digest": "sha256:553d732d21ca05648472ebf1b28a0478d9f6d431f9aac391fa71fcb9aecd9f9b"
+}

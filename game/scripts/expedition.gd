@@ -10,6 +10,9 @@ var rng := RandomNumberGenerator.new()
 var last_error := ""
 var _oxygen_this_hour := false
 
+func event_defaults() -> Dictionary:
+	return {"event_counts": {}, "event_history": [], "avalanche_until": {}, "tent_damaged": false, "descent_hours": 0, "knee_pain": false}
+
 func _init(database: RefCounted) -> void:
 	db = database
 	r = db.rules
@@ -34,6 +37,7 @@ func start(id: String, inventory: Dictionary, mode: String, seed_value: int = -1
 		"danger_entries": 0, "was_danger": false, "high_sleeps": 0, "scenery_day": -1,
 		"forecast_misses": [], "logs": [], "timeline": [], "forecast": {}, "retreat_weather": "", "pending_action": {}
 	}
+	state.merge(event_defaults())
 	_generate_weather()
 	state.spo2 = oxygen_value()
 	_issue_forecast()
@@ -190,8 +194,6 @@ func action_reason(action: String) -> String:
 				if state.stamina < r.actions.low_stamina_move and plan.segment.difficulty in ["high", "extreme"]:
 					return "reason_fatigued"
 		"sleep":
-			if state.inventory.tent <= 0:
-				return "reason_tent"
 			if not camp_available():
 				return "reason_camp"
 			if state.inventory.food <= 0:
@@ -247,6 +249,10 @@ func risk(plan: Dictionary = {}) -> Dictionary:
 	for factor in factors:
 		percent += float(factor.value)
 	percent = maxf(0.0, percent)
+	if avalanche_active(int(plan.segment_index)):
+		var addition := maxf(0.0, float(r.events.avalanche_minimum_risk) - percent)
+		factors.append({"key": "risk_avalanche", "value": addition})
+		percent += addition
 	var level := "danger"
 	if percent <= r.risk.low_max:
 		level = "low"
@@ -260,6 +266,8 @@ func movement_cost(segment: Dictionary, direction: int) -> float:
 	var cost := float(r.movement.stamina[segment.difficulty]) + float(r.bands[band()].move_extra) + float(r.weather[weather()].stamina)
 	if direction < 0:
 		cost = maxf(float(r.movement.minimum_cost), cost - float(r.movement.descent_discount))
+		if state.knee_pain:
+			cost += float(r.events.knee_stamina)
 	cost *= 1.0 + float(weight_penalties().stamina)
 	if state.sickness >= r.altitude.moderate:
 		cost *= float(r.altitude.moderate_move_multiplier)
@@ -282,16 +290,88 @@ func _recover(key: String, amount: float) -> void:
 		return
 	state[key] = minf(float(r.status.max), float(state[key]) + amount * float(r.modes[state.mode].recovery))
 
-func _check_forecast_miss() -> void:
+func _check_forecast_miss(at_time: int = -1, actual: String = "") -> void:
+	if at_time < 0:
+		at_time = int(state.time)
+	if actual.is_empty():
+		actual = weather()
 	for slot in state.forecast.get("slots", []):
-		if state.time >= slot.start and state.time < slot.end:
-			var signature := str(slot.start) + ":" + weather()
-			if slot.weather != weather() and signature not in state.forecast_misses:
+		if at_time >= slot.start and at_time < slot.end:
+			var signature := str(slot.start) + ":" + actual
+			if slot.weather != actual and signature not in state.forecast_misses:
 				state.forecast_misses.append(signature)
-				log_message("log_forecast_miss", [db.text("weather_" + slot.weather), db.text("weather_" + weather())])
+				log_message("log_forecast_miss", [db.text("weather_" + slot.weather), db.text("weather_" + actual)])
+			if absi(int(r.weather[slot.weather].severity) - int(r.weather[actual].severity)) >= int(r.events.sudden_weather_severity_gap) and _event_allowed("sudden_weather"):
+				if not state.event_history.any(func(event): return event.id == "sudden_weather" and event.get("forecast_start", -1) == slot.start):
+					_event("sudden_weather", "event_sudden_weather", [db.text("weather_" + slot.weather), db.text("weather_" + actual)], {"forecast_start": slot.start})
+
+func _event_allowed(id: String) -> bool:
+	return int(state.event_counts.get(id, 0)) < int(r.events.maximum_per_expedition)
+
+func _event(id: String, key: String, args: Array = [], details: Dictionary = {}) -> void:
+	state.event_counts[id] = int(state.event_counts.get(id, 0)) + 1
+	var entry := {"id": id, "time": int(state.time), "text": db.text(key, args)}
+	entry.merge(details)
+	state.event_history.append(entry)
+	log_message(key, args)
+
+func _snow_slots_completed() -> bool:
+	var slot := slot_index(int(state.time))
+	var needed := int(r.events.avalanche_snow_slots)
+	if slot < needed:
+		return false
+	for offset in range(1, needed + 1):
+		var at_time := int(r.clock.start_hour) + (slot - offset) * int(r.clock.slot_hours)
+		if weather_at(at_time, altitude()) not in ["snow", "blizzard"]:
+			return false
+	return true
+
+func avalanche_active(segment_index: int) -> bool:
+	return float(state.avalanche_until.get(str(segment_index), -1)) > float(state.time) or (_event_allowed("avalanche") and _snow_slots_completed())
+
+func _movement_events(plan: Dictionary, actual_weather: String) -> bool:
+	var index := str(int(plan.segment_index))
+	if float(state.avalanche_until.get(index, -1)) <= float(state.time) and _event_allowed("avalanche") and _snow_slots_completed():
+		state.avalanche_until[index] = int(state.time) + int(r.events.avalanche_duration_hours)
+		_event("avalanche", "event_avalanche", [], {"segment": int(plan.segment_index), "until": state.avalanche_until[index]})
+	var blocked := false
+	if "落石" in str(plan.segment.hazard) and actual_weather != "snow" and _event_allowed("rockfall"):
+		if rng.randf() * 100.0 < float(r.events.rockfall_chance):
+			state.stamina -= float(r.events.rockfall_damage)
+			_event("rockfall", "event_rockfall")
+			blocked = true
+	if "クレバス" in str(plan.segment.hazard) and _event_allowed("crevasse"):
+		var chance := float(r.events.crevasse_blizzard_chance if actual_weather == "blizzard" else r.events.crevasse_chance)
+		if rng.randf() * 100.0 < chance:
+			if state.inventory.rope > 0:
+				_event("crevasse", "event_crevasse_rope")
+			else:
+				state.stamina -= float(r.events.crevasse_damage)
+				_rewind_progress(float(r.events.crevasse_progress_multiplier))
+				_event("crevasse", "event_crevasse")
+			blocked = true
+	return blocked
+
+func _rewind_progress(remaining: float) -> void:
+	var fallback := -1 if state.phase == "descent" or state.edge.from == state.edge.b else 1
+	var direction := int(state.pending_action.get("plan", {}).get("direction", fallback))
+	if direction > 0:
+		state.edge.fraction = float(state.edge.fraction) * remaining
+	else:
+		state.edge.fraction = 1.0 - (1.0 - float(state.edge.fraction)) * remaining
+
+func _body_events() -> void:
+	if state.sickness > r.events.headache_above and not state.event_counts.has("headache"):
+		_event("headache", "event_headache")
+	if state.temperature < r.survival.frostbite_threshold and not state.event_counts.has("frostbite"):
+		_event("frostbite", "event_frostbite")
+	if state.phase == "descent" and state.descent_hours > r.events.knee_after_descent_hours and not state.knee_pain and _event_allowed("knee"):
+		state.knee_pain = true
+		_event("knee", "event_knee")
 
 func _hour(kind: String, cost: float = 0.0, shelter: bool = false) -> void:
-	_check_forecast_miss()
+	var at_time := int(state.time)
+	var actual := weather()
 	_oxygen_this_hour = state.oxygen_on and state.oxygen_left > 0
 	state.spo2 = oxygen_value(_oxygen_this_hour)
 	if _oxygen_this_hour:
@@ -321,6 +401,15 @@ func _hour(kind: String, cost: float = 0.0, shelter: bool = false) -> void:
 		cooling -= float(r.equipment_effects.rainwear_warmth)
 	if shelter:
 		cooling = 0.0
+	else:
+		# Clothing offsets weather loss, not contact with the ground. Ground
+		# cooling applies only outside a tent, during rest or lodging.
+		cooling = maxf(0.0, cooling)
+	if not shelter and kind in ["rest", "sleep"]:
+		if state.inventory.mat <= 0:
+			cooling += float(r.equipment_effects.get("ground_cooling", 0.0))
+		elif kind == "sleep" and not shelter:
+			cooling *= float(r.equipment_effects.mat_unsheltered_multiplier)
 	state.temperature = maxf(0.0, float(state.temperature) - _loss(maxf(0.0, cooling)))
 	state.stamina = maxf(0.0, float(state.stamina) - cost)
 	if state.satiety <= 0:
@@ -341,6 +430,10 @@ func _hour(kind: String, cost: float = 0.0, shelter: bool = false) -> void:
 	state.severe_hours = int(state.severe_hours) + 1 if state.sickness >= r.altitude.severe else 0
 	state.time = int(state.time) + 1
 	log_message("log_hour_" + kind)
+	_check_forecast_miss(at_time, actual)
+	if kind == "move" and state.phase == "descent":
+		state.descent_hours = int(state.descent_hours) + 1
+	_body_events()
 
 func _after_hour() -> void:
 	state.maximum_altitude = maxf(float(state.maximum_altitude), altitude())
@@ -367,6 +460,9 @@ func _after_hour() -> void:
 		_issue_forecast()
 		log_message("log_forecast_issue")
 	if hour == int(r.clock.start_hour):
+		if day() >= r.events.spoilage_from_day and state.inventory.food > 0 and _event_allowed("spoilage") and rng.randf() * 100.0 < float(r.events.spoilage_chance):
+			state.inventory.food = maxi(0, int(state.inventory.food) - int(r.events.spoilage_food))
+			_event("spoilage", "event_spoilage")
 		checkpoint.emit("daily")
 
 func act(action: String) -> bool:
@@ -378,18 +474,19 @@ func act(action: String) -> bool:
 			_move()
 		"rest":
 			var sheltered: bool = camp_available() and state.inventory.tent > 0
+			var clear_scenery: bool = weather() == "clear" and altitude() >= r.actions.scenery_altitude
 			var recovery := float(r.actions.rest_stamina)
 			if state.sickness >= r.altitude.moderate:
 				recovery *= float(r.altitude.moderate_rest_multiplier)
 			_recover("stamina", recovery)
 			if camp_available():
 				_recover("temperature", float(r.actions.rest_warmth))
-			if weather() == "clear" and altitude() >= r.actions.scenery_altitude and state.scenery_day != day():
-				_recover("stamina", float(r.actions.scenery_stamina))
-				state.scenery_day = day()
-				log_message("log_scenery")
 			for i in range(int(r.actions.rest_hours)):
 				_hour("rest", 0.0, sheltered)
+				if clear_scenery and state.scenery_day != day() and _event_allowed("scenery"):
+					_recover("stamina", float(r.actions.scenery_stamina))
+					state.scenery_day = day()
+					_event("scenery", "log_scenery")
 				_after_hour()
 		"sleep":
 			state.inventory.food -= 1
@@ -458,7 +555,15 @@ func resume_pending() -> void:
 
 func _continue_sleep() -> void:
 	while int(state.pending_action.get("remaining", 0)) > 0 and state.phase != "result":
-		_hour("sleep", 0.0, true)
+		var hour := int(state.time) % int(r.clock.hours_per_day)
+		var outside_camp: bool = not bool(mountain.nodes[int(state.node)].camp)
+		var night: bool = hour >= r.clock.night_start or hour < r.clock.night_end
+		var windy_night: bool = outside_camp and night and weather() in ["wind", "blizzard"]
+		var sheltered: bool = state.inventory.tent > 0
+		_hour("sleep", 0.0, sheltered)
+		if sheltered and windy_night and not state.tent_damaged and _event_allowed("tent_damage"):
+			state.tent_damaged = true
+			_event("tent_damage", "event_tent_damage")
 		state.pending_action.remaining = int(state.pending_action.remaining) - 1
 		if state.pending_action.remaining == 0 and state.stamina > r.status.min and state.temperature > r.status.min:
 			var recovery := float(r.actions.sleep_stamina)
@@ -466,10 +571,13 @@ func _continue_sleep() -> void:
 				recovery += float(r.equipment_effects.sleeping_bag_stamina)
 			else:
 				recovery *= float(r.equipment_effects.no_sleeping_bag_multiplier)
+			if state.tent_damaged:
+				recovery *= float(r.events.damaged_tent_recovery_multiplier)
 			_recover("stamina", recovery)
 			_recover("satiety", float(r.actions.sleep_satiety))
 			state.sickness = maxf(0.0, float(state.sickness) - float(r.actions.sleep_sickness))
 			state.minor_injury = false
+			state.knee_pain = false
 			if altitude() >= r.actions.sleep_acclimatization_altitude:
 				var gain: float = float(r.actions.sleep_acclimatization_b4) if band() == r.bands.size() - 1 else float(r.actions.sleep_acclimatization)
 				state.acclimatization = minf(float(r.status.max), float(state.acclimatization) + gain)
@@ -485,14 +593,22 @@ func _continue_move() -> void:
 	while int(state.pending_action.get("remaining", 0)) > 0 and state.phase != "result":
 		var risk_before := risk(plan)
 		var cost := movement_cost(plan.segment, int(plan.direction))
+		var actual_weather := weather()
 		_hour("move", cost)
+		var event_blocked := _movement_events(plan, actual_weather)
 		var accident: bool = rng.randf() * 100.0 < float(risk_before.percent)
 		if accident:
 			_accident(risk_before)
-		else:
+		elif not event_blocked:
 			state.edge.fraction = clampf(float(state.edge.fraction) + delta, 0.0, 1.0)
-		state.pending_action.remaining = int(state.pending_action.remaining) - 1
-		var reached: bool = not accident and (state.pending_action.remaining == 0)
+		if event_blocked and not accident:
+			# A terrain event stalls this hour; the next hour continues the
+			# selected move. A crevasse rewind also restores the lost travel.
+			var target_fraction := 1.0 if plan.direction > 0 else 0.0
+			state.pending_action.remaining = maxi(1, ceili(absf(target_fraction - float(state.edge.fraction)) / absf(delta)))
+		else:
+			state.pending_action.remaining = int(state.pending_action.remaining) - 1
+		var reached: bool = not accident and not event_blocked and (state.pending_action.remaining == 0)
 		# Incapacitation keeps an edge position, even on the final hour of a move.
 		if state.stamina <= 0 or state.temperature <= 0:
 			reached = false
@@ -525,10 +641,7 @@ func _accident(risk_before: Dictionary) -> void:
 		var factor := float(r.injury.axe_multiplier) if state.inventory.ice_axe > 0 else 1.0
 		state.stamina -= float(r.injury.slip_damage) * factor
 		var loss := (1.0 - float(r.injury.slip_progress_multiplier)) * factor
-		if state.edge.from == state.edge.a:
-			state.edge.fraction = float(state.edge.fraction) * (1.0 - loss)
-		else:
-			state.edge.fraction = 1.0 - (1.0 - float(state.edge.fraction)) * (1.0 - loss)
+		_rewind_progress(1.0 - loss)
 		log_message("log_slip")
 	elif roll < r.injury.slip_share + r.injury.minor_share:
 		state.stamina -= float(r.injury.minor_damage)
@@ -546,7 +659,7 @@ func finish(result: String, cause: String) -> void:
 	log_message("log_result", [db.text("result_" + result), db.text(cause)])
 
 func log_message(key: String, args: Array = []) -> void:
-	state.logs.append({"time": int(state.time), "text": db.text(key, args)})
+	state.logs.append({"time": int(state.time), "key": key, "text": db.text(key, args)})
 
 func snapshot() -> Dictionary:
 	var copy: Dictionary = state.duplicate(true)
@@ -555,6 +668,11 @@ func snapshot() -> Dictionary:
 	return copy
 
 func restore(saved: Dictionary) -> bool:
+	# Run 1 used the same JSON schema. Add optional event state on a private copy.
+	saved = saved.duplicate(true)
+	for key in event_defaults():
+		if not saved.has(key):
+			saved[key] = event_defaults()[key]
 	if not validate_snapshot(saved):
 		last_error = "save_invalid"
 		return false
@@ -644,6 +762,20 @@ func validate_snapshot(saved: Dictionary) -> bool:
 			return false
 	if not saved.pending_action is Dictionary:
 		return false
+	if not saved.event_counts is Dictionary or not saved.event_history is Array or not saved.avalanche_until is Dictionary or not saved.tent_damaged is bool or not saved.knee_pain is bool:
+		return false
+	if not (saved.descent_hours is int or saved.descent_hours is float) or not is_finite(float(saved.descent_hours)) or saved.descent_hours < 0:
+		return false
+	for key in saved.event_counts:
+		var amount = saved.event_counts[key]
+		if not (amount is int or amount is float) or amount < 0 or amount > r.events.maximum_per_expedition:
+			return false
+	for entry in saved.event_history:
+		if not entry is Dictionary or not entry.get("id") is String or not entry.get("text") is String or not (entry.get("time") is int or entry.get("time") is float):
+			return false
+	for key in saved.avalanche_until:
+		if not str(key).is_valid_int() or int(key) < 0 or int(key) >= m.segments.size() or not (saved.avalanche_until[key] is int or saved.avalanche_until[key] is float):
+			return false
 	if not saved.pending_action.is_empty():
 		if saved.pending_action.get("id", "") not in ["move", "sleep"] or not (saved.pending_action.get("remaining") is int or saved.pending_action.get("remaining") is float):
 			return false

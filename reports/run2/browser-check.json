@@ -1,0 +1,11 @@
+{
+  "method": "Chromium CDP over anonymous pipes; exported files fulfilled locally at a synthetic HTTPS origin",
+  "origin": "https://mountaineering.local.test",
+  "no_public_deployment": true,
+  "reviewer_browser_gate_pending": true,
+  "passed": false,
+  "error": "RuntimeError: Chromium pipe closed; exit=-6; see chromium.log",
+  "served_assets": [],
+  "blocked_requests": [],
+  "console_events": []
+}

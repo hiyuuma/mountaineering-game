@@ -1,0 +1,30 @@
+[
+  {
+    "path": "game/data/rules.json",
+    "sha256": "7565f7dab82d1774a1ec30a992a65df741ae8e8d8beaca625350ae72da0e57f3"
+  },
+  {
+    "path": "game/data/equipment.json",
+    "sha256": "48126010a22031c05346eb72be36d3e4893eb5335eab7e6e88f5cee8e52bf330"
+  },
+  {
+    "path": "game/data/mountains/fuji.json",
+    "sha256": "9aa001e4602274d4dbb2cce17a6a7f325401f73af07171c08c48d64b72b644d4"
+  },
+  {
+    "path": "game/data/mountains/hotaka.json",
+    "sha256": "b09d2b018bd6fcd5e48fdc91b1663a337148689b6eccc6ed7479ec5b1ed085d8"
+  },
+  {
+    "path": "game/data/mountains/k2.json",
+    "sha256": "3add098eb63062d6e1ba5606c5ab55333774fbb2afd84fca4a565b642b4b0b90"
+  },
+  {
+    "path": "game/tests/autoplayer.gd",
+    "sha256": "d3322075a86de26baef035f0af0504367de0bcd1a10b247729c68434f9c53429"
+  },
+  {
+    "path": "game/scripts/expedition.gd",
+    "sha256": "21d2cb991672e42148d332e4c5cc4de825e8825c811ed930a772bf3af5622425"
+  }
+]

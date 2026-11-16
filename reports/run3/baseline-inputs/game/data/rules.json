@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "clock": {"start_hour": 4, "hours_per_day": 24, "slot_hours": 6, "forecast_issue_hours": [4, 16], "night_start": 19, "night_end": 4},
+  "status": {"min": 0, "max": 100, "stamina": 100, "satiety": 80, "temperature": 100, "sickness": 0, "acclimatization": 0, "spo2_min": 60, "spo2_max": 99},
+  "bands": [
+    {"min_altitude": 0, "spo2": 96, "move_extra": 0, "hunger": 2, "forecast_penalty": 0},
+    {"min_altitude": 2500, "spo2": 90, "move_extra": 0, "hunger": 2, "forecast_penalty": 0},
+    {"min_altitude": 4000, "spo2": 84, "move_extra": 0, "hunger": 2, "forecast_penalty": 10},
+    {"min_altitude": 5500, "spo2": 76, "move_extra": 2, "hunger": 3, "forecast_penalty": 15},
+    {"min_altitude": 7000, "spo2": 68, "move_extra": 4, "hunger": 3, "forecast_penalty": 20}
+  ],
+  "modes": {"real": {"loss": 1.0, "recovery": 1.0}, "light": {"loss": 0.6, "recovery": 1.2}, "off": {"loss": 0.0, "recovery": 1.0}},
+  "survival": {"starvation_stamina": 3, "cold_stamina": 2, "cold_threshold": 30, "frostbite_threshold": 20, "water_per_day": 1.0, "water_shortage_multiplier": 2, "light_min_loss": 1},
+  "altitude": {"acclimatization_divisor": 10, "oxygen_bonus": 8, "oxygen_sickness_recovery": 5, "oxygen_move_multiplier": 0.5, "oxygen_hours_per_bottle": 8, "sickness_increase": [{"below": 70, "amount": 10}, {"below": 75, "amount": 6}, {"below": 80, "amount": 3}], "sickness_recover_spo2": 85, "sickness_recovery": 4, "mild": 30, "moderate": 60, "severe": 85, "mild_move_multiplier": 1.2, "moderate_move_multiplier": 1.5, "moderate_rest_multiplier": 0.5, "critical_spo2": 65, "critical_turns": 3, "severe_limit_hours": 48},
+  "actions": {"rest_hours": 1, "rest_stamina": 8, "rest_warmth": 5, "sleep_hours": 8, "sleep_stamina": 40, "sleep_sickness": 20, "sleep_satiety": 20, "sleep_acclimatization_altitude": 3000, "sleep_acclimatization": 15, "sleep_acclimatization_b4": 10, "meal_hours": 1, "meal_satiety": 30, "meal_stamina": 5, "snack_satiety": 10, "oxygen_action_hours": 1, "low_stamina_move": 20, "cold_time_multiplier": 2, "scenery_altitude": 3000, "scenery_stamina": 3},
+  "movement": {"stamina": {"low": 6, "medium": 9, "high": 12, "extreme": 15}, "descent_discount": 2, "minimum_cost": 3},
+  "weather": {
+    "clear": {"severity": 0, "temperature": 0, "high_temperature": -2, "high_band": 2, "stamina": 0, "risk": 0},
+    "cloudy": {"severity": 1, "temperature": -2, "stamina": 0, "risk": 0},
+    "snow": {"severity": 2, "temperature": -5, "stamina": 2, "risk": 2},
+    "wind": {"severity": 3, "temperature": -6, "stamina": 3, "risk": 5},
+    "blizzard": {"severity": 4, "temperature": -10, "stamina": 5, "risk": 8},
+    "thunder": {"severity": 2, "temperature": -3, "stamina": 2, "risk": 6, "max_band": 1}
+  },
+  "forecast": {"base_accuracy": 80, "late_from_day": 3, "late_penalty": 10, "minimum_accuracy": 40, "slots": 2, "severity_order": ["clear", "cloudy", "snow", "wind", "blizzard"]},
+  "risk": {"terrain": {"low": 0, "medium": 1, "high": 3, "extreme": 5}, "fatigue_below": 30, "fatigue": 3, "exhausted_below": 15, "exhausted_extra": 4, "descent": 2, "sickness": 3, "night": 3, "low_max": 2, "medium_max": 6, "high_max": 11},
+  "injury": {"slip_share": 50, "minor_share": 35, "major_share": 15, "slip_damage": 15, "slip_progress_multiplier": 0.5, "minor_damage": 10, "minor_move_multiplier": 1.5, "major_damage": 20, "major_time_multiplier": 2, "axe_multiplier": 0.5},
+  "events": {"maximum_per_expedition": 2, "sudden_weather_severity_gap": 2, "rockfall_chance": 10, "rockfall_damage": 8, "crevasse_chance": 5, "crevasse_blizzard_chance": 15, "crevasse_damage": 15, "crevasse_progress_multiplier": 0.5, "avalanche_snow_slots": 2, "avalanche_duration_hours": 24, "avalanche_minimum_risk": 7, "headache_above": 30, "spoilage_from_day": 3, "spoilage_chance": 10, "spoilage_food": 1, "damaged_tent_recovery_multiplier": 0.5, "knee_after_descent_hours": 6, "knee_stamina": 3},
+  "weight": {"recommended": 15, "maximum": 22, "stamina_per_kg": 0.05, "stamina_maximum": 0.5, "risk_per_kg": 1, "risk_maximum": 5},
+  "equipment_effects": {"sleeping_bag_stamina": 10, "no_sleeping_bag_multiplier": 0.5, "jacket_warmth": 2, "rainwear_warmth": 2, "stove_satiety": 10, "crampons_risk": 2, "rope_risk": 3, "mat_unsheltered_multiplier": 0.5},
+  "prototype_tuning": {"note": "Weather weights and persistence are provisional: SPEC gives relative tendencies, not numeric values.", "previous_slot_repeat_probability": 0.55, "previous_day_repeat_probability": 0.25, "max_move_hours_per_selection": 48}
+}

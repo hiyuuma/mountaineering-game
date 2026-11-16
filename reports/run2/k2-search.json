@@ -1,0 +1,150 @@
+[
+	{
+		"counts": {
+			"lost": 142,
+			"rescue": 308,
+			"retreated": 50
+		},
+		"kit": {},
+		"mode": "real",
+		"seed": -1
+	},
+	{
+		"counts": {
+			"lost": 125,
+			"rescue": 314,
+			"retreated": 61
+		},
+		"kit": {},
+		"mode": "light",
+		"seed": -1
+	},
+	{
+		"counts": {
+			"lost": 204,
+			"rescue": 233,
+			"retreated": 63
+		},
+		"kit": {},
+		"mode": "off",
+		"seed": -1
+	},
+	{
+		"counts": {
+			"lost": 146,
+			"rescue": 304,
+			"retreated": 50
+		},
+		"kit": {
+			"first_aid": 0,
+			"food": 7,
+			"ice_axe": 0,
+			"oxygen": 3,
+			"radio": 0,
+			"rainwear": 0,
+			"snack": 0,
+			"stove": 0,
+			"water": 1
+		},
+		"mode": "real",
+		"seed": -1
+	},
+	{
+		"counts": {
+			"lost": 151,
+			"rescue": 287,
+			"retreated": 62
+		},
+		"kit": {
+			"first_aid": 0,
+			"food": 7,
+			"ice_axe": 0,
+			"oxygen": 3,
+			"radio": 0,
+			"rainwear": 0,
+			"snack": 0,
+			"stove": 0,
+			"water": 1
+		},
+		"mode": "light",
+		"seed": -1
+	},
+	{
+		"counts": {
+			"lost": 66,
+			"rescue": 65,
+			"retreated": 22,
+			"returned": 1
+		},
+		"kit": {
+			"first_aid": 0,
+			"food": 7,
+			"ice_axe": 0,
+			"oxygen": 3,
+			"radio": 0,
+			"rainwear": 0,
+			"snack": 0,
+			"stove": 0,
+			"water": 1
+		},
+		"mode": "off",
+		"seed": 153
+	},
+	{
+		"counts": {
+			"lost": 103,
+			"rescue": 343,
+			"retreated": 54
+		},
+		"kit": {
+			"first_aid": 0,
+			"food": 11,
+			"ice_axe": 0,
+			"radio": 0,
+			"rainwear": 0,
+			"snack": 0,
+			"stove": 0,
+			"water": 3
+		},
+		"mode": "real",
+		"seed": -1
+	},
+	{
+		"counts": {
+			"lost": 150,
+			"rescue": 289,
+			"retreated": 61
+		},
+		"kit": {
+			"first_aid": 0,
+			"food": 11,
+			"ice_axe": 0,
+			"radio": 0,
+			"rainwear": 0,
+			"snack": 0,
+			"stove": 0,
+			"water": 3
+		},
+		"mode": "light",
+		"seed": -1
+	},
+	{
+		"counts": {
+			"lost": 187,
+			"rescue": 237,
+			"retreated": 76
+		},
+		"kit": {
+			"first_aid": 0,
+			"food": 11,
+			"ice_axe": 0,
+			"radio": 0,
+			"rainwear": 0,
+			"snack": 0,
+			"stove": 0,
+			"water": 3
+		},
+		"mode": "off",
+		"seed": -1
+	}
+]

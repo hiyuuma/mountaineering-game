@@ -6,7 +6,7 @@ from pathlib import Path
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
-FILES = ["strings.ja.json", "equipment.json", "mountains/catalog.json", "mountains/fuji.json"]
+FILES = ["strings.ja.json", "equipment.json", "mountains/catalog.json", "mountains/fuji.json", "mountains/hotaka.json", "mountains/k2.json"]
 
 def extract():
     lines = []
@@ -28,7 +28,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--verify", action="store_true")
     args = parser.parse_args()
-    target = ROOT / "reports/run1/game-copy-reviewed.txt"
+    target = ROOT / "reports/run3/game-copy-reviewed.txt"
     if args.verify:
         assert target.read_text() == extract(), "Game strings differ from the reviewed copy"
         print("Game strings match the reviewed copy exactly.")

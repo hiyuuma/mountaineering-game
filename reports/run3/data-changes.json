@@ -1,0 +1,147 @@
+[
+  {
+    "path": "game/data/equipment.json[0].effect",
+    "before": "キャンプで宿泊し、テント内で休憩できます。",
+    "after": "キャンプや平坦地で、天候による体温低下を防いで休憩・宿泊できます。"
+  },
+  {
+    "path": "game/data/equipment.json[10].effect",
+    "before": "1本で8時間使えます。使用中は移動の体力消費が半分になります。",
+    "after": "1本で16時間使えます。使用中は移動の体力消費が半分になります。"
+  },
+  {
+    "path": "game/data/mountains/fuji.json.nodes[1].flat",
+    "before": false,
+    "after": true
+  },
+  {
+    "path": "game/data/mountains/hotaka.json.nodes[2].camp",
+    "before": true,
+    "after": false
+  },
+  {
+    "path": "game/data/mountains/k2.json.loadout.food",
+    "before": 8,
+    "after": 12
+  },
+  {
+    "path": "game/data/mountains/k2.json.loadout.oxygen",
+    "before": 2,
+    "after": 1
+  },
+  {
+    "path": "game/data/mountains/k2.json.loadout.rainwear",
+    "before": "<absent>",
+    "after": 0
+  },
+  {
+    "path": "game/data/mountains/k2.json.loadout.snack",
+    "before": "<absent>",
+    "after": 0
+  },
+  {
+    "path": "game/data/mountains/k2.json.loadout.water",
+    "before": 2,
+    "after": 1
+  },
+  {
+    "path": "game/data/mountains/k2.json.nodes[3].camp",
+    "before": true,
+    "after": false
+  },
+  {
+    "path": "game/data/mountains/k2.json.segments[0].down_hours",
+    "before": 3,
+    "after": 2
+  },
+  {
+    "path": "game/data/mountains/k2.json.segments[0].up_hours",
+    "before": 4,
+    "after": 3
+  },
+  {
+    "path": "game/data/mountains/k2.json.segments[1].down_hours",
+    "before": 3,
+    "after": 2
+  },
+  {
+    "path": "game/data/mountains/k2.json.segments[1].up_hours",
+    "before": 4,
+    "after": 3
+  },
+  {
+    "path": "game/data/mountains/k2.json.segments[2].down_hours",
+    "before": 3,
+    "after": 2
+  },
+  {
+    "path": "game/data/mountains/k2.json.segments[2].up_hours",
+    "before": 4,
+    "after": 3
+  },
+  {
+    "path": "game/data/mountains/k2.json.segments[3].down_hours",
+    "before": 4,
+    "after": 3
+  },
+  {
+    "path": "game/data/mountains/k2.json.segments[3].up_hours",
+    "before": 5,
+    "after": 4
+  },
+  {
+    "path": "game/data/mountains/k2.json.segments[4].down_hours",
+    "before": 3,
+    "after": 2
+  },
+  {
+    "path": "game/data/mountains/k2.json.segments[4].up_hours",
+    "before": 4,
+    "after": 3
+  },
+  {
+    "path": "game/data/mountains/k2.json.segments[5].down_hours",
+    "before": 5,
+    "after": 3
+  },
+  {
+    "path": "game/data/mountains/k2.json.segments[5].up_hours",
+    "before": 6,
+    "after": 4
+  },
+  {
+    "path": "game/data/mountains/k2.json.weather_weights.blizzard",
+    "before": 35,
+    "after": 15
+  },
+  {
+    "path": "game/data/mountains/k2.json.weather_weights.clear",
+    "before": 8,
+    "after": 10
+  },
+  {
+    "path": "game/data/mountains/k2.json.weather_weights.cloudy",
+    "before": 12,
+    "after": 30
+  },
+  {
+    "path": "game/data/mountains/k2.json.weather_weights.snow",
+    "before": 15,
+    "after": 20
+  },
+  {
+    "path": "game/data/mountains/k2.json.weather_weights.wind",
+    "before": 30,
+    "after": 25
+  },
+  {
+    "path": "game/data/rules.json.altitude.oxygen_hours_per_bottle",
+    "before": 8,
+    "after": 16
+  },
+  {
+    "path": "game/data/rules.json.equipment_effects.ground_cooling",
+    "before": "<absent>",
+    "after": 2
+  }
+]

@@ -1,11 +1,12 @@
 {
   "id":"fuji", "name":"富士山", "days":2, "minutes":30, "summit":3776,
+  "background":"res://assets/backgrounds/fuji.jpg",
   "recommended":["tent","sleeping_bag","jacket","rainwear","headlamp","food","water"],
   "weather_weights":{"clear":50,"cloudy":35,"snow":5,"wind":8,"blizzard":1,"thunder":1},
   "blizzard_min_altitude":3400,
   "nodes":[
     {"id":"trailhead","name":"吉田口五合目", "altitude":2305, "camp":true, "flat":true},
-    {"id":"seventh","name":"七合目", "altitude":2700, "camp":false, "flat":false, "hut":true},
+    {"id":"seventh","name":"七合目", "altitude":2700, "camp":false, "flat":true, "hut":true},
     {"id":"eighth","name":"八合目", "altitude":3100, "camp":true, "flat":true},
     {"id":"eighth_half","name":"八合五勺", "altitude":3400, "camp":true, "flat":true},
     {"id":"summit","name":"富士山山頂", "altitude":3776, "camp":false, "flat":false}

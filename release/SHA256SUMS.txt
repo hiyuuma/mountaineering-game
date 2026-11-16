@@ -1,0 +1,3 @@
+a0fd3b78d51d14e16c456eeaaefd86027db636d52c4e336beb21052c771c54d3  summit-log-v1-windows.zip
+71c4a96fa4f580f3bd757cc9e4f463b6a7154847bb171d2b5b9548e6f8557e5a  summit-log-v1-web.zip
+6afa1ecc5b5f712851ee9647b01efa9baf2d598f465ea103af31e6aa49815cfa  summit-log-v1-source.zip

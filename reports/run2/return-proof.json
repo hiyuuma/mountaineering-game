@@ -1,0 +1,249 @@
+{
+	"acclimatization": 15.0,
+	"avalanche_until": {},
+	"cause": "cause_returned",
+	"critical_turns": 0,
+	"danger_entries": 0,
+	"descent_hours": 4,
+	"edge": {},
+	"event_counts": {},
+	"event_history": [],
+	"forecast": {
+		"accuracy": 80,
+		"issued_at": 4,
+		"slots": [
+			{
+				"end": 10,
+				"start": 4,
+				"weather": "clear"
+			},
+			{
+				"end": 16,
+				"start": 10,
+				"weather": "clear"
+			}
+		]
+	},
+	"forecast_misses": [],
+	"high_sleeps": 1,
+	"inventory": {
+		"crampons": 0.0,
+		"first_aid": 1.0,
+		"food": 5.0,
+		"headlamp": 1.0,
+		"ice_axe": 0.0,
+		"jacket": 1.0,
+		"mat": 1.0,
+		"oxygen": 0.0,
+		"radio": 1.0,
+		"rainwear": 1.0,
+		"rope": 0.0,
+		"sleeping_bag": 1.0,
+		"snack": 2.0,
+		"stove": 1.0,
+		"tent": 1.0,
+		"water": 1.16666666666667
+	},
+	"knee_pain": false,
+	"logs": [
+		{
+			"key": "log_depart",
+			"text": "富士山へ出発しました。モードはライトです。",
+			"time": 4
+		},
+		{
+			"key": "log_hour_move",
+			"text": "区間を1時間移動しました。",
+			"time": 5
+		},
+		{
+			"key": "log_hour_move",
+			"text": "区間を1時間移動しました。",
+			"time": 6
+		},
+		{
+			"key": "log_arrived",
+			"text": "七合目に着きました。",
+			"time": 6
+		},
+		{
+			"key": "log_hour_move",
+			"text": "区間を1時間移動しました。",
+			"time": 7
+		},
+		{
+			"key": "log_hour_move",
+			"text": "区間を1時間移動しました。",
+			"time": 8
+		},
+		{
+			"key": "log_arrived",
+			"text": "八合目に着きました。",
+			"time": 8
+		},
+		{
+			"key": "log_hour_move",
+			"text": "区間を1時間移動しました。",
+			"time": 9
+		},
+		{
+			"key": "log_hour_move",
+			"text": "区間を1時間移動しました。",
+			"time": 10
+		},
+		{
+			"key": "log_arrived",
+			"text": "八合五勺に着きました。",
+			"time": 10
+		},
+		{
+			"key": "log_hour_sleep",
+			"text": "テント内で1時間過ごしました。",
+			"time": 11
+		},
+		{
+			"key": "log_hour_sleep",
+			"text": "テント内で1時間過ごしました。",
+			"time": 12
+		},
+		{
+			"key": "log_hour_sleep",
+			"text": "テント内で1時間過ごしました。",
+			"time": 13
+		},
+		{
+			"key": "log_hour_sleep",
+			"text": "テント内で1時間過ごしました。",
+			"time": 14
+		},
+		{
+			"key": "log_hour_sleep",
+			"text": "テント内で1時間過ごしました。",
+			"time": 15
+		},
+		{
+			"key": "log_hour_sleep",
+			"text": "テント内で1時間過ごしました。",
+			"time": 16
+		},
+		{
+			"key": "log_hour_sleep",
+			"text": "テント内で1時間過ごしました。",
+			"time": 17
+		},
+		{
+			"key": "log_hour_sleep",
+			"text": "テント内で1時間過ごしました。",
+			"time": 18
+		},
+		{
+			"key": "log_sleep_complete",
+			"text": "8時間の宿泊を終えました。体力が回復し、軽傷が治りました。",
+			"time": 18
+		},
+		{
+			"key": "log_hour_move",
+			"text": "区間を1時間移動しました。",
+			"time": 19
+		},
+		{
+			"key": "log_hour_move",
+			"text": "区間を1時間移動しました。",
+			"time": 20
+		},
+		{
+			"key": "log_arrived",
+			"text": "富士山山頂に着きました。",
+			"time": 20
+		},
+		{
+			"key": "log_summit",
+			"text": "登頂しました。下山に移ります。帰還までの体力と食料を確認してください。",
+			"time": 20
+		},
+		{
+			"key": "log_hour_move",
+			"text": "区間を1時間移動しました。",
+			"time": 21
+		},
+		{
+			"key": "log_arrived",
+			"text": "八合五勺に着きました。",
+			"time": 21
+		},
+		{
+			"key": "log_hour_move",
+			"text": "区間を1時間移動しました。",
+			"time": 22
+		},
+		{
+			"key": "log_arrived",
+			"text": "八合目に着きました。",
+			"time": 22
+		},
+		{
+			"key": "log_hour_move",
+			"text": "区間を1時間移動しました。",
+			"time": 23
+		},
+		{
+			"key": "log_arrived",
+			"text": "七合目に着きました。",
+			"time": 23
+		},
+		{
+			"key": "log_hour_move",
+			"text": "区間を1時間移動しました。",
+			"time": 24
+		},
+		{
+			"key": "log_arrived",
+			"text": "吉田口五合目に着きました。",
+			"time": 24
+		},
+		{
+			"key": "log_result",
+			"text": "登頂して帰還。登山口まで下山しました。",
+			"time": 24
+		}
+	],
+	"major_injury": false,
+	"maximum_altitude": 3776.0,
+	"minor_injury": false,
+	"mode": "light",
+	"mountain_id": "fuji",
+	"node": 0,
+	"oxygen_left": 0.0,
+	"oxygen_on": false,
+	"pending_action": {},
+	"phase": "result",
+	"result": "returned",
+	"retreat_weather": "",
+	"rng_seed": "0",
+	"rng_state": "-319618945066968396",
+	"satiety": 84.0,
+	"scenery_day": -1,
+	"severe_hours": 0,
+	"sickness": 0.0,
+	"spo2": 97.5,
+	"stamina": 42.0,
+	"summit_time": 20,
+	"temperature": 100.0,
+	"tent_damaged": false,
+	"time": 24,
+	"timeline": [
+		"clear",
+		"clear",
+		"clear",
+		"clear",
+		"clear",
+		"clear",
+		"clear",
+		"clear",
+		"clear",
+		"cloudy"
+	],
+	"version": 1.0,
+	"was_danger": false,
+	"water_hours": 28.0
+}

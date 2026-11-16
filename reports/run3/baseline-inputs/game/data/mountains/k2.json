@@ -1,0 +1,24 @@
+{
+  "id":"k2", "name":"K2", "days":7, "minutes":60, "summit":8611,
+  "background":"res://assets/backgrounds/k2.jpg",
+  "loadout":{"crampons":1,"ice_axe":1,"rope":1,"oxygen":2,"food":8,"water":2,"stove":0},
+  "recommended":["tent","sleeping_bag","mat","jacket","headlamp","food","water","oxygen","crampons","ice_axe","rope","radio"],
+  "weather_weights":{"clear":8,"cloudy":12,"snow":15,"wind":30,"blizzard":35,"thunder":0},
+  "nodes":[
+    {"id":"trailhead","name":"ベースキャンプ", "altitude":5000, "camp":true, "flat":true},
+    {"id":"abc","name":"前進ベースキャンプ", "altitude":5650, "camp":true, "flat":true},
+    {"id":"camp1","name":"キャンプ1", "altitude":6060, "camp":true, "flat":true},
+    {"id":"camp2","name":"キャンプ2", "altitude":6400, "camp":true, "flat":true},
+    {"id":"camp3","name":"キャンプ3", "altitude":7200, "camp":true, "flat":true},
+    {"id":"camp4","name":"キャンプ4", "altitude":7900, "camp":true, "flat":true},
+    {"id":"summit","name":"K2山頂", "altitude":8611, "camp":false, "flat":false}
+  ],
+  "segments":[
+    {"difficulty":"medium", "danger":"medium", "up_hours":4, "down_hours":3, "hazard":"クレバス"},
+    {"difficulty":"high", "danger":"high", "up_hours":4, "down_hours":3, "hazard":"クレバスと落石"},
+    {"difficulty":"high", "danger":"high", "up_hours":4, "down_hours":3, "hazard":"強風"},
+    {"difficulty":"extreme", "danger":"extreme", "up_hours":5, "down_hours":4, "hazard":"急斜面と強風"},
+    {"difficulty":"extreme", "danger":"extreme", "up_hours":4, "down_hours":3, "hazard":"低酸素と吹雪"},
+    {"difficulty":"extreme", "danger":"extreme", "up_hours":6, "down_hours":5, "hazard":"ボトルネック、低酸素、吹雪"}
+  ]
+}

@@ -1,0 +1,1285 @@
+{
+	"actions": [
+		"sleep",
+		"sleep",
+		"sleep",
+		"sleep",
+		"sleep",
+		"move",
+		"sleep",
+		"meal",
+		"move",
+		"meal",
+		"move",
+		"sleep",
+		"meal",
+		"rest",
+		"rest",
+		"meal",
+		"move",
+		"meal",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"move",
+		"rest",
+		"rest",
+		"rest",
+		"oxygen_on",
+		"rest",
+		"oxygen_off",
+		"rest",
+		"rest",
+		"rest",
+		"oxygen_on",
+		"rest",
+		"oxygen_off",
+		"rest",
+		"rest",
+		"rest",
+		"oxygen_on",
+		"rest",
+		"oxygen_off",
+		"rest",
+		"rest",
+		"oxygen_on",
+		"move",
+		"oxygen_off",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"oxygen_on",
+		"move",
+		"oxygen_off",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"oxygen_on",
+		"move",
+		"oxygen_off",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"oxygen_on",
+		"move",
+		"oxygen_off",
+		"rest",
+		"move",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"move",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"rest",
+		"move"
+	],
+	"initial_inventory": {
+		"crampons": 1.0,
+		"first_aid": 1.0,
+		"food": 12.0,
+		"headlamp": 1.0,
+		"ice_axe": 1.0,
+		"jacket": 1.0,
+		"mat": 1.0,
+		"oxygen": 1.0,
+		"radio": 1.0,
+		"rainwear": 0.0,
+		"rope": 1.0,
+		"sleeping_bag": 1.0,
+		"snack": 0.0,
+		"stove": 0.0,
+		"tent": 1.0,
+		"water": 1.0
+	},
+	"mode": "real",
+	"seed": 1,
+	"snapshot": {
+		"acclimatization": 100.0,
+		"avalanche_until": {
+			"4": 148,
+			"5": 140
+		},
+		"cause": "cause_returned",
+		"critical_turns": 0,
+		"danger_entries": 9,
+		"descent_hours": 14,
+		"edge": {},
+		"event_counts": {
+			"avalanche": 2,
+			"headache": 1,
+			"knee": 1,
+			"scenery": 1
+		},
+		"event_history": [
+			{
+				"id": "scenery",
+				"text": "晴れ間に景色を眺め、体力が少し回復しました。",
+				"time": 73
+			},
+			{
+				"id": "headache",
+				"text": "頭痛が出ました。高山病が進んでいます。下山や酸素の使用を検討してください。",
+				"time": 89
+			},
+			{
+				"id": "avalanche",
+				"segment": 5,
+				"text": "雪崩の前兆があります。この区間は24時間、リスクが「高」以上になります。",
+				"time": 116,
+				"until": 140
+			},
+			{
+				"id": "avalanche",
+				"segment": 4,
+				"text": "雪崩の前兆があります。この区間は24時間、リスクが「高」以上になります。",
+				"time": 124,
+				"until": 148
+			},
+			{
+				"id": "knee",
+				"text": "膝に痛みが出ました。以後の下り移動は1時間ごとの体力消費が3増えます。宿泊すると治ります。",
+				"time": 142
+			}
+		],
+		"forecast": {
+			"accuracy": 70,
+			"issued_at": 4,
+			"slots": [
+				{
+					"end": 10,
+					"start": 4,
+					"weather": "cloudy"
+				},
+				{
+					"end": 16,
+					"start": 10,
+					"weather": "cloudy"
+				}
+			]
+		},
+		"forecast_misses": [],
+		"high_sleeps": 7,
+		"inventory": {
+			"crampons": 1.0,
+			"first_aid": 1.0,
+			"food": 0.0,
+			"headlamp": 1.0,
+			"ice_axe": 1.0,
+			"jacket": 1.0,
+			"mat": 1.0,
+			"oxygen": 1,
+			"radio": 1.0,
+			"rainwear": 0.0,
+			"rope": 1.0,
+			"sleeping_bag": 1.0,
+			"snack": 0.0,
+			"stove": 0.0,
+			"tent": 1.0,
+			"water": 0.0
+		},
+		"knee_pain": true,
+		"logs": [
+			{
+				"key": "log_depart",
+				"text": "K2へ出発しました。モードはリアルです。",
+				"time": 4
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 5
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 6
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 7
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 8
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 9
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 10
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 11
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 12
+			},
+			{
+				"key": "log_sleep_complete",
+				"text": "8時間の宿泊を終えました。体力が回復し、軽傷が治りました。",
+				"time": 12
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 13
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 14
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 15
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 16
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 17
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 18
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 19
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 20
+			},
+			{
+				"key": "log_sleep_complete",
+				"text": "8時間の宿泊を終えました。体力が回復し、軽傷が治りました。",
+				"time": 20
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 21
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 22
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 23
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 24
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 25
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 26
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 27
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 28
+			},
+			{
+				"key": "log_sleep_complete",
+				"text": "8時間の宿泊を終えました。体力が回復し、軽傷が治りました。",
+				"time": 28
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 29
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 30
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 31
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 32
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 33
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 34
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 35
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 36
+			},
+			{
+				"key": "log_sleep_complete",
+				"text": "8時間の宿泊を終えました。体力が回復し、軽傷が治りました。",
+				"time": 36
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 37
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 38
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 39
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 40
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 41
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 42
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 43
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 44
+			},
+			{
+				"key": "log_sleep_complete",
+				"text": "8時間の宿泊を終えました。体力が回復し、軽傷が治りました。",
+				"time": 44
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 45
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 46
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 47
+			},
+			{
+				"key": "log_arrived",
+				"text": "前進ベースキャンプに着きました。",
+				"time": 47
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 48
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 49
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 50
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 51
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 52
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 53
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 54
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 55
+			},
+			{
+				"key": "log_sleep_complete",
+				"text": "8時間の宿泊を終えました。体力が回復し、軽傷が治りました。",
+				"time": 55
+			},
+			{
+				"key": "log_hour_meal",
+				"text": "食事をとりました。",
+				"time": 56
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 57
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 58
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 59
+			},
+			{
+				"key": "log_arrived",
+				"text": "キャンプ1に着きました。",
+				"time": 59
+			},
+			{
+				"key": "log_hour_meal",
+				"text": "食事をとりました。",
+				"time": 60
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 61
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 62
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 63
+			},
+			{
+				"key": "log_arrived",
+				"text": "キャンプ2に着きました。",
+				"time": 63
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 64
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 65
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 66
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 67
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 68
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 69
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 70
+			},
+			{
+				"key": "log_hour_sleep",
+				"text": "宿泊して1時間過ごしました。",
+				"time": 71
+			},
+			{
+				"key": "log_sleep_complete",
+				"text": "8時間の宿泊を終えました。体力が回復し、軽傷が治りました。",
+				"time": 71
+			},
+			{
+				"key": "log_hour_meal",
+				"text": "食事をとりました。",
+				"time": 72
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 73
+			},
+			{
+				"key": "log_scenery",
+				"text": "晴れ間に景色を眺め、体力が少し回復しました。",
+				"time": 73
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 74
+			},
+			{
+				"key": "log_hour_meal",
+				"text": "食事をとりました。",
+				"time": 75
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 76
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 77
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 78
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 79
+			},
+			{
+				"key": "log_arrived",
+				"text": "キャンプ3に着きました。",
+				"time": 79
+			},
+			{
+				"key": "log_hour_meal",
+				"text": "食事をとりました。",
+				"time": 80
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 81
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 82
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 83
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 84
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 85
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 86
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 87
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 88
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 89
+			},
+			{
+				"key": "event_headache",
+				"text": "頭痛が出ました。高山病が進んでいます。下山や酸素の使用を検討してください。",
+				"time": 89
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 90
+			},
+			{
+				"key": "log_arrived",
+				"text": "キャンプ4に着きました。",
+				"time": 90
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 91
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 92
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 93
+			},
+			{
+				"key": "log_oxygen_on",
+				"text": "酸素の連続使用を始めました。",
+				"time": 93
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 94
+			},
+			{
+				"key": "log_oxygen_off",
+				"text": "酸素の連続使用を止めました。",
+				"time": 94
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 95
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 96
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 97
+			},
+			{
+				"key": "log_oxygen_on",
+				"text": "酸素の連続使用を始めました。",
+				"time": 97
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 98
+			},
+			{
+				"key": "log_oxygen_off",
+				"text": "酸素の連続使用を止めました。",
+				"time": 98
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 99
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 100
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 101
+			},
+			{
+				"key": "log_oxygen_on",
+				"text": "酸素の連続使用を始めました。",
+				"time": 101
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 102
+			},
+			{
+				"key": "log_oxygen_off",
+				"text": "酸素の連続使用を止めました。",
+				"time": 102
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 103
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 104
+			},
+			{
+				"key": "log_oxygen_on",
+				"text": "酸素の連続使用を始めました。",
+				"time": 104
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 105
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 106
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 107
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 108
+			},
+			{
+				"key": "log_arrived",
+				"text": "K2山頂に着きました。",
+				"time": 108
+			},
+			{
+				"key": "log_summit",
+				"text": "登頂しました。下山に移ります。帰還までの体力と食料を確認してください。",
+				"time": 108
+			},
+			{
+				"key": "log_oxygen_off",
+				"text": "酸素の連続使用を止めました。",
+				"time": 108
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 109
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 110
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 111
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 112
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 113
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 114
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 115
+			},
+			{
+				"key": "log_oxygen_on",
+				"text": "酸素の連続使用を始めました。",
+				"time": 115
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 116
+			},
+			{
+				"key": "event_avalanche",
+				"text": "雪崩の前兆があります。この区間は24時間、リスクが「高」以上になります。",
+				"time": 116
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 117
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 118
+			},
+			{
+				"key": "log_arrived",
+				"text": "キャンプ4に着きました。",
+				"time": 118
+			},
+			{
+				"key": "log_oxygen_off",
+				"text": "酸素の連続使用を止めました。",
+				"time": 118
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 119
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 120
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 121
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 122
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 123
+			},
+			{
+				"key": "log_oxygen_on",
+				"text": "酸素の連続使用を始めました。",
+				"time": 123
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 124
+			},
+			{
+				"key": "event_avalanche",
+				"text": "雪崩の前兆があります。この区間は24時間、リスクが「高」以上になります。",
+				"time": 124
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 125
+			},
+			{
+				"key": "log_arrived",
+				"text": "キャンプ3に着きました。",
+				"time": 125
+			},
+			{
+				"key": "log_oxygen_off",
+				"text": "酸素の連続使用を止めました。",
+				"time": 125
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 126
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 127
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 128
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 129
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 130
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 131
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 132
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 133
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 134
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 135
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 136
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 137
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 138
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 139
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 140
+			},
+			{
+				"key": "log_oxygen_on",
+				"text": "酸素の連続使用を始めました。",
+				"time": 140
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 141
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 142
+			},
+			{
+				"key": "event_knee",
+				"text": "膝に痛みが出ました。以後の下り移動は1時間ごとの体力消費が3増えます。宿泊すると治ります。",
+				"time": 142
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 143
+			},
+			{
+				"key": "log_arrived",
+				"text": "キャンプ2に着きました。",
+				"time": 143
+			},
+			{
+				"key": "log_oxygen_off",
+				"text": "酸素の連続使用を止めました。",
+				"time": 143
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 144
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 145
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 146
+			},
+			{
+				"key": "log_arrived",
+				"text": "キャンプ1に着きました。",
+				"time": 146
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 147
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 148
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 149
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 150
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 151
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 152
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 153
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 154
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 155
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 156
+			},
+			{
+				"key": "log_arrived",
+				"text": "前進ベースキャンプに着きました。",
+				"time": 156
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 157
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 158
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 159
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 160
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 161
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 162
+			},
+			{
+				"key": "log_hour_rest",
+				"text": "1時間休憩しました。",
+				"time": 163
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 164
+			},
+			{
+				"key": "log_hour_move",
+				"text": "区間を1時間移動しました。",
+				"time": 165
+			},
+			{
+				"key": "log_arrived",
+				"text": "ベースキャンプに着きました。",
+				"time": 165
+			},
+			{
+				"key": "log_result",
+				"text": "登頂して帰還。登山口まで下山しました。",
+				"time": 165
+			}
+		],
+		"major_injury": false,
+		"maximum_altitude": 8611.0,
+		"minor_injury": false,
+		"mode": "real",
+		"mountain_id": "k2",
+		"node": 0,
+		"oxygen_left": 1.0,
+		"oxygen_on": false,
+		"pending_action": {},
+		"phase": "result",
+		"result": "returned",
+		"retreat_weather": "",
+		"rng_seed": "1",
+		"rng_state": "-1498308697032336683",
+		"satiety": 0.0,
+		"scenery_day": 4,
+		"severe_hours": 0,
+		"sickness": 0.0,
+		"spo2": 94.0,
+		"stamina": 12.9,
+		"summit_time": 108,
+		"temperature": 94.0,
+		"tent_damaged": false,
+		"time": 165,
+		"timeline": [
+			"cloudy",
+			"cloudy",
+			"cloudy",
+			"cloudy",
+			"cloudy",
+			"cloudy",
+			"cloudy",
+			"cloudy",
+			"wind",
+			"clear",
+			"clear",
+			"clear",
+			"clear",
+			"wind",
+			"wind",
+			"wind",
+			"snow",
+			"snow",
+			"snow",
+			"snow",
+			"snow",
+			"snow",
+			"snow",
+			"snow",
+			"snow",
+			"snow",
+			"snow",
+			"clear",
+			"clear",
+			"clear"
+		],
+		"version": 1.0,
+		"was_danger": true,
+		"water_hours": 0.0
+	}
+}

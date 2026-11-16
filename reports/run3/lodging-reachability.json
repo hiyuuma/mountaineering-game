@@ -1,0 +1,3759 @@
+{
+	"mode": "off",
+	"policy": "standard approach; at the flat site rest until 19:00 and lodge once",
+	"proofs": {
+		"fuji": {
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"initial_inventory": {
+				"crampons": 0.0,
+				"first_aid": 1.0,
+				"food": 6.0,
+				"headlamp": 1.0,
+				"ice_axe": 0.0,
+				"jacket": 1.0,
+				"mat": 1.0,
+				"oxygen": 0.0,
+				"radio": 1.0,
+				"rainwear": 1.0,
+				"rope": 0.0,
+				"sleeping_bag": 1.0,
+				"snack": 2.0,
+				"stove": 1.0,
+				"tent": 1.0,
+				"water": 2.0
+			},
+			"seed": 10,
+			"snapshot": {
+				"acclimatization": 0.0,
+				"avalanche_until": {},
+				"cause": "",
+				"critical_turns": 0,
+				"danger_entries": 0,
+				"descent_hours": 0,
+				"edge": {},
+				"event_counts": {
+					"tent_damage": 1
+				},
+				"event_history": [
+					{
+						"id": "tent_damage",
+						"text": "強風でテントが傷みました。以後の宿泊では体力の回復が半分になります。",
+						"time": 20
+					}
+				],
+				"forecast": {
+					"accuracy": 80,
+					"issued_at": 4,
+					"slots": [
+						{
+							"end": 10,
+							"start": 4,
+							"weather": "snow"
+						},
+						{
+							"end": 16,
+							"start": 10,
+							"weather": "wind"
+						}
+					]
+				},
+				"forecast_misses": [
+					"4:wind"
+				],
+				"high_sleeps": 0,
+				"inventory": {
+					"crampons": 0.0,
+					"first_aid": 1.0,
+					"food": 5.0,
+					"headlamp": 1.0,
+					"ice_axe": 0.0,
+					"jacket": 1.0,
+					"mat": 1.0,
+					"oxygen": 0.0,
+					"radio": 1.0,
+					"rainwear": 1.0,
+					"rope": 0.0,
+					"sleeping_bag": 1.0,
+					"snack": 2.0,
+					"stove": 1.0,
+					"tent": 1.0,
+					"water": 1.04166666666667
+				},
+				"knee_pain": false,
+				"logs": [
+					{
+						"key": "log_depart",
+						"text": "富士山へ出発しました。モードはゲージオフです。",
+						"time": 4
+					},
+					{
+						"key": "log_hour_move",
+						"text": "区間を1時間移動しました。",
+						"time": 5
+					},
+					{
+						"key": "log_forecast_miss",
+						"text": "予報は雪でしたが、実際は強風です。",
+						"time": 5
+					},
+					{
+						"key": "log_hour_move",
+						"text": "区間を1時間移動しました。",
+						"time": 6
+					},
+					{
+						"key": "log_arrived",
+						"text": "七合目に着きました。",
+						"time": 6
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 7
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 8
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 9
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 10
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 11
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 12
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 13
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 14
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 15
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 16
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 17
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 18
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 19
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 20
+					},
+					{
+						"key": "event_tent_damage",
+						"text": "強風でテントが傷みました。以後の宿泊では体力の回復が半分になります。",
+						"time": 20
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 21
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 22
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 23
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 24
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 25
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 26
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 27
+					},
+					{
+						"key": "log_sleep_complete",
+						"text": "8時間の宿泊を終えました。体力が回復し、軽傷が治りました。",
+						"time": 27
+					}
+				],
+				"major_injury": false,
+				"maximum_altitude": 2700.0,
+				"minor_injury": false,
+				"mode": "off",
+				"mountain_id": "fuji",
+				"node": 1,
+				"oxygen_left": 0.0,
+				"oxygen_on": false,
+				"pending_action": {},
+				"phase": "ascent",
+				"result": "",
+				"retreat_weather": "",
+				"rng_seed": "10",
+				"rng_state": "6689850448154710567",
+				"satiety": 80.0,
+				"scenery_day": -1,
+				"severe_hours": 0,
+				"sickness": 0.0,
+				"spo2": 90.0,
+				"stamina": 100.0,
+				"summit_time": -1,
+				"temperature": 100.0,
+				"tent_damaged": true,
+				"time": 27,
+				"timeline": [
+					"blizzard",
+					"blizzard",
+					"blizzard",
+					"blizzard",
+					"blizzard",
+					"blizzard",
+					"blizzard",
+					"cloudy",
+					"cloudy",
+					"cloudy"
+				],
+				"version": 1.0,
+				"was_danger": false,
+				"water_hours": 25.0
+			}
+		},
+		"hotaka": {
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"initial_inventory": {
+				"crampons": 1.0,
+				"first_aid": 1.0,
+				"food": 8.0,
+				"headlamp": 1.0,
+				"ice_axe": 1.0,
+				"jacket": 1.0,
+				"mat": 1.0,
+				"oxygen": 0.0,
+				"radio": 1.0,
+				"rainwear": 1.0,
+				"rope": 1.0,
+				"sleeping_bag": 1.0,
+				"snack": 2.0,
+				"stove": 1.0,
+				"tent": 1.0,
+				"water": 3.0
+			},
+			"seed": 3,
+			"snapshot": {
+				"acclimatization": 0.0,
+				"avalanche_until": {},
+				"cause": "",
+				"critical_turns": 0,
+				"danger_entries": 0,
+				"descent_hours": 0,
+				"edge": {},
+				"event_counts": {
+					"tent_damage": 1
+				},
+				"event_history": [
+					{
+						"id": "tent_damage",
+						"text": "強風でテントが傷みました。以後の宿泊では体力の回復が半分になります。",
+						"time": 20
+					}
+				],
+				"forecast": {
+					"accuracy": 80,
+					"issued_at": 4,
+					"slots": [
+						{
+							"end": 10,
+							"start": 4,
+							"weather": "wind"
+						},
+						{
+							"end": 16,
+							"start": 10,
+							"weather": "wind"
+						}
+					]
+				},
+				"forecast_misses": [],
+				"high_sleeps": 0,
+				"inventory": {
+					"crampons": 1.0,
+					"first_aid": 1.0,
+					"food": 7.0,
+					"headlamp": 1.0,
+					"ice_axe": 1.0,
+					"jacket": 1.0,
+					"mat": 1.0,
+					"oxygen": 0.0,
+					"radio": 1.0,
+					"rainwear": 1.0,
+					"rope": 1.0,
+					"sleeping_bag": 1.0,
+					"snack": 2.0,
+					"stove": 1.0,
+					"tent": 1.0,
+					"water": 2.04166666666667
+				},
+				"knee_pain": false,
+				"logs": [
+					{
+						"key": "log_depart",
+						"text": "穂高岳へ出発しました。モードはゲージオフです。",
+						"time": 4
+					},
+					{
+						"key": "log_hour_move",
+						"text": "区間を1時間移動しました。",
+						"time": 5
+					},
+					{
+						"key": "log_hour_move",
+						"text": "区間を1時間移動しました。",
+						"time": 6
+					},
+					{
+						"key": "log_arrived",
+						"text": "横尾に着きました。",
+						"time": 6
+					},
+					{
+						"key": "log_hour_move",
+						"text": "区間を1時間移動しました。",
+						"time": 7
+					},
+					{
+						"key": "log_hour_move",
+						"text": "区間を1時間移動しました。",
+						"time": 8
+					},
+					{
+						"key": "log_hour_move",
+						"text": "区間を1時間移動しました。",
+						"time": 9
+					},
+					{
+						"key": "log_arrived",
+						"text": "涸沢に着きました。",
+						"time": 9
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 10
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 11
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 12
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 13
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 14
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 15
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 16
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 17
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 18
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 19
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 20
+					},
+					{
+						"key": "event_tent_damage",
+						"text": "強風でテントが傷みました。以後の宿泊では体力の回復が半分になります。",
+						"time": 20
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 21
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 22
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 23
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 24
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 25
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 26
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 27
+					},
+					{
+						"key": "log_sleep_complete",
+						"text": "8時間の宿泊を終えました。体力が回復し、軽傷が治りました。",
+						"time": 27
+					}
+				],
+				"major_injury": false,
+				"maximum_altitude": 2300.0,
+				"minor_injury": false,
+				"mode": "off",
+				"mountain_id": "hotaka",
+				"node": 2,
+				"oxygen_left": 0.0,
+				"oxygen_on": false,
+				"pending_action": {},
+				"phase": "ascent",
+				"result": "",
+				"retreat_weather": "",
+				"rng_seed": "3",
+				"rng_state": "-1535491377389011929",
+				"satiety": 80.0,
+				"scenery_day": -1,
+				"severe_hours": 0,
+				"sickness": 0.0,
+				"spo2": 96.0,
+				"stamina": 100.0,
+				"summit_time": -1,
+				"temperature": 100.0,
+				"tent_damaged": true,
+				"time": 27,
+				"timeline": [
+					"wind",
+					"wind",
+					"wind",
+					"cloudy",
+					"cloudy",
+					"cloudy",
+					"clear",
+					"clear",
+					"cloudy",
+					"cloudy",
+					"clear",
+					"clear",
+					"cloudy",
+					"cloudy"
+				],
+				"version": 1.0,
+				"was_danger": false,
+				"water_hours": 49.0
+			}
+		},
+		"k2": {
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"initial_inventory": {
+				"crampons": 1.0,
+				"first_aid": 1.0,
+				"food": 12.0,
+				"headlamp": 1.0,
+				"ice_axe": 1.0,
+				"jacket": 1.0,
+				"mat": 1.0,
+				"oxygen": 1.0,
+				"radio": 1.0,
+				"rainwear": 0.0,
+				"rope": 1.0,
+				"sleeping_bag": 1.0,
+				"snack": 0.0,
+				"stove": 0.0,
+				"tent": 1.0,
+				"water": 1.0
+			},
+			"seed": 0,
+			"snapshot": {
+				"acclimatization": 100.0,
+				"avalanche_until": {
+					"0": 69,
+					"1": 82
+				},
+				"cause": "",
+				"critical_turns": 0,
+				"danger_entries": 0,
+				"descent_hours": 0,
+				"edge": {},
+				"event_counts": {
+					"avalanche": 2,
+					"tent_damage": 1
+				},
+				"event_history": [
+					{
+						"id": "avalanche",
+						"segment": 0,
+						"text": "雪崩の前兆があります。この区間は24時間、リスクが「高」以上になります。",
+						"time": 45,
+						"until": 69
+					},
+					{
+						"id": "avalanche",
+						"segment": 1,
+						"text": "雪崩の前兆があります。この区間は24時間、リスクが「高」以上になります。",
+						"time": 58,
+						"until": 82
+					},
+					{
+						"id": "tent_damage",
+						"text": "強風でテントが傷みました。以後の宿泊では体力の回復が半分になります。",
+						"time": 92
+					}
+				],
+				"forecast": {
+					"accuracy": 70,
+					"issued_at": 4,
+					"slots": [
+						{
+							"end": 10,
+							"start": 4,
+							"weather": "cloudy"
+						},
+						{
+							"end": 16,
+							"start": 10,
+							"weather": "cloudy"
+						}
+					]
+				},
+				"forecast_misses": [],
+				"high_sleeps": 8,
+				"inventory": {
+					"crampons": 1.0,
+					"first_aid": 1.0,
+					"food": 4.0,
+					"headlamp": 1.0,
+					"ice_axe": 1.0,
+					"jacket": 1.0,
+					"mat": 1.0,
+					"oxygen": 1.0,
+					"radio": 1.0,
+					"rainwear": 0.0,
+					"rope": 1.0,
+					"sleeping_bag": 1.0,
+					"snack": 0.0,
+					"stove": 0.0,
+					"tent": 1.0,
+					"water": 0.0
+				},
+				"knee_pain": false,
+				"logs": [
+					{
+						"key": "log_depart",
+						"text": "K2へ出発しました。モードはゲージオフです。",
+						"time": 4
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 5
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 6
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 7
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 8
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 9
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 10
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 11
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 12
+					},
+					{
+						"key": "log_sleep_complete",
+						"text": "8時間の宿泊を終えました。体力が回復し、軽傷が治りました。",
+						"time": 12
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 13
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 14
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 15
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 16
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 17
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 18
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 19
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 20
+					},
+					{
+						"key": "log_sleep_complete",
+						"text": "8時間の宿泊を終えました。体力が回復し、軽傷が治りました。",
+						"time": 20
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 21
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 22
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 23
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 24
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 25
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 26
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 27
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 28
+					},
+					{
+						"key": "log_sleep_complete",
+						"text": "8時間の宿泊を終えました。体力が回復し、軽傷が治りました。",
+						"time": 28
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 29
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 30
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 31
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 32
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 33
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 34
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 35
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 36
+					},
+					{
+						"key": "log_sleep_complete",
+						"text": "8時間の宿泊を終えました。体力が回復し、軽傷が治りました。",
+						"time": 36
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 37
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 38
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 39
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 40
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 41
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 42
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 43
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 44
+					},
+					{
+						"key": "log_sleep_complete",
+						"text": "8時間の宿泊を終えました。体力が回復し、軽傷が治りました。",
+						"time": 44
+					},
+					{
+						"key": "log_hour_move",
+						"text": "区間を1時間移動しました。",
+						"time": 45
+					},
+					{
+						"key": "event_avalanche",
+						"text": "雪崩の前兆があります。この区間は24時間、リスクが「高」以上になります。",
+						"time": 45
+					},
+					{
+						"key": "log_hour_move",
+						"text": "区間を1時間移動しました。",
+						"time": 46
+					},
+					{
+						"key": "log_hour_move",
+						"text": "区間を1時間移動しました。",
+						"time": 47
+					},
+					{
+						"key": "log_arrived",
+						"text": "前進ベースキャンプに着きました。",
+						"time": 47
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 48
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 49
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 50
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 51
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 52
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 53
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 54
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 55
+					},
+					{
+						"key": "log_sleep_complete",
+						"text": "8時間の宿泊を終えました。体力が回復し、軽傷が治りました。",
+						"time": 55
+					},
+					{
+						"key": "log_hour_move",
+						"text": "区間を1時間移動しました。",
+						"time": 56
+					},
+					{
+						"key": "log_hour_move",
+						"text": "区間を1時間移動しました。",
+						"time": 57
+					},
+					{
+						"key": "log_hour_move",
+						"text": "区間を1時間移動しました。",
+						"time": 58
+					},
+					{
+						"key": "event_avalanche",
+						"text": "雪崩の前兆があります。この区間は24時間、リスクが「高」以上になります。",
+						"time": 58
+					},
+					{
+						"key": "log_arrived",
+						"text": "キャンプ1に着きました。",
+						"time": 58
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 59
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 60
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 61
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 62
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 63
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 64
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 65
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 66
+					},
+					{
+						"key": "log_sleep_complete",
+						"text": "8時間の宿泊を終えました。体力が回復し、軽傷が治りました。",
+						"time": 66
+					},
+					{
+						"key": "log_hour_move",
+						"text": "区間を1時間移動しました。",
+						"time": 67
+					},
+					{
+						"key": "log_hour_move",
+						"text": "区間を1時間移動しました。",
+						"time": 68
+					},
+					{
+						"key": "log_hour_move",
+						"text": "区間を1時間移動しました。",
+						"time": 69
+					},
+					{
+						"key": "log_arrived",
+						"text": "キャンプ2に着きました。",
+						"time": 69
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 70
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 71
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 72
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 73
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 74
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 75
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 76
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 77
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 78
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 79
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 80
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 81
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 82
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 83
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 84
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 85
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 86
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 87
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 88
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 89
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 90
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 91
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 92
+					},
+					{
+						"key": "event_tent_damage",
+						"text": "強風でテントが傷みました。以後の宿泊では体力の回復が半分になります。",
+						"time": 92
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 93
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 94
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 95
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 96
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 97
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 98
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 99
+					},
+					{
+						"key": "log_sleep_complete",
+						"text": "8時間の宿泊を終えました。体力が回復し、軽傷が治りました。",
+						"time": 99
+					}
+				],
+				"major_injury": false,
+				"maximum_altitude": 6400.0,
+				"minor_injury": false,
+				"mode": "off",
+				"mountain_id": "k2",
+				"node": 3,
+				"oxygen_left": 16.0,
+				"oxygen_on": false,
+				"pending_action": {},
+				"phase": "ascent",
+				"result": "",
+				"retreat_weather": "",
+				"rng_seed": "0",
+				"rng_state": "-1845532968447165886",
+				"satiety": 80.0,
+				"scenery_day": -1,
+				"severe_hours": 0,
+				"sickness": 0.0,
+				"spo2": 86.0,
+				"stamina": 100.0,
+				"summit_time": -1,
+				"temperature": 100.0,
+				"tent_damaged": true,
+				"time": 99,
+				"timeline": [
+					"cloudy",
+					"cloudy",
+					"cloudy",
+					"snow",
+					"snow",
+					"snow",
+					"cloudy",
+					"snow",
+					"snow",
+					"wind",
+					"wind",
+					"wind",
+					"wind",
+					"wind",
+					"wind",
+					"wind",
+					"wind",
+					"wind",
+					"wind",
+					"wind",
+					"wind",
+					"wind",
+					"wind",
+					"wind",
+					"clear",
+					"snow",
+					"snow",
+					"snow",
+					"cloudy",
+					"cloudy"
+				],
+				"version": 1.0,
+				"was_danger": false,
+				"water_hours": 0.0
+			}
+		}
+	},
+	"runs": [
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 0,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 1,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 2,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 3,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 4,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 5,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"first_aid",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 6,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 7,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 8,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 9,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": true,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 10,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 11,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 12,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 13,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 14,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 15,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 16,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 17,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 18,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 19,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 20,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 21,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"retreat",
+				"move"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "result",
+			"seed": 22,
+			"slept": false,
+			"time": 6
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": true,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 23,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 24,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 25,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 26,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 27,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": true,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 28,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "fuji",
+			"phase": "ascent",
+			"seed": 29,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 0,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 1,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 2,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": true,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 3,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 4,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"move",
+				"first_aid",
+				"rest",
+				"rest",
+				"rest",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 5,
+			"slept": true,
+			"time": 51
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 6,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"move",
+				"first_aid",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": true,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 7,
+			"slept": true,
+			"time": 51
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 8,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 9,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 10,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 11,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 12,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 13,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"move",
+				"first_aid",
+				"rest",
+				"rest",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 14,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 15,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 16,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 17,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 18,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 19,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 20,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 21,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": true,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 22,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": true,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 23,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"move",
+				"first_aid",
+				"rest",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 24,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 25,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 26,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"retreat",
+				"move",
+				"move"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "result",
+			"seed": 27,
+			"slept": false,
+			"time": 12
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"first_aid",
+				"move",
+				"rest",
+				"rest",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 28,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": true,
+			"mountain": "hotaka",
+			"phase": "ascent",
+			"seed": 29,
+			"slept": true,
+			"time": 27
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": true,
+			"mountain": "k2",
+			"phase": "ascent",
+			"seed": 0,
+			"slept": true,
+			"time": 99
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": true,
+			"mountain": "k2",
+			"phase": "ascent",
+			"seed": 1,
+			"slept": true,
+			"time": 99
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "k2",
+			"phase": "ascent",
+			"seed": 2,
+			"slept": true,
+			"time": 75
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"move",
+				"move",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "k2",
+			"phase": "ascent",
+			"seed": 3,
+			"slept": true,
+			"time": 99
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"move",
+				"sleep",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": true,
+			"mountain": "k2",
+			"phase": "ascent",
+			"seed": 4,
+			"slept": true,
+			"time": 99
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "k2",
+			"phase": "ascent",
+			"seed": 5,
+			"slept": true,
+			"time": 75
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move"
+			],
+			"damaged": false,
+			"mountain": "k2",
+			"phase": "result",
+			"seed": 6,
+			"slept": false,
+			"time": 60
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"retreat",
+				"move",
+				"sleep",
+				"move",
+				"move"
+			],
+			"damaged": false,
+			"mountain": "k2",
+			"phase": "result",
+			"seed": 7,
+			"slept": false,
+			"time": 70
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": true,
+			"mountain": "k2",
+			"phase": "ascent",
+			"seed": 8,
+			"slept": true,
+			"time": 99
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "k2",
+			"phase": "ascent",
+			"seed": 9,
+			"slept": true,
+			"time": 99
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"retreat",
+				"move",
+				"sleep",
+				"move"
+			],
+			"damaged": false,
+			"mountain": "k2",
+			"phase": "result",
+			"seed": 10,
+			"slept": false,
+			"time": 71
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"retreat",
+				"move",
+				"sleep",
+				"move",
+				"move",
+				"sleep",
+				"move"
+			],
+			"damaged": false,
+			"mountain": "k2",
+			"phase": "result",
+			"seed": 11,
+			"slept": false,
+			"time": 94
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "k2",
+			"phase": "ascent",
+			"seed": 12,
+			"slept": true,
+			"time": 99
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"retreat",
+				"move",
+				"move",
+				"sleep",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"move"
+			],
+			"damaged": false,
+			"mountain": "k2",
+			"phase": "result",
+			"seed": 13,
+			"slept": false,
+			"time": 75
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "k2",
+			"phase": "ascent",
+			"seed": 14,
+			"slept": true,
+			"time": 75
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"move",
+				"first_aid",
+				"move",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "k2",
+			"phase": "ascent",
+			"seed": 15,
+			"slept": true,
+			"time": 99
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"rest",
+				"rest",
+				"move",
+				"first_aid",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "k2",
+			"phase": "ascent",
+			"seed": 16,
+			"slept": true,
+			"time": 99
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "k2",
+			"phase": "ascent",
+			"seed": 17,
+			"slept": true,
+			"time": 99
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "k2",
+			"phase": "ascent",
+			"seed": 18,
+			"slept": true,
+			"time": 99
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "k2",
+			"phase": "ascent",
+			"seed": 19,
+			"slept": true,
+			"time": 99
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": true,
+			"mountain": "k2",
+			"phase": "ascent",
+			"seed": 20,
+			"slept": true,
+			"time": 99
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": true,
+			"mountain": "k2",
+			"phase": "ascent",
+			"seed": 21,
+			"slept": true,
+			"time": 75
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"retreat",
+				"move"
+			],
+			"damaged": false,
+			"mountain": "k2",
+			"phase": "result",
+			"seed": 22,
+			"slept": false,
+			"time": 48
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"move"
+			],
+			"damaged": false,
+			"mountain": "k2",
+			"phase": "result",
+			"seed": 23,
+			"slept": false,
+			"time": 51
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": true,
+			"mountain": "k2",
+			"phase": "ascent",
+			"seed": 24,
+			"slept": true,
+			"time": 75
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"move",
+				"first_aid",
+				"sleep",
+				"move",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "k2",
+			"phase": "ascent",
+			"seed": 25,
+			"slept": true,
+			"time": 99
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"move"
+			],
+			"damaged": false,
+			"mountain": "k2",
+			"phase": "result",
+			"seed": 26,
+			"slept": false,
+			"time": 66
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"rest",
+				"rest",
+				"move",
+				"first_aid",
+				"sleep",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "k2",
+			"phase": "ascent",
+			"seed": 27,
+			"slept": true,
+			"time": 99
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"retreat",
+				"move",
+				"sleep",
+				"move"
+			],
+			"damaged": false,
+			"mountain": "k2",
+			"phase": "result",
+			"seed": 28,
+			"slept": false,
+			"time": 70
+		},
+		{
+			"actions": [
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"sleep",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"move",
+				"first_aid",
+				"sleep",
+				"rest",
+				"move",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"rest",
+				"sleep"
+			],
+			"damaged": false,
+			"mountain": "k2",
+			"phase": "ascent",
+			"seed": 29,
+			"slept": true,
+			"time": 123
+		}
+	],
+	"seeds": "0..29 inclusive"
+}

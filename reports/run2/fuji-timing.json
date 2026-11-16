@@ -1,0 +1,603 @@
+{
+	"injuries": {
+		"log_major": 102,
+		"log_minor": 197
+	},
+	"observed_endings": {
+		"lost": 285,
+		"rescue": 356,
+		"retreated": 291,
+		"returned": 149
+	},
+	"policy": "standard public-action player; no real-time waits or human reading time measured",
+	"runs": [
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "real",
+			"seed": 0,
+			"summit_time": 20
+		},
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "real",
+			"seed": 1,
+			"summit_time": 20
+		},
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "real",
+			"seed": 2,
+			"summit_time": 20
+		},
+		{
+			"action_count": 10,
+			"game_hours": 29,
+			"mode": "real",
+			"seed": 3,
+			"summit_time": 20
+		},
+		{
+			"action_count": 10,
+			"game_hours": 29,
+			"mode": "real",
+			"seed": 4,
+			"summit_time": 20
+		},
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "real",
+			"seed": 5,
+			"summit_time": 20
+		},
+		{
+			"action_count": 18,
+			"game_hours": 36,
+			"mode": "real",
+			"seed": 6,
+			"summit_time": 26
+		},
+		{
+			"action_count": 11,
+			"game_hours": 30,
+			"mode": "real",
+			"seed": 7,
+			"summit_time": 21
+		},
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "real",
+			"seed": 8,
+			"summit_time": 20
+		},
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "real",
+			"seed": 9,
+			"summit_time": 20
+		},
+		{
+			"action_count": 16,
+			"game_hours": 27,
+			"mode": "real",
+			"seed": 10,
+			"summit_time": 20
+		},
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "real",
+			"seed": 11,
+			"summit_time": 20
+		},
+		{
+			"action_count": 12,
+			"game_hours": 32,
+			"mode": "real",
+			"seed": 12,
+			"summit_time": 22
+		},
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "real",
+			"seed": 13,
+			"summit_time": 20
+		},
+		{
+			"action_count": 11,
+			"game_hours": 30,
+			"mode": "real",
+			"seed": 14,
+			"summit_time": 21
+		},
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "real",
+			"seed": 15,
+			"summit_time": 20
+		},
+		{
+			"action_count": 15,
+			"game_hours": 33,
+			"mode": "real",
+			"seed": 17,
+			"summit_time": 21
+		},
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "real",
+			"seed": 18,
+			"summit_time": 20
+		},
+		{
+			"action_count": 10,
+			"game_hours": 29,
+			"mode": "real",
+			"seed": 19,
+			"summit_time": 21
+		},
+		{
+			"action_count": 10,
+			"game_hours": 30,
+			"mode": "real",
+			"seed": 20,
+			"summit_time": 21
+		},
+		{
+			"action_count": 10,
+			"game_hours": 29,
+			"mode": "real",
+			"seed": 21,
+			"summit_time": 21
+		},
+		{
+			"action_count": 10,
+			"game_hours": 29,
+			"mode": "real",
+			"seed": 23,
+			"summit_time": 20
+		},
+		{
+			"action_count": 15,
+			"game_hours": 32,
+			"mode": "real",
+			"seed": 24,
+			"summit_time": 23
+		},
+		{
+			"action_count": 11,
+			"game_hours": 29,
+			"mode": "real",
+			"seed": 25,
+			"summit_time": 20
+		},
+		{
+			"action_count": 14,
+			"game_hours": 33,
+			"mode": "real",
+			"seed": 26,
+			"summit_time": 20
+		},
+		{
+			"action_count": 10,
+			"game_hours": 29,
+			"mode": "real",
+			"seed": 27,
+			"summit_time": 20
+		},
+		{
+			"action_count": 15,
+			"game_hours": 32,
+			"mode": "real",
+			"seed": 28,
+			"summit_time": 32
+		},
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "real",
+			"seed": 29,
+			"summit_time": 20
+		},
+		{
+			"action_count": 9,
+			"game_hours": 20,
+			"mode": "light",
+			"seed": 0,
+			"summit_time": 20
+		},
+		{
+			"action_count": 9,
+			"game_hours": 20,
+			"mode": "light",
+			"seed": 1,
+			"summit_time": 20
+		},
+		{
+			"action_count": 9,
+			"game_hours": 20,
+			"mode": "light",
+			"seed": 2,
+			"summit_time": 20
+		},
+		{
+			"action_count": 9,
+			"game_hours": 21,
+			"mode": "light",
+			"seed": 3,
+			"summit_time": 20
+		},
+		{
+			"action_count": 11,
+			"game_hours": 23,
+			"mode": "light",
+			"seed": 4,
+			"summit_time": 20
+		},
+		{
+			"action_count": 10,
+			"game_hours": 21,
+			"mode": "light",
+			"seed": 5,
+			"summit_time": 20
+		},
+		{
+			"action_count": 17,
+			"game_hours": 35,
+			"mode": "light",
+			"seed": 6,
+			"summit_time": 26
+		},
+		{
+			"action_count": 11,
+			"game_hours": 30,
+			"mode": "light",
+			"seed": 7,
+			"summit_time": 21
+		},
+		{
+			"action_count": 9,
+			"game_hours": 20,
+			"mode": "light",
+			"seed": 8,
+			"summit_time": 20
+		},
+		{
+			"action_count": 9,
+			"game_hours": 20,
+			"mode": "light",
+			"seed": 9,
+			"summit_time": 20
+		},
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "light",
+			"seed": 10,
+			"summit_time": 20
+		},
+		{
+			"action_count": 9,
+			"game_hours": 20,
+			"mode": "light",
+			"seed": 11,
+			"summit_time": 20
+		},
+		{
+			"action_count": 11,
+			"game_hours": 31,
+			"mode": "light",
+			"seed": 12,
+			"summit_time": 22
+		},
+		{
+			"action_count": 9,
+			"game_hours": 20,
+			"mode": "light",
+			"seed": 13,
+			"summit_time": 20
+		},
+		{
+			"action_count": 11,
+			"game_hours": 30,
+			"mode": "light",
+			"seed": 14,
+			"summit_time": 21
+		},
+		{
+			"action_count": 9,
+			"game_hours": 20,
+			"mode": "light",
+			"seed": 15,
+			"summit_time": 20
+		},
+		{
+			"action_count": 14,
+			"game_hours": 32,
+			"mode": "light",
+			"seed": 17,
+			"summit_time": 21
+		},
+		{
+			"action_count": 9,
+			"game_hours": 20,
+			"mode": "light",
+			"seed": 18,
+			"summit_time": 20
+		},
+		{
+			"action_count": 10,
+			"game_hours": 29,
+			"mode": "light",
+			"seed": 19,
+			"summit_time": 21
+		},
+		{
+			"action_count": 10,
+			"game_hours": 30,
+			"mode": "light",
+			"seed": 20,
+			"summit_time": 21
+		},
+		{
+			"action_count": 10,
+			"game_hours": 29,
+			"mode": "light",
+			"seed": 21,
+			"summit_time": 21
+		},
+		{
+			"action_count": 10,
+			"game_hours": 29,
+			"mode": "light",
+			"seed": 23,
+			"summit_time": 20
+		},
+		{
+			"action_count": 14,
+			"game_hours": 31,
+			"mode": "light",
+			"seed": 24,
+			"summit_time": 23
+		},
+		{
+			"action_count": 12,
+			"game_hours": 23,
+			"mode": "light",
+			"seed": 25,
+			"summit_time": 20
+		},
+		{
+			"action_count": 12,
+			"game_hours": 31,
+			"mode": "light",
+			"seed": 26,
+			"summit_time": 20
+		},
+		{
+			"action_count": 11,
+			"game_hours": 23,
+			"mode": "light",
+			"seed": 27,
+			"summit_time": 20
+		},
+		{
+			"action_count": 17,
+			"game_hours": 34,
+			"mode": "light",
+			"seed": 28,
+			"summit_time": 23
+		},
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "light",
+			"seed": 29,
+			"summit_time": 20
+		},
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "off",
+			"seed": 0,
+			"summit_time": 20
+		},
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "off",
+			"seed": 1,
+			"summit_time": 20
+		},
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "off",
+			"seed": 2,
+			"summit_time": 20
+		},
+		{
+			"action_count": 10,
+			"game_hours": 29,
+			"mode": "off",
+			"seed": 3,
+			"summit_time": 20
+		},
+		{
+			"action_count": 10,
+			"game_hours": 29,
+			"mode": "off",
+			"seed": 4,
+			"summit_time": 20
+		},
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "off",
+			"seed": 5,
+			"summit_time": 20
+		},
+		{
+			"action_count": 18,
+			"game_hours": 36,
+			"mode": "off",
+			"seed": 6,
+			"summit_time": 26
+		},
+		{
+			"action_count": 11,
+			"game_hours": 30,
+			"mode": "off",
+			"seed": 7,
+			"summit_time": 21
+		},
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "off",
+			"seed": 8,
+			"summit_time": 20
+		},
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "off",
+			"seed": 9,
+			"summit_time": 20
+		},
+		{
+			"action_count": 12,
+			"game_hours": 30,
+			"mode": "off",
+			"seed": 10,
+			"summit_time": 20
+		},
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "off",
+			"seed": 11,
+			"summit_time": 20
+		},
+		{
+			"action_count": 12,
+			"game_hours": 32,
+			"mode": "off",
+			"seed": 12,
+			"summit_time": 22
+		},
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "off",
+			"seed": 13,
+			"summit_time": 20
+		},
+		{
+			"action_count": 11,
+			"game_hours": 30,
+			"mode": "off",
+			"seed": 14,
+			"summit_time": 21
+		},
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "off",
+			"seed": 15,
+			"summit_time": 20
+		},
+		{
+			"action_count": 15,
+			"game_hours": 33,
+			"mode": "off",
+			"seed": 17,
+			"summit_time": 21
+		},
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "off",
+			"seed": 18,
+			"summit_time": 20
+		},
+		{
+			"action_count": 10,
+			"game_hours": 29,
+			"mode": "off",
+			"seed": 19,
+			"summit_time": 21
+		},
+		{
+			"action_count": 10,
+			"game_hours": 30,
+			"mode": "off",
+			"seed": 20,
+			"summit_time": 21
+		},
+		{
+			"action_count": 10,
+			"game_hours": 29,
+			"mode": "off",
+			"seed": 21,
+			"summit_time": 21
+		},
+		{
+			"action_count": 10,
+			"game_hours": 29,
+			"mode": "off",
+			"seed": 23,
+			"summit_time": 20
+		},
+		{
+			"action_count": 15,
+			"game_hours": 32,
+			"mode": "off",
+			"seed": 24,
+			"summit_time": 23
+		},
+		{
+			"action_count": 11,
+			"game_hours": 29,
+			"mode": "off",
+			"seed": 25,
+			"summit_time": 20
+		},
+		{
+			"action_count": 14,
+			"game_hours": 33,
+			"mode": "off",
+			"seed": 26,
+			"summit_time": 20
+		},
+		{
+			"action_count": 10,
+			"game_hours": 29,
+			"mode": "off",
+			"seed": 27,
+			"summit_time": 20
+		},
+		{
+			"action_count": 15,
+			"game_hours": 32,
+			"mode": "off",
+			"seed": 28,
+			"summit_time": 32
+		},
+		{
+			"action_count": 10,
+			"game_hours": 28,
+			"mode": "off",
+			"seed": 29,
+			"summit_time": 20
+		}
+	]
+}

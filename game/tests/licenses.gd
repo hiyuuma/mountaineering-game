@@ -8,7 +8,7 @@ func _init() -> void:
 	var licenses := Engine.get_license_info()
 	for name_id in licenses:
 		text += str(name_id) + "\n\n" + str(licenses[name_id]) + "\n\n"
-	var file := FileAccess.open("res://../reports/run1/THIRD_PARTY_NOTICES.txt", FileAccess.WRITE)
+	var file := FileAccess.open("res://../reports/run3/THIRD_PARTY_NOTICES.txt", FileAccess.WRITE)
 	file.store_string(text)
 	file.close()
 	quit()

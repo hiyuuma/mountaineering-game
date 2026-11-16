@@ -75,10 +75,7 @@ func settings() -> Dictionary:
 	var mode := str(value.get("mode", "light"))
 	if not db.rules.modes.has(mode):
 		mode = "light"
-	var volume = value.get("volume", 0.7)
-	if not (volume is int or volume is float) or not is_finite(float(volume)):
-		volume = 0.7
-	return {"mode": mode, "volume": clampf(float(volume), 0.0, 1.0)}
+	return {"mode": mode}
 
 func record_return(expedition: RefCounted) -> bool:
 	if expedition.state.result != "returned":

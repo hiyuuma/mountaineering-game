@@ -1,15 +1,21 @@
 extends Control
 
+const BACKGROUNDS := {
+	"fuji": preload("res://assets/backgrounds/fuji.jpg"),
+	"hotaka": preload("res://assets/backgrounds/hotaka.jpg"),
+	"k2": preload("res://assets/backgrounds/k2.jpg")
+}
+const INK := Color("e5ecee")
+const MUTED := Color("aabac3")
+const ROUTE := Color("e1bb7a")
+
 var db: RefCounted
 var expedition: RefCounted
 var display_font: Font
 var animation_time := 0.0
 var title_mode := false
 var mountain_id := "fuji"
-
-const INK := Color("dfe7e9")
-const MUTED := Color("9aacb6")
-const ROUTE := Color("e1bb7a")
+var label_bounds: Array[Rect2] = []
 
 func _ready() -> void:
 	mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -19,78 +25,91 @@ func _process(delta: float) -> void:
 	animation_time += delta
 	queue_redraw()
 
+func background_id() -> String:
+	return mountain_id if expedition == null else str(expedition.mountain.id)
+
 func _label(at: Vector2, value: String, font_size: int = 14, color: Color = INK) -> void:
-	if display_font:
-		draw_string(display_font, at, value, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size, color)
+	draw_string_outline(display_font, at, value, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size, 5, Color("101e29"))
+	draw_string(display_font, at, value, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size, color)
+
+func _particles(weather_id: String) -> void:
+	if weather_id not in ["snow", "blizzard", "wind", "thunder"]:
+		return
+	var count := 85 if weather_id == "blizzard" else 35
+	for i in range(count):
+		var speed := 50.0 if weather_id in ["snow", "blizzard"] else 160.0
+		var x := fposmod(float(i * 137) - animation_time * speed, size.x)
+		var y := fposmod(float(i * 79) + animation_time * (26.0 if weather_id == "snow" else 40.0), size.y)
+		if weather_id in ["snow", "blizzard"]:
+			draw_circle(Vector2(x, y), 1.5, Color(0.85, 0.92, 0.96, 0.42))
+		elif weather_id == "thunder":
+			draw_line(Vector2(x, y), Vector2(x - 6, y + 19), Color(0.7, 0.83, 0.94, 0.35), 1.0, true)
+		else:
+			draw_line(Vector2(x, y), Vector2(x + 21, y - 3), Color(0.8, 0.88, 0.94, 0.25), 1.0, true)
 
 func _draw() -> void:
-	if db == null or display_font == null:
+	label_bounds.clear()
+	if db == null or display_font == null or size.x < 240 or size.y < 200:
 		return
 	var w := size.x
 	var h := size.y
-	if w < 240.0 or h < 200.0:
-		return
-	var weather_id := "clear" if expedition == null else str(expedition.weather())
-	var dark := weather_id in ["wind", "blizzard", "thunder"]
-	draw_rect(Rect2(Vector2.ZERO, size), Color("111e2b") if dark else Color("172a39"))
-	for stripe in range(12):
-		var alpha := 0.012 * float(12 - stripe)
-		draw_rect(Rect2(0, h * float(stripe) / 12.0, w, h / 12.0 + 1), Color(0.49, 0.61, 0.65, alpha))
-	var sun := Vector2(w * 0.76, h * 0.16)
-	if weather_id == "clear":
-		draw_circle(sun, 25, Color("d6bc8e"))
-	var far := PackedVector2Array([Vector2(-40, h * 0.72), Vector2(w * 0.12, h * 0.41), Vector2(w * 0.29, h * 0.60), Vector2(w * 0.55, h * 0.34), Vector2(w * 0.86, h * 0.56), Vector2(w + 30, h * 0.38), Vector2(w + 30, h), Vector2(-40, h)])
-	draw_colored_polygon(far, Color("344a57"))
-	var middle := PackedVector2Array([Vector2(-40, h * 0.83), Vector2(w * 0.05, h * 0.65), Vector2(w * 0.35, h * 0.45), Vector2(w * 0.57, h * 0.73), Vector2(w * 0.83, h * 0.52), Vector2(w + 30, h * 0.80), Vector2(w + 30, h), Vector2(-40, h)])
-	draw_colored_polygon(middle, Color("293e49"))
-	var margin := 55.0
-	var bottom := h - 105.0
-	var top := 116.0
 	var data: Dictionary = db.mountain(mountain_id) if expedition == null else expedition.mountain
+	var weather_id := "clear" if expedition == null else str(expedition.weather())
+	var texture: Texture2D = BACKGROUNDS[background_id()]
+	var source_size := texture.get_size()
+	var scale_factor := maxf(w / source_size.x, h / source_size.y)
+	var cropped := size / scale_factor
+	draw_texture_rect_region(texture, Rect2(Vector2.ZERO, size), Rect2((source_size - cropped) / 2.0, cropped))
+	draw_rect(Rect2(Vector2.ZERO, size), Color(0.03, 0.08, 0.12, 0.64 if weather_id in ["wind", "blizzard", "thunder"] else 0.5))
+	# Weather is behind every route marker and label, including in the snow.
+	_particles(weather_id)
+	var compact := h < 340
+	var top := 122.0 if not compact else 105.0
+	var bottom := h - (126.0 if not compact else 55.0)
 	var nodes: Array = data.nodes
 	var lowest := float(nodes[0].altitude) - 150.0
 	var highest := float(nodes[-1].altitude) + 120.0
 	var points: Array[Vector2] = []
 	for i in range(nodes.size()):
-		var x := margin + 40.0 + float(i) / float(nodes.size() - 1) * (w - margin - 160.0)
+		var x := 70.0 + float(i) / float(nodes.size() - 1) * (w - 115.0)
 		var y := bottom - (float(nodes[i].altitude) - lowest) / (highest - lowest) * (bottom - top)
 		points.append(Vector2(x, y))
-	var mountain_shape := PackedVector2Array([Vector2(-30, h)])
-	for point in points:
-		mountain_shape.append(point + Vector2(0, 16))
-	mountain_shape.append(Vector2(w + 80, bottom + 100))
-	mountain_shape.append(Vector2(w + 80, h))
-	draw_colored_polygon(mountain_shape, Color("172b34"))
-	var peak: Vector2 = points[-1] + Vector2(0, 16)
-	draw_colored_polygon(PackedVector2Array([peak, peak + Vector2(-83, 87), peak + Vector2(-49, 76), peak + Vector2(-14, 86), peak + Vector2(17, 62), peak + Vector2(77, 102)]), Color("b5c4c6"))
-	_label(Vector2(24, 33), db.text("route_profile"), 14, MUTED)
-	_label(Vector2(24, 69), data.name, 27)
-	if not title_mode:
-		_label(Vector2(24, h - 23), db.text("route_caption"), 13, MUTED)
-	var tick := ceili(lowest / 500.0) * 500
-	while tick <= int(highest):
-		var y := bottom - (float(tick) - lowest) / (highest - lowest) * (bottom - top)
-		draw_line(Vector2(50, y), Vector2(w - 20, y), Color(0.6, 0.7, 0.73, 0.12), 1)
-		_label(Vector2(7, y + 5), str(tick), 11, MUTED)
-		tick += 500
+	if not compact:
+		var tick := ceili(lowest / 500.0) * 500
+		while tick <= int(highest):
+			var y := bottom - (float(tick) - lowest) / (highest - lowest) * (bottom - top)
+			draw_line(Vector2(48, y), Vector2(w - 20, y), Color(0.65, 0.75, 0.8, 0.17), 1)
+			_label(Vector2(7, y + 5), str(tick), 10, MUTED)
+			tick += 500
 	for i in range(points.size() - 1):
-		draw_line(points[i], points[i + 1], ROUTE.darkened(0.35), 2, true)
+		draw_line(points[i], points[i + 1], Color("101e29"), 7, true)
+		draw_line(points[i], points[i + 1], ROUTE, 2, true)
 	var current_index := -1 if expedition == null else int(expedition.state.node)
 	for i in range(points.size()):
 		var point := points[i]
-		var fill := ROUTE if i <= current_index else Color("233b46")
-		draw_circle(point, 5, fill)
-		draw_arc(point, 6, 0, TAU, 24, ROUTE, 1.4, true)
-		var label_at := point + Vector2(-34, -19)
+		draw_circle(point, 6, Color("182e3a"))
+		draw_circle(point, 4, ROUTE if i <= current_index else INK)
+		if compact and i != 0 and i != points.size() - 1:
+			continue
+		var font_size := 12 if nodes.size() > 5 or compact else 14
+		var label_size := display_font.get_string_size(nodes[i].name, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size)
+		var label_width := maxf(label_size.x + 12, 70.0)
+		var x := clampf(point.x - label_width / 2, 52.0 if not compact else 8.0, w - label_width - 8)
+		var y := point.y + 18 if i % 2 == 0 else point.y - 48
 		if i == points.size() - 1:
-			label_at.x -= 14
-		_label(label_at, nodes[i].name, 14)
-		_label(point + Vector2(9, 5), str(int(nodes[i].altitude)) + "m", 11, MUTED)
+			y = point.y - 48
+		var rect := Rect2(x, y, label_width, 36)
+		for previous in label_bounds:
+			if rect.intersects(previous.grow(3)):
+				rect.position.y = previous.end.y + 6
+		label_bounds.append(rect)
+		draw_rect(rect, Color(0.035, 0.08, 0.12, 0.9))
+		_label(rect.position + Vector2(6, 15), nodes[i].name, font_size)
+		_label(rect.position + Vector2(6, 30), str(int(nodes[i].altitude)) + "m", 10, MUTED)
+		draw_line(point, Vector2(clampf(point.x, rect.position.x, rect.end.x), rect.end.y if rect.end.y < point.y else rect.position.y), Color(0.88, 0.73, 0.48, 0.55), 1, true)
 		if nodes[i].camp:
-			var camp := point + Vector2(-19, 20)
-			draw_polyline(PackedVector2Array([camp + Vector2(-6, 4), camp + Vector2(0, -6), camp + Vector2(6, 4), camp + Vector2(-6, 4)]), ROUTE, 1.5, true)
-		elif nodes[i].get("hut", false):
-			draw_rect(Rect2(point + Vector2(-21, 15), Vector2(8, 7)), MUTED, false, 1)
+			var camp := point + Vector2(-16, 0)
+			draw_polyline(PackedVector2Array([camp + Vector2(-5, 4), camp + Vector2(0, -5), camp + Vector2(5, 4), camp + Vector2(-5, 4)]), ROUTE, 1.5, true)
 	if expedition != null:
 		var position_here: Vector2 = points[int(expedition.state.node)]
 		if not expedition.state.edge.is_empty():
@@ -98,17 +117,12 @@ func _draw() -> void:
 			position_here = points[int(e.a)].lerp(points[int(e.b)], float(e.fraction))
 		draw_circle(position_here, 10, Color("f0ead9"))
 		draw_circle(position_here, 4, Color("38544f"))
-		_label(Vector2(24, h - 70), db.text("route_here") + "  " + expedition.location_name(), 16)
-		_label(Vector2(24, h - 47), db.text("current_location", [expedition.clock_text(), expedition.altitude()]), 13, MUTED)
+		if not compact:
+			_label(Vector2(24, h - 70), db.text("route_here"), 14)
+			_label(Vector2(24, h - 47), db.text("current_location", [expedition.clock_text(), expedition.altitude()]), 12, MUTED)
 		if expedition.state.summit_time >= 0:
-			_label(Vector2(w - 155, 35), db.text("route_summit"), 14, ROUTE)
-	if weather_id in ["snow", "blizzard", "wind", "thunder"]:
-		var count := 85 if weather_id == "blizzard" else 35
-		for i in range(count):
-			var speed := 50.0 if weather_id in ["snow", "blizzard"] else 160.0
-			var x := fposmod(float(i * 137) - animation_time * speed, w)
-			var y := fposmod(float(i * 79) + animation_time * (26.0 if weather_id == "snow" else 40.0), h)
-			if weather_id in ["snow", "blizzard"]:
-				draw_circle(Vector2(x, y), 1.5, Color(0.85, 0.92, 0.96, 0.4))
-			else:
-				draw_line(Vector2(x, y), Vector2(x + 21, y - 3), Color(0.8, 0.88, 0.94, 0.22), 1.0, true)
+			_label(Vector2(w - 128, 33), db.text("route_summit"), 13, ROUTE)
+	_label(Vector2(24, 33), db.text("route_profile"), 13, MUTED)
+	_label(Vector2(24, 69), data.name, 22 if compact else 27)
+	if not title_mode and not compact:
+		_label(Vector2(24, h - 23), db.text("route_caption"), 12, MUTED)

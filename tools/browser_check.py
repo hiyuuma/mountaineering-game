@@ -135,7 +135,7 @@ class Browser:
         deadline = time.monotonic() + seconds
         while time.monotonic() < deadline:
             self.settle(0.2)
-            if self.evaluate("document.readyState === 'complete' && !document.getElementById('status')"):
+            if self.evaluate("document.readyState === 'complete' && (!document.getElementById('status') || getComputedStyle(document.getElementById('status')).display === 'none')"):
                 self.settle(0.5)
                 return
             if self.evaluate("document.getElementById('status-notice')?.innerText || ''"):
@@ -164,6 +164,7 @@ def main():
             browser.call(method)
         browser.call("Emulation.setDeviceMetricsOverride", {"width": 1280, "height": 720, "deviceScaleFactor": 1, "mobile": False})
         browser.call("Fetch.enable", {"patterns": [{"urlPattern": "*", "requestStage": "Request"}]})
+        browser.call("Storage.clearDataForOrigin", {"origin": ORIGIN, "storageTypes": "all"})
         browser.call("Page.navigate", {"url": ORIGIN + "/index.html"})
         browser.wait_game()
         report["startup"] = True
@@ -180,7 +181,7 @@ def main():
         click_button("02-mountains", "mountain_fuji")
         browser.screenshot("web-03-preparation.png")
         click_button("03-preparation", "depart")
-        browser.settle(4)
+        browser.settle(12)
         browser.screenshot("web-04-expedition.png")
         report["indexeddb_databases_before_reload"] = browser.evaluate("indexedDB.databases()", True)
         # Query the browser's actual IndexedDB contents via the browser protocol.
@@ -197,7 +198,7 @@ def main():
         browser.call("Page.reload", {"ignoreCache": True})
         browser.wait_game()
         browser.screenshot("web-05-reloaded-title.png")
-        click_button("01-title", "continue")
+        click_button("01-title-with-save", "continue")
         browser.settle(1)
         browser.screenshot("web-06-continued.png")
         report["reload_and_continue_clicked"] = True

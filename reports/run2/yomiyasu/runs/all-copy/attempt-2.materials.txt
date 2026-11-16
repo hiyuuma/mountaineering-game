@@ -1,0 +1,47 @@
+■ 意味が変わる恐れ（20件。原文と資料に照らして確かめる）
+- 資料にない名前（後536行目）: game/data/strings.ja.json.subtitle
+  後: game/data/strings.ja.json.subtitle
+- 資料にない名前（後539行目）: game/data/strings.ja.json.risk_avalanche
+  後: game/data/strings.ja.json.risk_avalanche
+- 資料にない名前（後542行目）: game/data/strings.ja.json.event_sudden_weather
+  後: game/data/strings.ja.json.event_sudden_weather
+- 資料にない名前（後545行目）: game/data/strings.ja.json.event_rockfall
+  後: game/data/strings.ja.json.event_rockfall
+- 資料にない名前（後548行目）: game/data/strings.ja.json.event_crevasse_rope
+  後: game/data/strings.ja.json.event_crevasse_rope
+- 資料にない名前（後551行目）: game/data/strings.ja.json.event_crevasse
+  後: game/data/strings.ja.json.event_crevasse
+- 資料にない名前（後554行目）: game/data/strings.ja.json.event_avalanche
+  後: game/data/strings.ja.json.event_avalanche
+- 資料にない名前（後557行目）: game/data/strings.ja.json.event_headache
+  後: game/data/strings.ja.json.event_headache
+- 資料にない名前（後560行目）: game/data/strings.ja.json.event_frostbite
+  後: game/data/strings.ja.json.event_frostbite
+- 資料にない名前（後563行目）: game/data/strings.ja.json.event_spoilage
+  後: game/data/strings.ja.json.event_spoilage
+- 資料にない名前（後566行目）: game/data/strings.ja.json.event_tent_damage
+  後: game/data/strings.ja.json.event_tent_damage
+- 資料にない名前（後569行目）: game/data/strings.ja.json.event_knee
+  後: game/data/strings.ja.json.event_knee
+- 資料にない名前（後572行目）: game/data/strings.ja.json.condition_knee
+  後: game/data/strings.ja.json.condition_knee
+- 資料にない名前（後575行目）: game/data/strings.ja.json.condition_tent
+  後: game/data/strings.ja.json.condition_tent
+- 資料にない名前（後578行目）: game/data/strings.ja.json.event_recent
+  後: game/data/strings.ja.json.event_recent
+- 資料にない名前（後734行目）: game/data/mountains/hotaka.json.name
+  後: game/data/mountains/hotaka.json.name
+- 資料にない名前（後737行目）: game/data/mountains/hotaka.json.nodes
+  後: game/data/mountains/hotaka.json.nodes[0].name
+- 資料にない名前（後752行目）: game/data/mountains/hotaka.json.segments
+  後: game/data/mountains/hotaka.json.segments[0].hazard
+- 資料にない名前（後764行目）: game/data/mountains/k2.json.nodes
+  後: game/data/mountains/k2.json.nodes[0].name
+- 資料にない名前（後785行目）: game/data/mountains/k2.json.segments
+  後: game/data/mountains/k2.json.segments[0].hazard
+
+■ 資料との照合（資料2件）
+- 資料に基づく補足の候補: 30、K2、雪崩、前兆、急変、クレバス、転落、半分戻、頭痛、凍傷、損傷、地面、半減、上高地、横尾、涸沢、穂高岳山荘、奥穂高岳山頂、増水、雪渓、鎖場、ベースキャンプ、前進、急斜面、ボトルネック
+- 資料に基づく補足の候補（該当行）: 30（資料1の121行目「- 高山病の段階: 0から29は無症状、30から59は軽症（移動時の体力消費が2」、資料1の141行目「- 体力は満腹が0のターンでは追加で3減る。体温が30未満のターンでは追加で2減」、資料1の149行目「| 体温が30未満 | 移動の所要時間が2倍になる。体温が0になると行動不能とな」）、K2（資料1の35行目「プレイ時間の目安は富士山で約30分、穂高岳で約40分、K2で約60分とする。制限」、資料1の49行目「- 富士山、穂高岳、K2の3つの山を一覧で表示する。各山には山頂標高、難易度（入」、資料1の305行目「### 8.3 K2（上級）」）
+- 資料にあった確度の語が最終稿にない: 未定（5の文）、確定、暫定
+- 照らしたのは数値、名前、語、確度の語だけです。主張、条件、担当が資料どおりかは判定していません。資料と読み比べてください。

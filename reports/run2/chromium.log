@@ -1,0 +1,28 @@
+[3:3:1116/191450.504497:FATAL:content/browser/sandbox_host_linux.cc:41] Check failed: . shutdown: Operation not permitted (1)
+Received signal 6
+#0 0x62fc37f18123 (/home/hatch/.cache/ms-playwright/chromium-1254/chrome-linux64/chrome+0x6932122)
+#1 0x62fc3dd177d4 (/home/hatch/.cache/ms-playwright/chromium-1254/chrome-linux64/chrome+0xc7317d3)
+#2 0x7b21c4538330 (/usr/lib/x86_64-linux-gnu/libc.so.6+0x4532f)
+#3 0x7b21c453827e (/usr/lib/x86_64-linux-gnu/libc.so.6+0x4527d)
+#4 0x7b21c451b8ff (/usr/lib/x86_64-linux-gnu/libc.so.6+0x288fe)
+#5 0x62fc3dd0e2b5 (/home/hatch/.cache/ms-playwright/chromium-1254/chrome-linux64/chrome+0xc7282b4)
+#6 0x62fc3dcce06d (/home/hatch/.cache/ms-playwright/chromium-1254/chrome-linux64/chrome+0xc6e806c)
+#7 0x62fc3dccdffe (/home/hatch/.cache/ms-playwright/chromium-1254/chrome-linux64/chrome+0xc6e7ffd)
+#8 0x62fc37534945 (/home/hatch/.cache/ms-playwright/chromium-1254/chrome-linux64/chrome+0x5f4e944)
+#9 0x62fc34ead0c9 (/home/hatch/.cache/ms-playwright/chromium-1254/chrome-linux64/chrome+0x38c70c8)
+#10 0x62fc3dcce1e0 (/home/hatch/.cache/ms-playwright/chromium-1254/chrome-linux64/chrome+0xc6e81df)
+#11 0x62fc357d0289 (/home/hatch/.cache/ms-playwright/chromium-1254/chrome-linux64/chrome+0x41ea288)
+#12 0x62fc364dc3fc (/home/hatch/.cache/ms-playwright/chromium-1254/chrome-linux64/chrome+0x4ef63fb)
+#13 0x62fc3dcb9e03 (/home/hatch/.cache/ms-playwright/chromium-1254/chrome-linux64/chrome+0xc6d3e02)
+#14 0x62fc36f3174c (/home/hatch/.cache/ms-playwright/chromium-1254/chrome-linux64/chrome+0x594b74b)
+#15 0x62fc36f32022 (/home/hatch/.cache/ms-playwright/chromium-1254/chrome-linux64/chrome+0x594c021)
+#16 0x7b21c451d1ca (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9)
+#17 0x7b21c451d28b (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a28a)
+#18 0x62fc38f8e78a (/home/hatch/.cache/ms-playwright/chromium-1254/chrome-linux64/chrome+0x79a8789)
+  r8: 0000105c000802bd  r9: 0000000000000001 r10: 0000000000000008 r11: 0000000000000246
+ r12: 0000000000000006 r13: 000062fc00000000 r14: 0000000000000016 r15: 0000105c000888c0
+  di: 0000000000000003  si: 0000000000000003  bp: 00007ffe55fb6870  bx: 0000000000000003
+  dx: 0000000000000006  ax: 0000000000000000  cx: 00007b21c4591c0c  sp: 00007ffe55fb6830
+  ip: 00007b21c4591c0c efl: 0000000000000246 cgf: 002b000000000033 erf: 0000000000000000
+ trp: 0000000000000000 msk: 0000000000000000 cr2: 0000000000000000
+[end of stack trace]

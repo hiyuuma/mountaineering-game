@@ -1,0 +1,231 @@
+差分の検査を実行しました。
+状態: 変更あり（7か所）。見直し候補 45件、うち意味が変わる恐れ 24件
+全文差分は変わった箇所を示すだけで、意味が同じだという証明ではありません。この検査では、意味の保持と読者にとっての分かりやすさは判定していません。
+
+■ 意味が変わる恐れ（24件。原文と資料に照らして確かめる）
+- 元にない数値（後561行目）: 30
+  後: 体温30未満では移動の時間が2倍になります。
+- 引用の書き方が変わった（後737行目）: なし → [0]
+  後: game/data/mountains/hotaka.json.nodes[0].name
+- 引用の書き方が変わった（後740行目）: なし → [1]
+  後: game/data/mountains/hotaka.json.nodes[1].name
+- 引用の書き方が変わった（後743行目）: なし → [2]
+  後: game/data/mountains/hotaka.json.nodes[2].name
+- 引用の書き方が変わった（後746行目）: なし → [3]
+  後: game/data/mountains/hotaka.json.nodes[3].name
+- 引用の書き方が変わった（後749行目）: なし → [4]
+  後: game/data/mountains/hotaka.json.nodes[4].name
+- 引用の書き方が変わった（後752行目）: なし → [0]
+  後: game/data/mountains/hotaka.json.segments[0].hazard
+- 引用の書き方が変わった（後755行目）: なし → [1]
+  後: game/data/mountains/hotaka.json.segments[1].hazard
+- 引用の書き方が変わった（後758行目）: なし → [2]
+  後: game/data/mountains/hotaka.json.segments[2].hazard
+- 引用の書き方が変わった（後761行目）: なし → [3]
+  後: game/data/mountains/hotaka.json.segments[3].hazard
+- 引用の書き方が変わった（後764行目）: なし → [0]
+  後: game/data/mountains/k2.json.nodes[0].name
+- 引用の書き方が変わった（後767行目）: なし → [1]
+  後: game/data/mountains/k2.json.nodes[1].name
+- 引用の書き方が変わった（後770行目）: なし → [2]
+  後: game/data/mountains/k2.json.nodes[2].name
+- 引用の書き方が変わった（後773行目）: なし → [3]
+  後: game/data/mountains/k2.json.nodes[3].name
+- 引用の書き方が変わった（後776行目）: なし → [4]
+  後: game/data/mountains/k2.json.nodes[4].name
+- 引用の書き方が変わった（後779行目）: なし → [5]
+  後: game/data/mountains/k2.json.nodes[5].name
+- 引用の書き方が変わった（後782行目）: なし → [6]
+  後: game/data/mountains/k2.json.nodes[6].name
+- 引用の書き方が変わった（後785行目）: なし → [0]
+  後: game/data/mountains/k2.json.segments[0].hazard
+- 引用の書き方が変わった（後788行目）: なし → [1]
+  後: game/data/mountains/k2.json.segments[1].hazard
+- 引用の書き方が変わった（後791行目）: なし → [2]
+  後: game/data/mountains/k2.json.segments[2].hazard
+- 引用の書き方が変わった（後794行目）: なし → [3]
+  後: game/data/mountains/k2.json.segments[3].hazard
+- 引用の書き方が変わった（後797行目）: なし → [4]
+  後: game/data/mountains/k2.json.segments[4].hazard
+- 引用の書き方が変わった（後800行目）: なし → [5]
+  後: game/data/mountains/k2.json.segments[5].hazard
+- 原文にない「〜します」（後597行目）: 「半減します。」。--fail-on には数えません。説明や手順の文なら残し、書き手の約束として足したのなら外してください。
+  後: テントなしの宿泊時は体温の低下を半減します。
+
+■ 規則の見直し候補（21件）
+■ 言い回しの種類の増減（意味が変わりやすいところ）
+- 依頼: 6 → 7（元: てください、てください、てください、てください、てください、てください／後: てください、てください、てください、てください、てください、てください、てください）
+■ 元の文にない語: K2、game/data/mountains/hotaka.json.name、game/data/mountains/hotaka.json.nodes、game/data/mountains/hotaka.json.segments、game/data/mountains/k2.json.nodes、game/data/mountains/k2.json.segments、game/data/strings.ja.json.condition_knee、game/data/strings.ja.json.condition_tent、game/data/strings.ja.json.event_avalanche、game/data/strings.ja.json.event_crevasse、game/data/strings.ja.json.event_crevasse_rope、game/data/strings.ja.json.event_frostbite、game/data/strings.ja.json.event_headache、game/data/strings.ja.json.event_knee、game/data/strings.ja.json.event_recent、game/data/strings.ja.json.event_rockfall、game/data/strings.ja.json.event_spoilage、game/data/strings.ja.json.event_sudden_weather、game/data/strings.ja.json.event_tent_damage、game/data/strings.ja.json.risk_avalanche、game/data/strings.ja.json.subtitle、クレバス、ベースキャンプ、ボトルネック、上高地、凍傷、出来事、前兆、前進、半分戻、半減、地面、増水、奥穂高岳山頂、急変、急斜面、損傷、検討、横尾、涸沢、穂高岳山荘、転落、鎖場、雪崩、雪渓、頭痛
+■ 消えた語: game/data/strings.ja.json.audio_pending、game/data/strings.ja.json.coming_soon、game/data/strings.ja.json.prototype、game/data/strings.ja.json.settings_volume、プロトタイプ、効果音、未収録、本実装、準備中、登頂帰還記録、追加、音楽、音量
+■ 文の数が変わった（501 → 579）
+■ つながりを確かめる場所（書き直した文。何と何をつないでいるか言えるか）
+- 文頭の指示語: この山を登る
+- 文頭の指示語: この装備で出発しますか。
+- 予告だけの文: セーブがあります。
+- 文頭の指示語: このまま遊べますが、続きは保存されません。
+- 文頭の指示語: このセーブの形式には対応していません。
+- 文頭の指示語: このブラウザでは保存領域を使えません。
+- 主題の「も」: 登頂後も、来たルートを下ります。
+- 予告だけの文: 上方向へ進めなくなる場合があります。
+- 予告だけの文: 天候は6時間ごとに変わる場合があります。
+- 文頭の指示語: この場所ではテントを張れません。
+- 文頭の指示語: この場所から救助を要請するには無線機が必要です。
+- 文頭の指示語: この登山の登頂記録は残りません。
+- 予告だけの文: 雪崩の前兆があります。
+- 文頭の指示語: この区間は24時間、リスクが「高」以上になります。
+■ 文末の種類が変わった文（立場に合う向きか見る）
+- 動作（〜します） → 説明（〜ています）: 高山病が進んでいます。
+- 説明（〜ます） → 動作（〜します）: 宿泊すると治ります。
+■ 文末の立場（説明の文書として見た）
+- 事実・結果・考えの文書に、読み手への勧めや頼みがある（最後の1文を除く）。立場が合っているか見る
+  ・登頂したあとは、登山口まで下山してください。
+  ・品目を選び、食料や水の量を調整してください。
+  ・装備を減らしてください。
+  ・次の区間のリスクを確認してください。
+  ・下山用の体力と食料を確かめてください。
+  ・帰還までの体力と食料を確認してください。
+  ・下山や酸素の使用を検討してください。
+
+■ 全文差分（変更 7か所。省略していません）
+@ 元1-6行目を削除（本文・空行、移した行。後537行目へ）
+  元: game/data/strings.ja.json.title
+  元: 登山シミュレーション
+  元: 〔空行〕
+  元: game/data/strings.ja.json.prototype
+  元: 富士山 / プロトタイプ
+  元: 〔空行〕
+@ 元43-45行目を削除（本文・空行）
+  元: game/data/strings.ja.json.coming_soon
+  元: 準備中（本実装で追加）
+  元: 〔空行〕
+@ 元96-101行目を削除（本文・空行）
+  元: game/data/strings.ja.json.settings_volume
+  元: 音量
+  元: 〔空行〕
+  元: game/data/strings.ja.json.audio_pending
+  元: 音楽と効果音は未収録です。
+  元: 〔空行〕
+@ 元546行目 → 後531行目（本文）
+  元: 富士山の登頂帰還記録あり
+  後: 登頂して帰還した山: %s
+@ 後536-580行目を追加（本文・空行、移した行。元2行目から）
+  後: game/data/strings.ja.json.subtitle
+  後: 登山シミュレーション
+  後: 〔空行〕
+  後: game/data/strings.ja.json.risk_avalanche
+  後: 雪崩の前兆
+  後: 〔空行〕
+  後: game/data/strings.ja.json.event_sudden_weather
+  後: 天候が急変しました。予報は%sでしたが、実際は%sです。
+  後: 〔空行〕
+  後: game/data/strings.ja.json.event_rockfall
+  後: 落石に遭いました。体力が8減り、この時間は進めませんでした。
+  後: 〔空行〕
+  後: game/data/strings.ja.json.event_crevasse_rope
+  後: クレバスで足を止めました。ロープに支えられ、体力は減りませんでした。
+  後: 〔空行〕
+  後: game/data/strings.ja.json.event_crevasse
+  後: クレバスへの転落を避けました。体力が15減り、区間の進捗が半分戻りました。
+  後: 〔空行〕
+  後: game/data/strings.ja.json.event_avalanche
+  後: 雪崩の前兆があります。この区間は24時間、リスクが「高」以上になります。
+  後: 〔空行〕
+  後: game/data/strings.ja.json.event_headache
+  後: 頭痛が出ました。高山病が進んでいます。下山や酸素の使用を検討してください。
+  後: 〔空行〕
+  後: game/data/strings.ja.json.event_frostbite
+  後: 凍傷の前兆が出ました。体温30未満では移動の時間が2倍になります。
+  後: 〔空行〕
+  後: game/data/strings.ja.json.event_spoilage
+  後: 食料が傷み、1食を失いました。
+  後: 〔空行〕
+  後: game/data/strings.ja.json.event_tent_damage
+  後: 強風でテントが傷みました。以後の宿泊では体力の回復が半分になります。
+  後: 〔空行〕
+  後: game/data/strings.ja.json.event_knee
+  後: 膝に痛みが出ました。以後の下り移動は1時間ごとの体力消費が3増えます。宿泊すると治ります。
+  後: 〔空行〕
+  後: game/data/strings.ja.json.condition_knee
+  後: 膝の痛みあり
+  後: 〔空行〕
+  後: game/data/strings.ja.json.condition_tent
+  後: テントの損傷あり
+  後: 〔空行〕
+  後: game/data/strings.ja.json.event_recent
+  後: 直近の出来事
+  後: 〔空行〕
+@ 元567行目 → 後597行目（本文）
+  元: 宿泊時の体温低下を防ぎます。
+  後: 休憩・宿泊時の地面からの体温低下を防ぎます。テントなしの宿泊時は体温の低下を半減します。
+@ 後733-801行目を追加（空行・本文）
+  後: 〔空行〕
+  後: game/data/mountains/hotaka.json.name
+  後: 穂高岳
+  後: 〔空行〕
+  後: game/data/mountains/hotaka.json.nodes[0].name
+  後: 上高地
+  後: 〔空行〕
+  後: game/data/mountains/hotaka.json.nodes[1].name
+  後: 横尾
+  後: 〔空行〕
+  後: game/data/mountains/hotaka.json.nodes[2].name
+  後: 涸沢
+  後: 〔空行〕
+  後: game/data/mountains/hotaka.json.nodes[3].name
+  後: 穂高岳山荘
+  後: 〔空行〕
+  後: game/data/mountains/hotaka.json.nodes[4].name
+  後: 奥穂高岳山頂
+  後: 〔空行〕
+  後: game/data/mountains/hotaka.json.segments[0].hazard
+  後: なし
+  後: 〔空行〕
+  後: game/data/mountains/hotaka.json.segments[1].hazard
+  後: 増水
+  後: 〔空行〕
+  後: game/data/mountains/hotaka.json.segments[2].hazard
+  後: 落石と雪渓
+  後: 〔空行〕
+  後: game/data/mountains/hotaka.json.segments[3].hazard
+  後: はしごと鎖場、滑落
+  後: 〔空行〕
+  後: game/data/mountains/k2.json.nodes[0].name
+  後: ベースキャンプ
+  後: 〔空行〕
+  後: game/data/mountains/k2.json.nodes[1].name
+  後: 前進ベースキャンプ
+  後: 〔空行〕
+  後: game/data/mountains/k2.json.nodes[2].name
+  後: キャンプ1
+  後: 〔空行〕
+  後: game/data/mountains/k2.json.nodes[3].name
+  後: キャンプ2
+  後: 〔空行〕
+  後: game/data/mountains/k2.json.nodes[4].name
+  後: キャンプ3
+  後: 〔空行〕
+  後: game/data/mountains/k2.json.nodes[5].name
+  後: キャンプ4
+  後: 〔空行〕
+  後: game/data/mountains/k2.json.nodes[6].name
+  後: K2山頂
+  後: 〔空行〕
+  後: game/data/mountains/k2.json.segments[0].hazard
+  後: クレバス
+  後: 〔空行〕
+  後: game/data/mountains/k2.json.segments[1].hazard
+  後: クレバスと落石
+  後: 〔空行〕
+  後: game/data/mountains/k2.json.segments[2].hazard
+  後: 強風
+  後: 〔空行〕
+  後: game/data/mountains/k2.json.segments[3].hazard
+  後: 急斜面と強風
+  後: 〔空行〕
+  後: game/data/mountains/k2.json.segments[4].hazard
+  後: 低酸素と吹雪
+  後: 〔空行〕
+  後: game/data/mountains/k2.json.segments[5].hazard
+  後: ボトルネック、低酸素、吹雪
+
+状態: 変更あり（7か所）。見直し候補 45件、うち意味が変わる恐れ 24件

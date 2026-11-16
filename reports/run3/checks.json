@@ -1,0 +1,7516 @@
+{
+	"autoplay_count": 1080,
+	"checks": [
+		{
+			"detail": "",
+			"name": "data_load",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "fuji_route_matches_spec",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "all_mountains_available",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "default_loadout_weight",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "data_bundle_replaces_rules_without_code_changes",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "incomplete_data_bundle_rejected_atomically",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "initial_status",
+			"passed": true
+		},
+		{
+			"detail": {
+				"acclimatization": 0.0,
+				"avalanche_until": {},
+				"cause": "",
+				"critical_turns": 0,
+				"danger_entries": 0,
+				"descent_hours": 0,
+				"edge": {},
+				"event_counts": {},
+				"event_history": [],
+				"forecast": {
+					"accuracy": 80,
+					"issued_at": 4,
+					"slots": [
+						{
+							"end": 10,
+							"start": 4,
+							"weather": "clear"
+						},
+						{
+							"end": 16,
+							"start": 10,
+							"weather": "clear"
+						}
+					]
+				},
+				"forecast_misses": [],
+				"high_sleeps": 0,
+				"inventory": {
+					"crampons": 0.0,
+					"first_aid": 1.0,
+					"food": 6.0,
+					"headlamp": 1.0,
+					"ice_axe": 0.0,
+					"jacket": 1.0,
+					"mat": 1.0,
+					"oxygen": 0.0,
+					"radio": 1.0,
+					"rainwear": 1.0,
+					"rope": 0.0,
+					"sleeping_bag": 1.0,
+					"snack": 2.0,
+					"stove": 1.0,
+					"tent": 1.0,
+					"water": 1.95833333333333
+				},
+				"knee_pain": false,
+				"logs": [
+					{
+						"key": "log_depart",
+						"text": "富士山へ出発しました。モードはリアルです。",
+						"time": 4
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 5
+					}
+				],
+				"major_injury": false,
+				"maximum_altitude": 2305.0,
+				"minor_injury": false,
+				"mode": "real",
+				"mountain_id": "fuji",
+				"node": 0,
+				"oxygen_left": 0.0,
+				"oxygen_on": false,
+				"pending_action": {},
+				"phase": "ascent",
+				"result": "",
+				"retreat_weather": "",
+				"rng_seed": "42",
+				"rng_state": "-9017833064171716627",
+				"satiety": 78.0,
+				"scenery_day": -1,
+				"severe_hours": 0,
+				"sickness": 0.0,
+				"spo2": 96.0,
+				"stamina": 58.0,
+				"summit_time": -1,
+				"temperature": 100.0,
+				"tent_damaged": false,
+				"time": 5,
+				"timeline": [
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear"
+				],
+				"version": 1.0,
+				"was_danger": false,
+				"water_hours": 47.0
+			},
+			"name": "mode_real_hourly_delta",
+			"passed": true
+		},
+		{
+			"detail": {
+				"acclimatization": 0.0,
+				"avalanche_until": {},
+				"cause": "",
+				"critical_turns": 0,
+				"danger_entries": 0,
+				"descent_hours": 0,
+				"edge": {},
+				"event_counts": {},
+				"event_history": [],
+				"forecast": {
+					"accuracy": 80,
+					"issued_at": 4,
+					"slots": [
+						{
+							"end": 10,
+							"start": 4,
+							"weather": "clear"
+						},
+						{
+							"end": 16,
+							"start": 10,
+							"weather": "clear"
+						}
+					]
+				},
+				"forecast_misses": [],
+				"high_sleeps": 0,
+				"inventory": {
+					"crampons": 0.0,
+					"first_aid": 1.0,
+					"food": 6.0,
+					"headlamp": 1.0,
+					"ice_axe": 0.0,
+					"jacket": 1.0,
+					"mat": 1.0,
+					"oxygen": 0.0,
+					"radio": 1.0,
+					"rainwear": 1.0,
+					"rope": 0.0,
+					"sleeping_bag": 1.0,
+					"snack": 2.0,
+					"stove": 1.0,
+					"tent": 1.0,
+					"water": 1.95833333333333
+				},
+				"knee_pain": false,
+				"logs": [
+					{
+						"key": "log_depart",
+						"text": "富士山へ出発しました。モードはライトです。",
+						"time": 4
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 5
+					}
+				],
+				"major_injury": false,
+				"maximum_altitude": 2305.0,
+				"minor_injury": false,
+				"mode": "light",
+				"mountain_id": "fuji",
+				"node": 0,
+				"oxygen_left": 0.0,
+				"oxygen_on": false,
+				"pending_action": {},
+				"phase": "ascent",
+				"result": "",
+				"retreat_weather": "",
+				"rng_seed": "42",
+				"rng_state": "-9017833064171716627",
+				"satiety": 79.0,
+				"scenery_day": -1,
+				"severe_hours": 0,
+				"sickness": 0.0,
+				"spo2": 96.0,
+				"stamina": 59.6,
+				"summit_time": -1,
+				"temperature": 100.0,
+				"tent_damaged": false,
+				"time": 5,
+				"timeline": [
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear"
+				],
+				"version": 1.0,
+				"was_danger": false,
+				"water_hours": 47.0
+			},
+			"name": "mode_light_hourly_delta",
+			"passed": true
+		},
+		{
+			"detail": {
+				"acclimatization": 0.0,
+				"avalanche_until": {},
+				"cause": "",
+				"critical_turns": 0,
+				"danger_entries": 0,
+				"descent_hours": 0,
+				"edge": {},
+				"event_counts": {},
+				"event_history": [],
+				"forecast": {
+					"accuracy": 80,
+					"issued_at": 4,
+					"slots": [
+						{
+							"end": 10,
+							"start": 4,
+							"weather": "clear"
+						},
+						{
+							"end": 16,
+							"start": 10,
+							"weather": "clear"
+						}
+					]
+				},
+				"forecast_misses": [],
+				"high_sleeps": 0,
+				"inventory": {
+					"crampons": 0.0,
+					"first_aid": 1.0,
+					"food": 6.0,
+					"headlamp": 1.0,
+					"ice_axe": 0.0,
+					"jacket": 1.0,
+					"mat": 1.0,
+					"oxygen": 0.0,
+					"radio": 1.0,
+					"rainwear": 1.0,
+					"rope": 0.0,
+					"sleeping_bag": 1.0,
+					"snack": 2.0,
+					"stove": 1.0,
+					"tent": 1.0,
+					"water": 1.95833333333333
+				},
+				"knee_pain": false,
+				"logs": [
+					{
+						"key": "log_depart",
+						"text": "富士山へ出発しました。モードはゲージオフです。",
+						"time": 4
+					},
+					{
+						"key": "log_hour_rest",
+						"text": "1時間休憩しました。",
+						"time": 5
+					}
+				],
+				"major_injury": false,
+				"maximum_altitude": 2305.0,
+				"minor_injury": false,
+				"mode": "off",
+				"mountain_id": "fuji",
+				"node": 0,
+				"oxygen_left": 0.0,
+				"oxygen_on": false,
+				"pending_action": {},
+				"phase": "ascent",
+				"result": "",
+				"retreat_weather": "",
+				"rng_seed": "42",
+				"rng_state": "-9017833064171716627",
+				"satiety": 80.0,
+				"scenery_day": -1,
+				"severe_hours": 0,
+				"sickness": 0.0,
+				"spo2": 96.0,
+				"stamina": 58.0,
+				"summit_time": -1,
+				"temperature": 100.0,
+				"tent_damaged": false,
+				"time": 5,
+				"timeline": [
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear"
+				],
+				"version": 1.0,
+				"was_danger": false,
+				"water_hours": 47.0
+			},
+			"name": "mode_off_hourly_delta",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "sleep_exactly_eight_hours_and_one_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"acclimatization": 15.0,
+				"avalanche_until": {},
+				"cause": "",
+				"critical_turns": 0,
+				"danger_entries": 1,
+				"descent_hours": 0,
+				"edge": {},
+				"event_counts": {
+					"headache": 1
+				},
+				"event_history": [
+					{
+						"id": "headache",
+						"text": "頭痛が出ました。高山病が進んでいます。下山や酸素の使用を検討してください。",
+						"time": 5
+					}
+				],
+				"forecast": {
+					"accuracy": 80,
+					"issued_at": 4,
+					"slots": [
+						{
+							"end": 10,
+							"start": 4,
+							"weather": "clear"
+						},
+						{
+							"end": 16,
+							"start": 10,
+							"weather": "clear"
+						}
+					]
+				},
+				"forecast_misses": [],
+				"high_sleeps": 1,
+				"inventory": {
+					"crampons": 0.0,
+					"first_aid": 1.0,
+					"food": 5.0,
+					"headlamp": 1.0,
+					"ice_axe": 0.0,
+					"jacket": 1.0,
+					"mat": 1.0,
+					"oxygen": 0.0,
+					"radio": 1.0,
+					"rainwear": 1.0,
+					"rope": 0.0,
+					"sleeping_bag": 1.0,
+					"snack": 2.0,
+					"stove": 1.0,
+					"tent": 1.0,
+					"water": 1.66666666666667
+				},
+				"knee_pain": false,
+				"logs": [
+					{
+						"key": "log_depart",
+						"text": "富士山へ出発しました。モードはリアルです。",
+						"time": 4
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 5
+					},
+					{
+						"key": "event_headache",
+						"text": "頭痛が出ました。高山病が進んでいます。下山や酸素の使用を検討してください。",
+						"time": 5
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 6
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 7
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 8
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 9
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 10
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 11
+					},
+					{
+						"key": "log_hour_sleep",
+						"text": "宿泊して1時間過ごしました。",
+						"time": 12
+					},
+					{
+						"key": "log_sleep_complete",
+						"text": "8時間の宿泊を終えました。体力が回復し、軽傷が治りました。",
+						"time": 12
+					}
+				],
+				"major_injury": false,
+				"maximum_altitude": 3100.0,
+				"minor_injury": false,
+				"mode": "real",
+				"mountain_id": "fuji",
+				"node": 2,
+				"oxygen_left": 0.0,
+				"oxygen_on": false,
+				"pending_action": {},
+				"phase": "ascent",
+				"result": "",
+				"retreat_weather": "",
+				"rng_seed": "42",
+				"rng_state": "-9017833064171716627",
+				"satiety": 84.0,
+				"scenery_day": -1,
+				"severe_hours": 0,
+				"sickness": 0.0,
+				"spo2": 91.5,
+				"stamina": 70.0,
+				"summit_time": -1,
+				"temperature": 100.0,
+				"tent_damaged": false,
+				"time": 12,
+				"timeline": [
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear",
+					"clear"
+				],
+				"version": 1.0,
+				"was_danger": false,
+				"water_hours": 40.0
+			},
+			"name": "sleep_recovery_and_acclimatization",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "sleep_altitude_oxygen",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "sleep_allowed_at_seventh_flat_site",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "fatigue_blocks_high_ascent",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "fatigue_allows_descent",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "severe_sickness_blocks_ascent",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "severe_sickness_allows_descent",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "cold_doubles_descent_time",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "major_injury_doubles_descent_time",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "oxygen_toggle_is_free",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "oxygen_halves_move_cost",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "oxygen_action_consumes_one_hour",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "oxygen_off_does_not_consume",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "meal_recovers_with_stove_and_time",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "snack_is_free",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "no_water_doubles_hunger",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "partial_day_water_shortage_doubles_hunger",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "first_aid_cures_without_time",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "over_limit_prevents_departure",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "over_guide_weight_penalty",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "risk_low_base_medium_terrain",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "risk_medium_high_terrain",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "risk_high_from_fatigue",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "risk_danger_descent_fatigue",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "risk_weather_and_sickness",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "risk_crampons_reduction",
+			"passed": true
+		},
+		{
+			"detail": {
+				"factors": [
+					{
+						"key": "risk_terrain",
+						"value": 3.0
+					},
+					{
+						"key": "risk_fatigue",
+						"value": 7.0
+					},
+					{
+						"key": "risk_weather",
+						"value": 8.0
+					},
+					{
+						"key": "risk_weight",
+						"value": 2.9
+					},
+					{
+						"key": "risk_descent",
+						"value": 2.0
+					},
+					{
+						"key": "risk_sickness",
+						"value": 3.0
+					},
+					{
+						"key": "risk_crampons",
+						"value": -2.0
+					}
+				],
+				"hazard": "強風",
+				"level": "danger",
+				"percent": 23.9
+			},
+			"name": "risk_fractional_weight",
+			"passed": true
+		},
+		{
+			"detail": {
+				"factors": [
+					{
+						"key": "risk_terrain",
+						"value": 3.0
+					},
+					{
+						"key": "risk_fatigue",
+						"value": 7.0
+					},
+					{
+						"key": "risk_weather",
+						"value": 8.0
+					},
+					{
+						"key": "risk_weight",
+						"value": 2.8
+					},
+					{
+						"key": "risk_descent",
+						"value": 2.0
+					},
+					{
+						"key": "risk_sickness",
+						"value": 3.0
+					},
+					{
+						"key": "risk_night",
+						"value": 3.0
+					},
+					{
+						"key": "risk_crampons",
+						"value": -2.0
+					},
+					{
+						"key": "risk_avalanche",
+						"value": 0.0
+					}
+				],
+				"hazard": "強風",
+				"level": "danger",
+				"percent": 26.8
+			},
+			"name": "risk_night_without_headlamp",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "forecast_accuracy_all_bands_day1",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "forecast_accuracy_late_day",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "forecast_errors_only_one_severity_step",
+			"passed": true
+		},
+		{
+			"detail": {
+				"matches": 3199,
+				"rate": 0.79975,
+				"samples": 4000
+			},
+			"name": "forecast_empirical_80_percent",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "forecast_never_rewrites_actual_schedule",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "fuji_blizzard_only_near_summit",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "seed_reproduces_hidden_weather",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "save_to_local_json",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "load_local_json",
+			"passed": true
+		},
+		{
+			"detail": {},
+			"name": "save_preserves_complete_state",
+			"passed": true
+		},
+		{
+			"detail": {},
+			"name": "save_preserves_rng_and_future_outcome",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "unsupported_save_rejected",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "malformed_status_rejected",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "incomplete_save_rejected",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "save_failure_is_reported",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "daily_checkpoint_during_sleep_at_04",
+			"passed": true
+		},
+		{
+			"detail": {
+				"difference": {},
+				"loaded": true
+			},
+			"name": "sleep_resumes_after_mid_action_autosave",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "daily_checkpoint_during_move_at_04",
+			"passed": true
+		},
+		{
+			"detail": {
+				"difference": {
+					"event_counts": {
+						"after": {
+							"rockfall": 1
+						},
+						"after_type": 27,
+						"before": {
+							"rockfall": 1.0
+						},
+						"before_type": 27
+					},
+					"event_history": {
+						"after": [
+							{
+								"id": "rockfall",
+								"text": "落石に遭いました。体力が8減り、この時間は進めませんでした。",
+								"time": 28
+							}
+						],
+						"after_type": 28,
+						"before": [
+							{
+								"id": "rockfall",
+								"text": "落石に遭いました。体力が8減り、この時間は進めませんでした。",
+								"time": 28.0
+							}
+						],
+						"before_type": 28
+					}
+				},
+				"loaded": true
+			},
+			"name": "move_resumes_after_mid_action_autosave",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "retreat_at_trailhead_finishes_normally",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "zero_stamina_causes_rescue",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "zero_temperature_causes_rescue",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "deadline_causes_lost",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "persistent_severe_sickness_causes_lost",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "voluntary_rescue_finishes",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "fuji_nodes_match_spec",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "fuji_up_times_match_spec",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "fuji_down_times_match_spec",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "fuji_difficulty_and_danger_match_spec",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "fuji_deadline_and_camps",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "fuji_background_exists",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "fuji_default_kit_within_cap",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "hotaka_nodes_match_spec",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "hotaka_up_times_match_spec",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "hotaka_down_times_match_spec",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "hotaka_difficulty_and_danger_match_spec",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "hotaka_deadline_and_camps",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "hotaka_background_exists",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "hotaka_default_kit_within_cap",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "k2_nodes_match_spec",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "k2_up_times_match_spec",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "k2_down_times_match_spec",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "k2_difficulty_and_danger_match_spec",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "k2_deadline_and_camps",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "k2_background_exists",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "k2_default_kit_within_cap",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "hotaka_hazards_match_spec",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "k2_hazards_match_spec",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "backgrounds_are_distinct",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "relative_weather_weights_match_spec",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "all_altitude_bands",
+			"passed": true
+		},
+		{
+			"detail": 4.0,
+			"name": "b4_sleep_acclimatization_is_ten",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "formal_title",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "volume_setting_removed",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "headache_strictly_above_thirty",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "headache_first_turn_once",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "frostbite_strictly_below_twenty",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "frostbite_once_and_double_time",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "frostbite_time_recovers_with_warmth",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "sheltered_rest_with_mat_has_no_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "sheltered_rest_without_mat_has_no_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "mat_halves_unsheltered_weather_cooling_fixture_0",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "mat_halves_unsheltered_weather_cooling_fixture_1",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "sudden_weather_guaranteed_but_not_duplicate",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "avalanche_needs_two_completed_slots",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "avalanche_warning_before_move",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "avalanche_lasts_one_day",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "avalanche_persists_after_snow",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "avalanche_expires_exactly_at_24h",
+			"passed": true
+		},
+		{
+			"detail": {
+				"hits": 391,
+				"samples": 4000
+			},
+			"name": "rockfall_ten_percent",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "rockfall_damage_and_hour_blocked",
+			"passed": true
+		},
+		{
+			"detail": {
+				"hits": 187,
+				"samples": 4000
+			},
+			"name": "crevasse_five_percent",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "crevasse_damage_and_half_progress",
+			"passed": true
+		},
+		{
+			"detail": {
+				"hits": 590,
+				"samples": 4000
+			},
+			"name": "crevasse_blizzard_fifteen_percent",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "rope_prevents_crevasse_damage",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "retreat_rewinds_against_actual_descent_direction",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "snow_excludes_rockfall",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "rockfall_global_limit_two",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "rockfall_stalls_only_affected_hours_then_move_continues",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "scenery_recorded_at_turn_end",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "scenery_once_per_day_extra_three",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "scenery_global_limit_two",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "knee_not_at_six_hours",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "knee_after_six_adds_three_before_modifiers",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "sleep_heals_knee",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "outside_camp_windy_night_damages_tent",
+			"passed": true
+		},
+		{
+			"detail": 55.0,
+			"name": "damaged_tent_halves_sleep_stamina",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "first_aid_does_not_repair_tent",
+			"passed": true
+		},
+		{
+			"detail": {
+				"hits": 107,
+				"samples": 1000
+			},
+			"name": "spoilage_day_three_ten_percent",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "no_spoilage_before_day_three",
+			"passed": true
+		},
+		{
+			"detail": {
+				"major": 592,
+				"minor": 1437,
+				"slip": 1971
+			},
+			"name": "accident_shares_50_35_15",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "minor_injury_cost_multiplier",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "sleep_heals_minor_but_not_major",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "major_blocks_ascent",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "major_descent_takes_double_time",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "repeat_danger_accident_causes_lost",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "fuji_file_save_and_restore",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "hotaka_file_save_and_restore",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "k2_file_save_and_restore",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "storage_unavailable_is_reported",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "event_state_survives_json_round_trip",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run1_save_migrates",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "malformed_event_save_rejected",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_ground_cooling_is_shipped_data",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_fuji_one_noncamp_flat_site",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_fuji_flat_site_is_midroute",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_fuji_stock_site_wind_damages_tent",
+			"passed": true
+		},
+		{
+			"detail": 55.0,
+			"name": "run3_fuji_damaged_tent_recovery_wind",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_fuji_stock_site_blizzard_damages_tent",
+			"passed": true
+		},
+		{
+			"detail": 55.0,
+			"name": "run3_fuji_damaged_tent_recovery_blizzard",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_fuji_tent_damage_excludes_day",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_fuji_tent_damage_excludes_camp",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_fuji_tent_damage_excludes_no_tent",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_hotaka_one_noncamp_flat_site",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_hotaka_flat_site_is_midroute",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_hotaka_stock_site_wind_damages_tent",
+			"passed": true
+		},
+		{
+			"detail": 55.0,
+			"name": "run3_hotaka_damaged_tent_recovery_wind",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_hotaka_stock_site_blizzard_damages_tent",
+			"passed": true
+		},
+		{
+			"detail": 55.0,
+			"name": "run3_hotaka_damaged_tent_recovery_blizzard",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_hotaka_tent_damage_excludes_day",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_hotaka_tent_damage_excludes_camp",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_hotaka_tent_damage_excludes_no_tent",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_k2_one_noncamp_flat_site",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_k2_flat_site_is_midroute",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_k2_stock_site_wind_damages_tent",
+			"passed": true
+		},
+		{
+			"detail": 55.0,
+			"name": "run3_k2_damaged_tent_recovery_wind",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_k2_stock_site_blizzard_damages_tent",
+			"passed": true
+		},
+		{
+			"detail": 55.0,
+			"name": "run3_k2_damaged_tent_recovery_blizzard",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_k2_tent_damage_excludes_day",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_k2_tent_damage_excludes_camp",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_k2_tent_damage_excludes_no_tent",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 92.0,
+				"temperature": 92.0
+			},
+			"name": "run3_real_rest_tent0_mat0_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_real_rest_tent0_mat0_duration_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 36.0,
+				"temperature": 36.0
+			},
+			"name": "run3_real_sleep_tent0_mat0_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_real_sleep_tent0_mat0_duration_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 94.0,
+				"temperature": 94.0
+			},
+			"name": "run3_real_rest_tent0_mat1_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_real_rest_tent0_mat1_duration_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 76.0,
+				"temperature": 76.0
+			},
+			"name": "run3_real_sleep_tent0_mat1_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_real_sleep_tent0_mat1_duration_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 100.0,
+				"temperature": 100.0
+			},
+			"name": "run3_real_rest_tent1_mat0_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_real_rest_tent1_mat0_duration_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 100.0,
+				"temperature": 100.0
+			},
+			"name": "run3_real_sleep_tent1_mat0_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_real_sleep_tent1_mat0_duration_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 100.0,
+				"temperature": 100.0
+			},
+			"name": "run3_real_rest_tent1_mat1_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_real_rest_tent1_mat1_duration_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 100.0,
+				"temperature": 100.0
+			},
+			"name": "run3_real_sleep_tent1_mat1_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_real_sleep_tent1_mat1_duration_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 96.0,
+				"temperature": 96.0
+			},
+			"name": "run3_light_rest_tent0_mat0_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_light_rest_tent0_mat0_duration_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 68.0,
+				"temperature": 68.0
+			},
+			"name": "run3_light_sleep_tent0_mat0_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_light_sleep_tent0_mat0_duration_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 97.0,
+				"temperature": 97.0
+			},
+			"name": "run3_light_rest_tent0_mat1_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_light_rest_tent0_mat1_duration_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 92.0,
+				"temperature": 92.0
+			},
+			"name": "run3_light_sleep_tent0_mat1_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_light_sleep_tent0_mat1_duration_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 100.0,
+				"temperature": 100.0
+			},
+			"name": "run3_light_rest_tent1_mat0_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_light_rest_tent1_mat0_duration_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 100.0,
+				"temperature": 100.0
+			},
+			"name": "run3_light_sleep_tent1_mat0_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_light_sleep_tent1_mat0_duration_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 100.0,
+				"temperature": 100.0
+			},
+			"name": "run3_light_rest_tent1_mat1_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_light_rest_tent1_mat1_duration_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 100.0,
+				"temperature": 100.0
+			},
+			"name": "run3_light_sleep_tent1_mat1_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_light_sleep_tent1_mat1_duration_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 100.0,
+				"temperature": 100.0
+			},
+			"name": "run3_off_rest_tent0_mat0_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_off_rest_tent0_mat0_duration_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 100.0,
+				"temperature": 100.0
+			},
+			"name": "run3_off_sleep_tent0_mat0_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_off_sleep_tent0_mat0_duration_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 100.0,
+				"temperature": 100.0
+			},
+			"name": "run3_off_rest_tent0_mat1_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_off_rest_tent0_mat1_duration_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 100.0,
+				"temperature": 100.0
+			},
+			"name": "run3_off_sleep_tent0_mat1_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_off_sleep_tent0_mat1_duration_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 100.0,
+				"temperature": 100.0
+			},
+			"name": "run3_off_rest_tent1_mat0_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_off_rest_tent1_mat0_duration_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 100.0,
+				"temperature": 100.0
+			},
+			"name": "run3_off_sleep_tent1_mat0_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_off_sleep_tent1_mat0_duration_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 100.0,
+				"temperature": 100.0
+			},
+			"name": "run3_off_rest_tent1_mat1_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_off_rest_tent1_mat1_duration_food",
+			"passed": true
+		},
+		{
+			"detail": {
+				"expected": 100.0,
+				"temperature": 100.0
+			},
+			"name": "run3_off_sleep_tent1_mat1_public_cooling",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_off_sleep_tent1_mat1_duration_food",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_clear_ground_loss_independent_of_jacket_mat0",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_tentless_sleep_still_rejects_nonflat_mat0",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_clear_ground_loss_independent_of_jacket_mat1",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_tentless_sleep_still_rejects_nonflat_mat1",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_ground_loss_excludes_other_actions",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "run3_tentless_sleep_file_save_resumes_exact_cooling",
+			"passed": true
+		},
+		{
+			"detail": {
+				"damage": 3,
+				"seeds": 30,
+				"slept": 29
+			},
+			"name": "run3_fuji_ordinary_route_lodging_damages_tent",
+			"passed": true
+		},
+		{
+			"detail": {
+				"damage": 5,
+				"seeds": 30,
+				"slept": 29
+			},
+			"name": "run3_hotaka_ordinary_route_lodging_damages_tent",
+			"passed": true
+		},
+		{
+			"detail": {
+				"damage": 7,
+				"seeds": 30,
+				"slept": 21
+			},
+			"name": "run3_k2_ordinary_route_lodging_damages_tent",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_standard_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_standard_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_real_standard_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_retreat_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_real_reckless_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_real_reckless_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_real_wait_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": {
+				"lost": 30,
+				"rescue": 29,
+				"retreated": 33,
+				"returned": 28
+			},
+			"name": "autoplay_fuji_real_summit_and_return_reachable",
+			"passed": true
+		},
+		{
+			"detail": {
+				"baseline": 28,
+				"returns": 28,
+				"seeds": 30
+			},
+			"name": "run3_autoplay_fuji_real_standard_regression",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_standard_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_standard_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_light_standard_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_retreat_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_light_reckless_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_light_reckless_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_light_wait_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": {
+				"lost": 30,
+				"rescue": 29,
+				"retreated": 33,
+				"returned": 28
+			},
+			"name": "autoplay_fuji_light_summit_and_return_reachable",
+			"passed": true
+		},
+		{
+			"detail": {
+				"baseline": 28,
+				"returns": 28,
+				"seeds": 30
+			},
+			"name": "run3_autoplay_fuji_light_standard_regression",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_standard_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_standard_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_fuji_off_standard_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_retreat_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_fuji_off_reckless_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_fuji_off_reckless_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_fuji_off_wait_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": {
+				"lost": 30,
+				"rescue": 29,
+				"retreated": 33,
+				"returned": 28
+			},
+			"name": "autoplay_fuji_off_summit_and_return_reachable",
+			"passed": true
+		},
+		{
+			"detail": {
+				"baseline": 28,
+				"returns": 28,
+				"seeds": 30
+			},
+			"name": "run3_autoplay_fuji_off_standard_regression",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_standard_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_real_standard_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_real_standard_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_standard_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_real_standard_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_real_standard_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_real_standard_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_standard_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_real_standard_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_real_standard_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_real_standard_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_standard_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_real_standard_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_real_standard_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_real_standard_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_real_standard_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_real_standard_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_real_standard_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_real_standard_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_standard_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_real_standard_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_real_standard_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_real_standard_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_standard_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_real_standard_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_standard_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_real_standard_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_standard_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_real_standard_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_real_standard_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_retreat_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_real_reckless_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_real_reckless_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_real_wait_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": {
+				"lost": 30,
+				"rescue": 34,
+				"retreated": 34,
+				"returned": 22
+			},
+			"name": "autoplay_hotaka_real_summit_and_return_reachable",
+			"passed": true
+		},
+		{
+			"detail": {
+				"baseline": 22,
+				"returns": 22,
+				"seeds": 30
+			},
+			"name": "run3_autoplay_hotaka_real_standard_regression",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_standard_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_light_standard_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_light_standard_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_standard_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_light_standard_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_light_standard_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_light_standard_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_standard_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_light_standard_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_light_standard_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_light_standard_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_standard_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_light_standard_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_light_standard_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_light_standard_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_light_standard_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_light_standard_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_light_standard_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_light_standard_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_standard_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_light_standard_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_light_standard_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_standard_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_standard_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_light_standard_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_standard_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_light_standard_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_standard_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_light_standard_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_light_standard_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_retreat_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_light_reckless_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_light_reckless_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_light_wait_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": {
+				"lost": 31,
+				"rescue": 35,
+				"retreated": 33,
+				"returned": 21
+			},
+			"name": "autoplay_hotaka_light_summit_and_return_reachable",
+			"passed": true
+		},
+		{
+			"detail": {
+				"baseline": 21,
+				"returns": 21,
+				"seeds": 30
+			},
+			"name": "run3_autoplay_hotaka_light_standard_regression",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_standard_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_off_standard_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_off_standard_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_standard_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_off_standard_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_off_standard_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_off_standard_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_standard_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_off_standard_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_off_standard_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_off_standard_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_standard_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_off_standard_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_off_standard_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_off_standard_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_off_standard_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_off_standard_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_off_standard_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_off_standard_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_standard_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_off_standard_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_off_standard_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_standard_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_standard_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_off_standard_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_standard_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_off_standard_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_standard_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_off_standard_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_hotaka_off_standard_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_retreat_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_hotaka_off_reckless_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_hotaka_off_reckless_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_hotaka_off_wait_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": {
+				"lost": 30,
+				"rescue": 35,
+				"retreated": 34,
+				"returned": 21
+			},
+			"name": "autoplay_hotaka_off_summit_and_return_reachable",
+			"passed": true
+		},
+		{
+			"detail": {
+				"baseline": 21,
+				"returns": 21,
+				"seeds": 30
+			},
+			"name": "run3_autoplay_hotaka_off_standard_regression",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_standard_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_k2_real_standard_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_standard_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_standard_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_standard_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_k2_real_standard_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_standard_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_standard_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_standard_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_standard_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_standard_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_standard_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_standard_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_standard_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_standard_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_standard_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_standard_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_standard_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_standard_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_standard_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_standard_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_standard_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_standard_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_standard_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_standard_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_standard_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_standard_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_standard_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_standard_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_standard_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_retreat_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_retreat_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_reckless_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_real_reckless_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_real_reckless_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_real_wait_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": {
+				"endings": {
+					"lost": 38,
+					"rescue": 45,
+					"retreated": 35,
+					"returned": 2
+				},
+				"summits": 14
+			},
+			"name": "autoplay_k2_real_summit_reachable",
+			"passed": true
+		},
+		{
+			"detail": {
+				"returns": 2,
+				"seeds": 30,
+				"target": 1
+			},
+			"name": "run3_autoplay_k2_real_standard_return_target",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_standard_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_standard_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_k2_light_standard_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_k2_light_standard_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_standard_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_k2_light_standard_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_standard_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_standard_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_standard_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_standard_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_standard_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_standard_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_standard_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_standard_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_k2_light_standard_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_k2_light_standard_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_standard_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_k2_light_standard_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_k2_light_standard_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_standard_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_standard_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_standard_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_standard_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_standard_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_standard_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_standard_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_standard_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_k2_light_standard_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_standard_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_standard_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_retreat_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_reckless_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_light_reckless_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_light_reckless_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_light_wait_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": {
+				"endings": {
+					"lost": 35,
+					"rescue": 38,
+					"retreated": 39,
+					"returned": 8
+				},
+				"summits": 19
+			},
+			"name": "autoplay_k2_light_summit_reachable",
+			"passed": true
+		},
+		{
+			"detail": {
+				"returns": 8,
+				"seeds": 30,
+				"target": 3
+			},
+			"name": "run3_autoplay_k2_light_standard_return_target",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_standard_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_standard_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_k2_off_standard_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_k2_off_standard_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_standard_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_k2_off_standard_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_standard_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_standard_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_standard_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_standard_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_standard_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_standard_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_standard_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_standard_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_k2_off_standard_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_standard_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_k2_off_standard_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_standard_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_k2_off_standard_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_standard_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_standard_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_standard_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_standard_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_standard_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_standard_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_standard_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_standard_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "returned",
+			"name": "autoplay_k2_off_standard_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_standard_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_standard_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_retreat_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_reckless_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "retreated",
+			"name": "autoplay_k2_off_reckless_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "rescue",
+			"name": "autoplay_k2_off_reckless_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_0_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_1_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_2_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_3_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_4_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_5_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_6_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_7_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_8_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_9_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_10_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_11_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_12_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_13_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_14_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_15_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_16_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_17_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_18_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_19_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_20_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_21_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_22_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_23_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_24_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_25_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_26_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_27_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_28_terminates",
+			"passed": true
+		},
+		{
+			"detail": "lost",
+			"name": "autoplay_k2_off_wait_29_terminates",
+			"passed": true
+		},
+		{
+			"detail": {
+				"endings": {
+					"lost": 36,
+					"rescue": 39,
+					"retreated": 38,
+					"returned": 7
+				},
+				"summits": 19
+			},
+			"name": "autoplay_k2_off_summit_reachable",
+			"passed": true
+		},
+		{
+			"detail": {
+				"returns": 7,
+				"seeds": 30,
+				"target": 5
+			},
+			"name": "run3_autoplay_k2_off_standard_return_target",
+			"passed": true
+		},
+		{
+			"detail": {
+				"lost": 290,
+				"rescue": 313,
+				"retreated": 312,
+				"returned": 165
+			},
+			"name": "autoplay_all_four_endings_observed",
+			"passed": true
+		},
+		{
+			"detail": {
+				"log_major": 93,
+				"log_minor": 184
+			},
+			"name": "autoplay_observed_minor_and_major_injuries",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_title",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_no_inactive_volume_control",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_mode_setting_persists",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_off_mode_setting",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_light_mode_setting",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_all_mountains_available",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_hotaka_preparation",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_hotaka_departure_and_save",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_hotaka_background_switch",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_k2_preparation",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_k2_departure_and_save",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_k2_background_switch",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_preparation",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_equipment_decrement",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_overweight_requires_confirmation",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_weight_limit_disables_departure",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_main_has_six_actions_and_save",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_unavailable_oxygen_explains_reason",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_actions_advance_time",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_title_continue_loads_checkpoint",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_retreat_requires_confirmation",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_result_connected",
+			"passed": true
+		},
+		{
+			"detail": "",
+			"name": "ui_result_returns_to_title_and_clears_save",
+			"passed": true
+		}
+	],
+	"failed": 0,
+	"godot_version": "4.7.2-stable (official)",
+	"passed": 1350
+}

@@ -1,0 +1,135 @@
+[
+  {
+    "id": "tent",
+    "name": "テント",
+    "weight": 2.5,
+    "max": 1,
+    "default": 1,
+    "effect": "キャンプで宿泊し、テント内で休憩できます。"
+  },
+  {
+    "id": "sleeping_bag",
+    "name": "寝袋",
+    "weight": 1.2,
+    "max": 1,
+    "default": 1,
+    "effect": "宿泊時の体力回復が10増えます。ない場合、回復は半分です。"
+  },
+  {
+    "id": "mat",
+    "name": "マット",
+    "weight": 0.4,
+    "max": 1,
+    "default": 1,
+    "effect": "休憩・宿泊時の地面からの体温低下を防ぎます。テントなしの宿泊時は体温の低下を半減します。"
+  },
+  {
+    "id": "jacket",
+    "name": "防寒着",
+    "weight": 1.0,
+    "max": 1,
+    "default": 1,
+    "effect": "1時間ごとの体温低下を2緩めます。"
+  },
+  {
+    "id": "rainwear",
+    "name": "雨具",
+    "weight": 0.5,
+    "max": 1,
+    "default": 1,
+    "effect": "雪と雷雨による体温低下を2緩めます。"
+  },
+  {
+    "id": "headlamp",
+    "name": "ヘッドランプ",
+    "weight": 0.1,
+    "max": 1,
+    "default": 1,
+    "effect": "夜間の移動に加わるリスクを防ぎます。"
+  },
+  {
+    "id": "stove",
+    "name": "ストーブと燃料",
+    "weight": 0.8,
+    "max": 1,
+    "default": 1,
+    "effect": "食事による満腹の回復が10増えます。"
+  },
+  {
+    "id": "food",
+    "name": "食料",
+    "unit": "食",
+    "weight": 0.4,
+    "max": 30,
+    "default": 6,
+    "effect": "食事と宿泊で1食ずつ使います。"
+  },
+  {
+    "id": "snack",
+    "name": "行動食",
+    "unit": "個",
+    "weight": 0.2,
+    "max": 30,
+    "default": 2,
+    "effect": "時間を使わず、満腹が10回復します。"
+  },
+  {
+    "id": "water",
+    "name": "飲料水",
+    "unit": "L",
+    "weight": 1.0,
+    "max": 10,
+    "default": 2,
+    "effect": "24時間で1L使います。不足中は満腹の減少が2倍です。"
+  },
+  {
+    "id": "oxygen",
+    "name": "酸素ボンベ",
+    "unit": "本",
+    "weight": 3.5,
+    "max": 5,
+    "default": 0,
+    "effect": "1本で8時間使えます。使用中は移動の体力消費が半分になります。"
+  },
+  {
+    "id": "crampons",
+    "name": "アイゼン",
+    "weight": 0.8,
+    "max": 1,
+    "default": 0,
+    "effect": "雪と吹雪の移動リスクが2下がります。"
+  },
+  {
+    "id": "ice_axe",
+    "name": "ピッケル",
+    "weight": 0.6,
+    "max": 1,
+    "default": 0,
+    "effect": "滑落時の体力低下と、区間を戻る距離が半分になります。"
+  },
+  {
+    "id": "rope",
+    "name": "ハーネスとロープ",
+    "weight": 1.5,
+    "max": 1,
+    "default": 0,
+    "effect": "難易度が最高の区間では、移動リスクが3下がります。"
+  },
+  {
+    "id": "first_aid",
+    "name": "救急用品",
+    "unit": "回",
+    "weight": 0.5,
+    "max": 5,
+    "default": 1,
+    "effect": "時間を使わず、軽傷を1回治せます。"
+  },
+  {
+    "id": "radio",
+    "name": "無線機",
+    "weight": 0.3,
+    "max": 1,
+    "default": 1,
+    "effect": "キャンプ以外の場所でも救助を要請できます。"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "id":"hotaka", "name":"穂高岳", "days":3, "minutes":40, "summit":3190,
+  "background":"res://assets/backgrounds/hotaka.jpg",
+  "loadout":{"crampons":1,"ice_axe":1,"rope":1,"food":8,"water":3},
+  "recommended":["tent","sleeping_bag","mat","jacket","rainwear","headlamp","food","water","crampons","ice_axe","rope","first_aid","radio"],
+  "weather_weights":{"clear":15,"cloudy":40,"snow":15,"wind":23,"blizzard":5,"thunder":2},
+  "nodes":[
+    {"id":"trailhead","name":"上高地", "altitude":1500, "camp":true, "flat":true},
+    {"id":"yokoo","name":"横尾", "altitude":1620, "camp":true, "flat":true},
+    {"id":"karasawa","name":"涸沢", "altitude":2300, "camp":false, "flat":true},
+    {"id":"hut","name":"穂高岳山荘", "altitude":2990, "camp":true, "flat":true},
+    {"id":"summit","name":"奥穂高岳山頂", "altitude":3190, "camp":false, "flat":false}
+  ],
+  "segments":[
+    {"difficulty":"low", "danger":"low", "up_hours":2, "down_hours":2, "hazard":"なし"},
+    {"difficulty":"medium", "danger":"medium", "up_hours":3, "down_hours":2, "hazard":"増水"},
+    {"difficulty":"high", "danger":"high", "up_hours":3, "down_hours":2, "hazard":"落石と雪渓"},
+    {"difficulty":"extreme", "danger":"extreme", "up_hours":2, "down_hours":2, "hazard":"はしごと鎖場、滑落"}
+  ]
+}

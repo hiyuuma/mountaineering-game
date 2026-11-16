@@ -1,0 +1,11 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+fuji / real: {"lost":0,"rescue":0,"retreated":2,"returned":28} causes={"cause_returned":30}
+fuji / light: {"lost":0,"rescue":0,"retreated":2,"returned":28} causes={"cause_returned":30}
+fuji / off: {"lost":0,"rescue":0,"retreated":2,"returned":28} causes={"cause_returned":30}
+hotaka / real: {"lost":0,"rescue":5,"retreated":3,"returned":22} causes={"cause_returned":25,"cause_stamina":5}
+hotaka / light: {"lost":1,"rescue":6,"retreated":2,"returned":21} causes={"cause_repeat_accident":1,"cause_returned":23,"cause_stamina":6}
+hotaka / off: {"lost":0,"rescue":6,"retreated":3,"returned":21} causes={"cause_returned":24,"cause_stamina":6}
+k2 / real: {"lost":11,"rescue":14,"retreated":4,"returned":1} causes={"cause_cold":4,"cause_deadline":10,"cause_repeat_accident":1,"cause_returned":5,"cause_stamina":10}
+k2 / light: {"lost":11,"rescue":12,"retreated":2,"returned":5} causes={"cause_deadline":6,"cause_repeat_accident":5,"cause_returned":7,"cause_stamina":12}
+k2 / off: {"lost":14,"rescue":10,"retreated":2,"returned":4} causes={"cause_deadline":9,"cause_repeat_accident":5,"cause_returned":6,"cause_stamina":10}

@@ -4,12 +4,14 @@ const DataStore = preload("res://scripts/data_store.gd")
 const Expedition = preload("res://scripts/expedition.gd")
 const Storage = preload("res://scripts/storage.gd")
 const Autoplayer = preload("res://tests/autoplayer.gd")
+const Run2Checks = preload("res://tests/run2_checks.gd")
+const Run3Checks = preload("res://tests/run3_checks.gd")
 
 var checks: Array = []
 var expeditions: Array = []
 var failures := 0
 var db: RefCounted
-var report_dir := "res://../reports/run1"
+var report_dir := "res://../reports/run3"
 
 func _init() -> void:
 	call_deferred("_run")
@@ -20,12 +22,12 @@ func check(name: String, passed: bool, detail: Variant = "") -> void:
 		failures += 1
 		print("FAIL: ", name, " ", detail)
 
-func fresh(mode: String = "real", seed_value: int = 42, extra_oxygen: bool = false) -> RefCounted:
+func fresh(mode: String = "real", seed_value: int = 42, extra_oxygen: bool = false, mountain_id: String = "fuji") -> RefCounted:
 	var model := Expedition.new(db)
-	var inventory: Dictionary = db.default_inventory()
+	var inventory: Dictionary = db.default_inventory(mountain_id)
 	if extra_oxygen:
 		inventory.oxygen = 1
-	model.start("fuji", inventory, mode, seed_value)
+	model.start(mountain_id, inventory, mode, seed_value)
 	return model
 
 func clear_weather(model: RefCounted) -> void:
@@ -36,10 +38,12 @@ func _run() -> void:
 	db = DataStore.new()
 	check("data_load", db.error.is_empty(), db.error)
 	check("fuji_route_matches_spec", db.mountain("fuji").nodes.map(func(n): return int(n.altitude)) == [2305, 2700, 3100, 3400, 3776])
-	check("other_mountains_are_locked", not db.catalog[1].available and not db.catalog[2].available and db.mountain("hotaka").is_empty())
+	check("all_mountains_available", db.catalog.all(func(item): return item.available) and not db.mountain("hotaka").is_empty() and not db.mountain("k2").is_empty())
 	check("default_loadout_weight", is_equal_approx(db.weight(db.default_inventory()), 12.1))
 	var alternate := DataStore.new()
 	var bundle := {"rules.json": db.rules.duplicate(true), "equipment.json": db.equipment.duplicate(true), "mountains/catalog.json": db.catalog.duplicate(true), "strings.ja.json": db.strings.duplicate(true), "mountains/fuji.json": db.mountain("fuji")}
+	for id in ["hotaka", "k2"]:
+		bundle["mountains/" + id + ".json"] = db.mountain(id)
 	bundle["rules.json"].status.stamina = 73.0
 	var applied: bool = alternate.apply_data_bundle(bundle)
 	var alternate_model := Expedition.new(alternate)
@@ -51,6 +55,8 @@ func _run() -> void:
 	_test_forecast()
 	_test_saves()
 	_test_endings()
+	Run2Checks.new(self).run()
+	Run3Checks.new(self).run()
 	_test_autoplay()
 	await _test_ui()
 	var report := {"godot_version": Engine.get_version_info().string, "checks": checks, "passed": checks.size() - failures, "failed": failures, "autoplay_count": expeditions.size()}
@@ -85,7 +91,7 @@ func _test_status_and_actions() -> void:
 	check("sleep_recovery_and_acclimatization", model.state.stamina == 70 and model.state.acclimatization == 15 and not model.state.minor_injury and model.state.sickness == 0, model.snapshot())
 	check("sleep_altitude_oxygen", is_equal_approx(model.state.spo2, 91.5))
 	model.state.node = 1
-	check("sleep_not_allowed_at_seventh", model.action_reason("sleep") == "reason_camp")
+	check("sleep_allowed_at_seventh_flat_site", model.action_reason("sleep").is_empty())
 	model.state.node = 2
 	model.state.stamina = 19.0
 	check("fatigue_blocks_high_ascent", model.action_reason("move") == "reason_fatigued")
@@ -110,10 +116,10 @@ func _test_status_and_actions() -> void:
 	check("oxygen_toggle_is_free", model.state.time == before and model.state.spo2 == 99)
 	check("oxygen_halves_move_cost", is_equal_approx(model.movement_cost(model.mountain.segments[0], 1), cost_before / 2.0))
 	model.act("oxygen")
-	check("oxygen_action_consumes_one_hour", model.state.time == before + 1 and model.state.oxygen_left == 7)
+	check("oxygen_action_consumes_one_hour", model.state.time == before + 1 and model.state.oxygen_left == 15)
 	model.toggle_oxygen()
 	model.act("rest")
-	check("oxygen_off_does_not_consume", model.state.oxygen_left == 7)
+	check("oxygen_off_does_not_consume", model.state.oxygen_left == 15)
 	model = fresh()
 	clear_weather(model)
 	model.state.stamina = 40.0
@@ -280,31 +286,57 @@ func _test_endings() -> void:
 
 func _test_autoplay() -> void:
 	var chosen_proof := false
-	for mode in ["real", "light", "off"]:
-		var returned := 0
-		var normal_finishes := 0
-		var counts := {}
-		for seed_value in range(30):
-			var model := fresh(mode, seed_value)
-			var outcome: Dictionary = Autoplayer.play(model)
-			var result: String = str(outcome.get("result", "ERROR"))
-			counts[result] = int(counts.get(result, 0)) + 1
-			if result == "returned":
-				returned += 1
-				if mode == "light" and not chosen_proof:
-					chosen_proof = true
-					var file := FileAccess.open(report_dir.path_join("summit-proof.json"), FileAccess.WRITE)
-					file.store_string(JSON.stringify(outcome.summit_snapshot, "\t"))
-					file.close()
-					file = FileAccess.open(report_dir.path_join("return-proof.json"), FileAccess.WRITE)
-					file.store_string(JSON.stringify(model.snapshot(), "\t"))
-					file.close()
-			if result in ["returned", "retreated"]:
-				normal_finishes += 1
-			expeditions.append({"mode": mode, "seed": seed_value, "result": result, "time": outcome.get("time"), "highest": outcome.get("highest"), "actions": outcome.actions})
-			check("autoplay_" + mode + "_" + str(seed_value) + "_terminates", outcome.get("phase", "") == "result", outcome.get("error", result))
-		check("autoplay_" + mode + "_summit_and_return_reachable", returned > 0, counts)
-		check("autoplay_" + mode + "_normal_return_reachable", normal_finishes > 0, counts)
+	var observed := {}
+	var injuries := {"log_minor":0,"log_major":0}
+	var timing: Array = []
+	for mountain_id in ["fuji", "hotaka", "k2"]:
+		for mode in ["real", "light", "off"]:
+			var counts := {}
+			var summits := 0
+			var standard_returns := 0
+			for policy in ["standard", "retreat", "reckless", "wait"]:
+				for seed_value in range(30):
+					var model := fresh(mode, seed_value, false, mountain_id)
+					var outcome: Dictionary = Autoplayer.play(model, 400, policy)
+					var result: String = str(outcome.get("result", "ERROR"))
+					counts[result] = int(counts.get(result, 0)) + 1
+					observed[result] = int(observed.get(result, 0)) + 1
+					if model.state.summit_time >= 0:
+						summits += 1
+					for entry in model.state.logs:
+						if injuries.has(entry.get("key", "")):
+							injuries[entry.key] += 1
+					if result == "returned" and mountain_id == "fuji" and policy == "standard":
+						timing.append({"mode":mode,"seed":seed_value,"game_hours":int(model.state.time)-int(db.rules.clock.start_hour),"action_count":outcome.actions.size(),"summit_time":model.state.summit_time})
+						if mode == "light" and not chosen_proof:
+							chosen_proof = true
+							var file := FileAccess.open(report_dir.path_join("summit-proof.json"), FileAccess.WRITE)
+							file.store_string(JSON.stringify(outcome.summit_snapshot, "\t"))
+							file.close()
+							file = FileAccess.open(report_dir.path_join("return-proof.json"), FileAccess.WRITE)
+							file.store_string(JSON.stringify(model.snapshot(), "\t"))
+							file.close()
+					if result == "returned" and policy == "standard":
+						standard_returns += 1
+						if mountain_id == "k2" and standard_returns == 1:
+							var file := FileAccess.open(report_dir.path_join("k2-" + mode + "-return-proof.json"), FileAccess.WRITE)
+							file.store_string(JSON.stringify({"seed": seed_value, "mode": mode, "initial_inventory": db.default_inventory("k2"), "actions": outcome.actions, "snapshot": model.snapshot()}, "\t"))
+							file.close()
+					expeditions.append({"mountain":mountain_id,"mode":mode,"policy":policy,"seed":seed_value,"initial_inventory":db.default_inventory(mountain_id),"result":result,"cause":model.state.cause,"summit_time":model.state.summit_time,"time":outcome.get("time"),"highest":outcome.get("highest"),"actions":outcome.actions,"event_counts":model.state.event_counts})
+					check("autoplay_" + mountain_id + "_" + mode + "_" + policy + "_" + str(seed_value) + "_terminates", outcome.get("phase", "") == "result", outcome.get("error", result))
+			if mountain_id == "k2":
+				check("autoplay_k2_" + mode + "_summit_reachable", summits > 0, {"summits":summits,"endings":counts})
+				var target := {"real": 1, "light": 3, "off": 5}
+				check("run3_autoplay_k2_" + mode + "_standard_return_target", standard_returns >= target[mode], {"returns": standard_returns, "target": target[mode], "seeds": 30})
+			else:
+				check("autoplay_" + mountain_id + "_" + mode + "_summit_and_return_reachable", counts.get("returned", 0) > 0, counts)
+				var baseline := 28 if mountain_id == "fuji" else (22 if mode == "real" else 21)
+				check("run3_autoplay_" + mountain_id + "_" + mode + "_standard_regression", absi(standard_returns - baseline) <= 10, {"returns": standard_returns, "baseline": baseline, "seeds": 30})
+	check("autoplay_all_four_endings_observed", ["returned","retreated","rescue","lost"].all(func(result): return observed.get(result,0)>0), observed)
+	check("autoplay_observed_minor_and_major_injuries", injuries.log_minor > 0 and injuries.log_major > 0, injuries)
+	var file := FileAccess.open(report_dir.path_join("fuji-timing.json"), FileAccess.WRITE)
+	file.store_string(JSON.stringify({"policy":"standard public-action player; no real-time waits or human reading time measured","runs":timing,"observed_endings":observed,"injuries":injuries}, "\t"))
+	file.close()
 
 func _test_ui() -> void:
 	var scene := load("res://scenes/main.tscn") as PackedScene
@@ -317,6 +349,7 @@ func _test_ui() -> void:
 	check("ui_title", ui.screen == "title" and ui.buttons.has("new"))
 	ui.buttons.settings.pressed.emit()
 	await process_frame
+	check("ui_no_inactive_volume_control", ui.find_children("*","HSlider",true,false).is_empty())
 	ui.buttons.mode_options.select(0)
 	ui.buttons.mode_options.item_selected.emit(0)
 	check("ui_mode_setting_persists", ui.storage.settings().mode == "real")
@@ -329,7 +362,19 @@ func _test_ui() -> void:
 	ui.buttons.settings_close.pressed.emit()
 	await process_frame
 	ui.buttons.new.pressed.emit()
-	check("ui_mountains_locked", ui.screen == "mountains" and ui.buttons.mountain_hotaka.disabled and ui.buttons.mountain_k2.disabled)
+	check("ui_all_mountains_available", ui.screen == "mountains" and not ui.buttons.mountain_hotaka.disabled and not ui.buttons.mountain_k2.disabled)
+	for id in ["hotaka", "k2"]:
+		ui.buttons["mountain_" + id].pressed.emit()
+		check("ui_" + id + "_preparation", ui.selected_mountain == id and ui.screen == "preparation" and not ui.buttons.depart.disabled)
+		ui.storage.clear_expedition()
+		ui.buttons.depart.pressed.emit()
+		if ui.buttons.has("dialog_confirm"):
+			ui.buttons.dialog_confirm.pressed.emit()
+		check("ui_" + id + "_departure_and_save", ui.screen == "expedition" and ui.expedition.state.mountain_id == id and FileAccess.file_exists(ui.storage.save_path))
+		var maps: Array = ui.find_children("*","Control",true,false).filter(func(node): return node.get_script() == preload("res://scripts/route_map.gd"))
+		check("ui_" + id + "_background_switch", maps.size() == 1 and maps[0].background_id() == id)
+		ui.storage.clear_expedition()
+		ui.show_mountains()
 	ui.buttons.mountain_fuji.pressed.emit()
 	check("ui_preparation", ui.screen == "preparation" and not ui.buttons.depart.disabled)
 	ui.buttons.minus_food.pressed.emit()

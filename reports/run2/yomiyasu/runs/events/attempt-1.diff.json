@@ -1,0 +1,195 @@
+{
+ "format": "yomiyasu-diff",
+ "format_version": 2,
+ "tool_version": "3.0.0",
+ "status": "has_candidates",
+ "changed": true,
+ "candidate_count": 3,
+ "meaning_risk_count": 0,
+ "fail_on_meaning_risk_count": 0,
+ "not_judged": [
+  "meaning_equivalence",
+  "reader_comprehension"
+ ],
+ "context": {
+  "doc_type": null,
+  "reader": null
+ },
+ "meaning_risks": [],
+ "markers": [],
+ "new_words": [],
+ "lost_words": [],
+ "structure": [],
+ "spans": [],
+ "logic": [
+  {
+   "kind": "\u4e88\u544a\u3060\u3051\u306e\u6587",
+   "sentence": "\u96ea\u5d29\u306e\u524d\u5146\u304c\u3042\u308a\u307e\u3059\u3002"
+  },
+  {
+   "kind": "\u6587\u982d\u306e\u6307\u793a\u8a9e",
+   "sentence": "\u3053\u306e\u533a\u9593\u306f24\u6642\u9593\u3001\u30ea\u30b9\u30af\u304c\u300c\u9ad8\u300d\u4ee5\u4e0a\u306b\u306a\u308a\u307e\u3059\u3002"
+  }
+ ],
+ "bold": [],
+ "endings": {
+  "stance": "\u8aac\u660e",
+  "changes": [],
+  "flags": [
+   {
+    "note": "\u4e8b\u5b9f\u30fb\u7d50\u679c\u30fb\u8003\u3048\u306e\u6587\u66f8\u306b\u3001\u8aad\u307f\u624b\u3078\u306e\u52e7\u3081\u3084\u983c\u307f\u304c\u3042\u308b\uff08\u6700\u5f8c\u306e1\u6587\u3092\u9664\u304f\uff09\u3002\u7acb\u5834\u304c\u5408\u3063\u3066\u3044\u308b\u304b\u898b\u308b",
+    "sentences": [
+     "\u4e0b\u5c71\u3084\u9178\u7d20\u306e\u4f7f\u7528\u3092\u691c\u8a0e\u3057\u3066\u304f\u3060\u3055\u3044\u3002"
+    ]
+   }
+  ],
+  "orig_flags": [
+   {
+    "note": "\u4e8b\u5b9f\u30fb\u7d50\u679c\u30fb\u8003\u3048\u306e\u6587\u66f8\u306b\u3001\u8aad\u307f\u624b\u3078\u306e\u52e7\u3081\u3084\u983c\u307f\u304c\u3042\u308b\uff08\u6700\u5f8c\u306e1\u6587\u3092\u9664\u304f\uff09\u3002\u7acb\u5834\u304c\u5408\u3063\u3066\u3044\u308b\u304b\u898b\u308b",
+    "sentences": [
+     "\u4e0b\u5c71\u3084\u9178\u7d20\u306e\u4f7f\u7528\u3092\u691c\u8a0e\u3057\u3066\u304f\u3060\u3055\u3044\u3002"
+    ]
+   }
+  ]
+ },
+ "type_changes": [],
+ "full_diff": {
+  "encoding_notes": [],
+  "final_newline": {
+   "old": true,
+   "new": true
+  },
+  "limits_applied": [],
+  "hunks": [
+   {
+    "index": 1,
+    "tag": "replace",
+    "old_start": 26,
+    "old_end": 26,
+    "new_start": 26,
+    "new_end": 26,
+    "old_blocks": [
+     "paragraph"
+    ],
+    "new_blocks": [
+     "paragraph"
+    ],
+    "whitespace_only": false,
+    "notes": [],
+    "moved_to": null,
+    "moved_from": null,
+    "old_lines": [
+     "\u819d\u306b\u75db\u307f\u304c\u51fa\u307e\u3057\u305f\u3002\u4ee5\u5f8c\u306e\u4e0b\u308a\u79fb\u52d5\u306f\u30011\u6642\u9593\u3054\u3068\u306e\u4f53\u529b\u6d88\u8cbb\u304c3\u5897\u3048\u307e\u3059\u3002\u5bbf\u6cca\u3059\u308b\u3068\u6cbb\u308a\u307e\u3059\u3002"
+    ],
+    "new_lines": [
+     "\u819d\u306b\u75db\u307f\u304c\u51fa\u307e\u3057\u305f\u3002\u4ee5\u5f8c\u306e\u4e0b\u308a\u79fb\u52d5\u306f1\u6642\u9593\u3054\u3068\u306e\u4f53\u529b\u6d88\u8cbb\u304c3\u5897\u3048\u307e\u3059\u3002\u5bbf\u6cca\u3059\u308b\u3068\u6cbb\u308a\u307e\u3059\u3002"
+    ],
+    "segments": [
+     [
+      "=",
+      "\u819d\u306b\u75db\u307f\u304c\u51fa\u307e\u3057\u305f\u3002\u4ee5\u5f8c\u306e\u4e0b\u308a\u79fb\u52d5\u306f"
+     ],
+     [
+      "-",
+      "\u3001"
+     ],
+     [
+      "=",
+      "1\u6642\u9593\u3054\u3068\u306e\u4f53\u529b\u6d88\u8cbb\u304c3\u5897\u3048\u307e\u3059\u3002\u5bbf\u6cca\u3059\u308b\u3068\u6cbb\u308a\u307e\u3059\u3002"
+     ]
+    ],
+    "segments_omitted": null
+   }
+  ]
+ },
+ "stiffness": {
+  "level": "review",
+  "candidate_count": 0,
+  "candidates": [],
+  "metrics": {
+   "old": {
+    "sentences": 43,
+    "chars": 581,
+    "avg_sentence_length": 13.51,
+    "kanji_ratio": 23.96,
+    "kanji": 132,
+    "nominalizations": 0,
+    "nominalization_names": {},
+    "no_chains": 0
+   },
+   "new": {
+    "sentences": 43,
+    "chars": 580,
+    "avg_sentence_length": 13.49,
+    "kanji_ratio": 23.96,
+    "kanji": 132,
+    "nominalizations": 0,
+    "nominalization_names": {},
+    "no_chains": 0
+   }
+  },
+  "list": "references/lists/nominalization.txt",
+  "list_problem": null
+ },
+ "tone": {
+  "level": "review",
+  "candidate_count": 0,
+  "candidates": [],
+  "counts": {
+   "old": {
+    "exclamation": 0,
+    "question": 0,
+    "emoji": 0,
+    "intensifier": 0,
+    "heading_chars": 0
+   },
+   "new": {
+    "exclamation": 0,
+    "question": 0,
+    "emoji": 0,
+    "intensifier": 0,
+    "heading_chars": 0
+   }
+  },
+  "list": "references/lists/intensifiers.txt",
+  "list_problem": null
+ },
+ "feeling": {
+  "list": "references/lists/feelings.txt",
+  "list_problem": null
+ },
+ "hedges": {
+  "level": "review",
+  "candidate_count": 0,
+  "candidates": [],
+  "list": "references/lists/hedges.txt",
+  "list_problem": null
+ },
+ "immutable": {
+  "level": "review",
+  "candidate_count": 0,
+  "candidates": [],
+  "meaning_risk_count": 0
+ },
+ "politeness": {
+  "level": "review",
+  "candidate_count": 0,
+  "candidates": [],
+  "applicable": false,
+  "threshold": 0.2,
+  "metrics": null
+ },
+ "register": {
+  "level": "review",
+  "candidate_count": 0,
+  "candidates": [],
+  "threshold": {
+   "min_sentences": 3,
+   "min_ratio": 0.5
+  },
+  "skipped_by": null
+ },
+ "added_actors": [],
+ "heading_shapes": [],
+ "comma_increase": null
+}

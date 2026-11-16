@@ -1,0 +1,52 @@
+{
+  "checks": {
+    "fuji_real_fixed_seeds": true,
+    "fuji_real_regression_within_ten": true,
+    "fuji_light_fixed_seeds": true,
+    "fuji_light_regression_within_ten": true,
+    "fuji_off_fixed_seeds": true,
+    "fuji_off_regression_within_ten": true,
+    "hotaka_real_fixed_seeds": true,
+    "hotaka_real_regression_within_ten": true,
+    "hotaka_light_fixed_seeds": true,
+    "hotaka_light_regression_within_ten": true,
+    "hotaka_off_fixed_seeds": true,
+    "hotaka_off_regression_within_ten": true,
+    "k2_real_fixed_seeds": true,
+    "k2_real_return_target": true,
+    "k2_light_fixed_seeds": true,
+    "k2_light_return_target": true,
+    "k2_off_fixed_seeds": true,
+    "k2_off_return_target": true,
+    "standard_policy_unchanged_from_run2": true,
+    "fuji_ordinary_route_tent_damage": true,
+    "hotaka_ordinary_route_tent_damage": true,
+    "k2_ordinary_route_tent_damage": true,
+    "ground_cooling_data_is_two": true,
+    "lodging_and_balance_assertions_pass": true
+  },
+  "standard_policy_returns": {
+    "fuji": {
+      "real": 28,
+      "light": 28,
+      "off": 28
+    },
+    "hotaka": {
+      "real": 22,
+      "light": 21,
+      "off": 21
+    },
+    "k2": {
+      "real": 2,
+      "light": 8,
+      "off": 7
+    }
+  },
+  "k2_minimum_returns": {
+    "real": 1,
+    "light": 3,
+    "off": 5
+  },
+  "seeds_per_mode": 30,
+  "passed": true
+}

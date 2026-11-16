@@ -1,0 +1,25 @@
+{
+  "checks": {
+    "windows_pe_x86_64": true,
+    "windows_zip_crc": true,
+    "web_zip_crc": true,
+    "source_zip_crc": true,
+    "web_payload_sizes_match_html": true,
+    "web_threads_disabled": true,
+    "web_replaceable_json_bundle_present": true,
+    "web_title": true,
+    "sha256_manifest_matches_all_deliverables": true,
+    "source_archive_matches_current_files": true,
+    "windows_packed_title_backgrounds_and_autoplay": true,
+    "web_packed_title_backgrounds_and_autoplay": true,
+    "native_data_replacement_without_rebuild": true
+  },
+  "passed": true,
+  "native_probe_exit_code": 0,
+  "native_probe_command": [
+    "/home/hatch/workspace/mountaineering-game/.runtime/native-data-probe/MountaineeringPrototype.x86_64",
+    "--headless"
+  ],
+  "native_probe_method": "Linux release template with alternate entry scene and unchanged game simulation/datastore source; sibling rules JSON changes initial stamina to 73.",
+  "note": "Windows binary format and archive integrity checked; Windows runtime and real-browser Web acceptance remain unverified."
+}

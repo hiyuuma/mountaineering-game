@@ -1,5 +1,5 @@
 [
   {"id":"fuji", "name":"富士山", "difficulty":"入門", "summit":3776, "days":2, "minutes":30, "available":true, "data":"fuji.json"},
-  {"id":"hotaka", "name":"穂高岳", "difficulty":"中級", "summit":3190, "days":3, "minutes":40, "available":false},
-  {"id":"k2", "name":"K2", "difficulty":"上級", "summit":8611, "days":7, "minutes":60, "available":false}
+  {"id":"hotaka", "name":"穂高岳", "difficulty":"中級", "summit":3190, "days":3, "minutes":40, "available":true, "data":"hotaka.json"},
+  {"id":"k2", "name":"K2", "difficulty":"上級", "summit":8611, "days":7, "minutes":60, "available":true, "data":"k2.json"}
 ]

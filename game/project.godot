@@ -1,8 +1,8 @@
-; Mountaineering prototype. Open with the pinned Godot 4.7.2 binary.
+; SUMMIT LOG. Open with the pinned Godot 4.7.2 binary.
 config_version=5
 
 [application]
-config/name="登山シミュレーション（プロトタイプ）"
+config/name="SUMMIT LOG"
 run/main_scene="res://scenes/main.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/use_custom_user_dir=true
