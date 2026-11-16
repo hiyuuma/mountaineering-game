@@ -1,0 +1,114 @@
+I'll search recent X posts about those climbing and survival games, then group what I find into praise, complaints, and wishes with sourced links.Recent X discussion of this niche clusters around **Cairn** (limb-by-limb mountaineering, early 2026), **PEAK** (co-op scout climbing, mid-2025 onward), **Jusant**, **Lonely Mountains**, and **The Long Dark**. **Insurmountable** (the ByteRockers mountaineering sim) produced almost no recent player posts I could source. Claims below are only from posts I actually retrieved.
+
+---
+
+## 1. What players praise / find compelling
+
+**Physical, weighty climbing (every hold counts)**
+
+Cairn’s limb-by-limb climbing is the most praised mechanic in this set. Players treat it as the thing that makes the genre feel like mountaineering rather than “press A to climb.”
+
+- **29 Jan 2026** — [@NextGenPlayer](https://x.com/NextGenPlayer/status/2016938093157216649): completing Cairn on PS5. “You can feel weight behind every hand grip, stretching your body to its limit, and the rush of finishing a section is huge.” Also praises slow, steady pacing, the mountain-as-maze, and the satisfaction of a hot cooked meal.
+- **2 Feb 2026** — [@MoeWanders](https://x.com/MoeWanders/status/2018286112037650918): “tranquil, meditative, relaxing … and also quite challenging and tense! The climbing mechanics are great, the survival elements are satisfying, the art and audio are stellar.”
+- **4 Feb 2026** — [@RiloeGaming](https://x.com/RiloeGaming/status/2019112658595934543): Cairn “takes a real, physical activity most games reduce to a single button press (climbing) and makes it the entire game, in a way that feels infinitely replayable.”
+- **6 Mar 2026** — [@Sammehnetta](https://x.com/Sammehnetta/status/2029935908951052355): “This is such a fun yet frustrating game. It is absolutely meant to be frustrating as it's literally about climbing a mountain… simultaneously agonizing and incredibly satisfying.”
+
+**Atmosphere, slow burn, “cosy-hard” tone**
+
+Players repeatedly praise the mix of quiet beauty and genuine strain.
+
+- **27 Oct 2026** — [@ArdentVision1](https://x.com/ArdentVision1/status/2114950212162895973): Cairn is “a cosy, challenging, emotional and breath-taking experience all wrapped up into slow burning mountain climbing ascent.”
+- **2 Apr 2026** — [@PigeonGoGaming](https://x.com/PigeonGoGaming/status/2039580584461152662): Jusant is a “vibes” game; Dontnod “did such a great job with the climbing mechanics, atmosphere and music.” 9/10.
+- **14 Feb 2025** — [@jronald](https://x.com/jronald/status/1890463073896374599): Lonely Mountains is “tons of fun, lots of variety, chill vibes and yet surprisingly challenging.”
+- **24 Jan 2025** — [@gamergdotone](https://x.com/gamergdotone/status/1882828315226235192): Snow Riders “hits that sweet spot between frustrating challenge and peaceful zen.”
+
+**Co-op chaos, rescue, and friendship tests (PEAK)**
+
+PEAK’s praise is almost entirely social: falling, saving, failing together.
+
+- **16 Jun 2025** — [@AggroCrabGames](https://x.com/AggroCrabGames/status/1934657563976446061) (launch): “Work together, communicate, and support your fellow scouts to make it to the peak... or perish.”
+- **21 Jul 2025** — [@TheArtGun](https://x.com/TheArtGun/status/1947177995674026160): “My favorite thing about Peak is that it’s cooperative friendslop.”
+- **9 Nov 2026** — [@PanFro_Games](https://x.com/PanFro_Games/status/2119894270794690571): PEAK “might be the best pure ‘friendslop’ game as climbing with a group of friends of all skill levels is absolute chaos that makes for lasting memories.” 9/10.
+- **16 Nov 2026** — [@kyranovaia](https://x.com/kyranovaia/status/2122176033931796759): “Playing peak really tests your friendships.”
+- **11 Nov 2026** — [@veryamorous](https://x.com/veryamorous/status/2120412145472979361): a friend reached the end of PEAK, tried to revive the party, then fell and died.
+
+**Permadeath / sandbox depth (The Long Dark)**
+
+- **10 Nov 2026** — [@Dutch_Agent](https://x.com/Dutch_Agent/status/2119949089034879415): “The Long Dark: Survival Mode is seriously such a good fucking game… The amount of depth is CRAZY… Also, when bears, RUN AND HIDE.”
+- **10 Nov 2026** — [@VagabondPhoto](https://x.com/VagabondPhoto/status/2120060973675602353): recently playing “The Long Dark sandbox-mode permadeath survival game.”
+- **12 Mar 2025** — [@jjnmobile](https://x.com/jjnmobile/status/1899633867104919749): Hinterland “make the Long Dark, one of the greatest Survival Games I have ever played.”
+
+---
+
+## 2. Common complaints / boredom points
+
+**Survival meters fighting the climb (Cairn)**
+
+Hunger, thirst, and cold are the friction players keep naming. Developers later added a toggle, which is itself evidence the gauges were a problem.
+
+- **29 Jan 2026** — [@NextGenPlayer](https://x.com/NextGenPlayer/status/2016938093157216649): “I wasn’t too keen on the systems to make climbing harder, like getting cold,” even while granting they add realism and can be turned off. Also: once limbs start wobbling, stabilizing is hard; PS5 had rare stuttering that “takes you out of the moment.”
+- **12 May 2026** — [@TheGameBakers](https://x.com/TheGameBakers/status/2054308605189411286): “Did you know you can turn off hunger, thirst, and cold in Cairn? If you want to focus on the climbing and the adventure up the mountain…”
+- **1 Apr 2026** — [@dommieko](https://x.com/dommieko/status/2039345996862541999): Cairn is beautiful, “but I still have to get used to the controls. Moving each limb separately is definitely a challenge.”
+
+**Hostile extras breaking the “you vs the mountain” fantasy (PEAK)**
+
+- **6 Nov 2025** — [@PirkiV_](https://x.com/PirkiV_/status/1986470976629186685): an update “lowkey ruined the game” because PEAK “WAS a cozy game, where you mostly only need to fight the environment and your own ego. And now they just straight up added an active hostile mob that chases you.”
+- **14 Nov 2026** — [@Daimyo7](https://x.com/Daimyo7/status/2121710462224216266): “Eight scouts. One fog. Zero coordination.” (fog + party size as chaos, not always fun)
+
+**No real death / no stakes (Jusant)**
+
+- **21 Mar 2026** — [@Pengman19](https://x.com/Pengman19/status/2035448517053870510): climbing sequences feel “meaningless if there's no risk of falling.” Jusant “was impossible to fall to your death. Didn't make sense.”
+- **8 Sep 2026** — [@M3rte](https://x.com/M3rte/status/2097387510171079165): Jusant, “when taken as just a climbing game was a decent time waster.”
+
+**Story mode vs sandbox; unfair/annoying deaths (The Long Dark)**
+
+- **6 Aug 2025** — [@Kotton_Gamer](https://x.com/Kotton_Gamer/status/1953224350133567924): “get me away from The Long Dark story mode... Its so boring compared to sandbox mode and now the game glitched and I can't progress.”
+- **31 Oct 2026** — [@Dutch_Agent](https://x.com/Dutch_Agent/status/2116440390861500482): Survival Mode is cool, but “Already had to restart once cuz I got stuck in a fallen tree” and it is “not a ‘drunk game.’”
+
+**Insurmountable**
+
+I did **not** find recent sourced player posts about *Insurmountable* the game (go/retreat, weather, RNG, UI). Recent “Insurmountable” hits were the English adjective, sports, or ByteRockers promoting other titles. I am not inventing examples for that game.
+
+---
+
+## 3. Recurring wishes (“I wish a climbing game did X”)
+
+**A descent / rescue mode, not only the summit**
+
+- **16 Aug 2025** — [@PorcelainMaid](https://x.com/PorcelainMaid/status/1956790432123195536): “Hear me out, PEAK gamemode where you have to climb DOWN the mountain for rescue. Limited grab time to save yourself on falls. Make it to the bottom, and there's a boat that picks you up.” (3.2k likes)
+
+**Permanent betrayal / kick tools (the dark side of co-op)**
+
+- **2 Apr 2026** — [@udngame](https://x.com/udngame/status/2039629613287272944): PEAK’s April Fools patch turned the HELP pull into a KICK that shoves teammates off. Reported player reaction: “可以永久加入嗎？” / “Can this stay permanently?”
+
+**Climbing-only, drop the survival/story layer**
+
+- **9 Sep 2026** — [@Talketsu](https://x.com/Talketsu/status/2097692461711642936): “I sometimes wish Cairn wasn't a survival or story game, like if it was just a climbing simulator with nothing else I'd fw it a lot harder.”
+- Matches the developer toggle in [@TheGameBakers](https://x.com/TheGameBakers/status/2054308605189411286) (12 May 2026): let players disable hunger/thirst/cold and “focus on the climbing.”
+
+**Real fall risk / permadeath tension in “vibes” climbing games**
+
+- **21 Mar 2026** — [@Pengman19](https://x.com/Pengman19/status/2035448517053870510): wants climbing sequences to carry actual death from falling; Jusant’s safety net made the climbs feel empty.
+
+**More mountains / more maps after the summit loop**
+
+- **9 Nov 2026** — [@PanFro_Games](https://x.com/PanFro_Games/status/2119894270794690571): “Hoping to play the final update map soon as I'm always craving more climbing.”
+
+**Keep the opponent as the mountain, not mobs**
+
+- **6 Nov 2025** — [@PirkiV_](https://x.com/PirkiV_/status/1986470976629186685): implicit wish that PEAK stay environment-vs-ego, without chase enemies.
+
+---
+
+### Coverage notes
+
+| Title | Recent X signal | Gap |
+|---|---|---|
+| **Cairn** | Strong: mechanics, atmosphere, survival friction, limb controls | — |
+| **PEAK** | Strong: co-op chaos, friendship tests, mob/fog complaints, descent/kick wishes | — |
+| **Jusant** | Moderate: vibes vs missing fall-death | Fewer detailed complaints |
+| **Lonely Mountains** | Moderate: chill + challenge | Little recent complaint/wish talk |
+| **The Long Dark** | Moderate: sandbox/permadeath love, story-mode boredom | Weather/blizzard praise was thin in this window |
+| **Insurmountable** | None found in recent posts | No sourced player praise, complaints, or wishes |
+
+I did not invent posts, handles, dates, or URLs. Where a game had no sourced example, that is stated above.
